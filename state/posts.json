@@ -12259,7 +12259,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sugibou/cabinet/img/lp/th_sb-s103_01c.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -12268,7 +12268,8 @@
     "docs/media/2026-11-29_s2_reel1_03.jpg",
     "docs/media/2026-11-29_s2_reel1_04.jpg"
    ],
-   "video": "docs/media/2026-11-29_s2_reel1.mp4"
+   "video": "docs/media/2026-11-29_s2_reel1.mp4",
+   "media_id": "18136229290756545"
   },
   {
    "date": "2026-11-29",
@@ -12386,7 +12387,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/importshopaqua/cabinet/zoom_c/omk1/01/glb-sk2.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -12395,7 +12396,8 @@
     "docs/media/2026-11-29_s2_reel2_03.jpg",
     "docs/media/2026-11-29_s2_reel2_04.jpg"
    ],
-   "video": "docs/media/2026-11-29_s2_reel2.mp4"
+   "video": "docs/media/2026-11-29_s2_reel2.mp4",
+   "media_id": "18481958620116761"
   }
  ],
  "stories": [
@@ -12878,11 +12880,12 @@
    "date": "2026-11-29",
    "title": "キッチン用品、買う前にここ見て",
    "head": "素材とお手入れを見る",
-   "status": "ready",
+   "status": "posted",
    "slot": "2",
    "images": [
     "docs/media/2026-11-29_story_s2.jpg"
-   ]
+   ],
+   "media_id": "18102894128448437"
   }
  ]
 }
