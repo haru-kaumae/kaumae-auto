@@ -12142,6 +12142,260 @@
    ],
    "video": "docs/media/2026-11-28_s2_reel2.mp4",
    "media_id": "18203487874386299"
+  },
+  {
+   "date": "2026-11-29",
+   "genre": "blanket",
+   "title": "電気毛布選びで見落としやすい3つのこと",
+   "caption": "【PR】電気毛布、買う前にここだけは確認👇\n\n電気毛布を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　サイズと使い方\n敷き用・掛け用・兼用のどれか、サイズとあわせて確認する。\n\n✔ CHECK2　消費電力と電気代の目安\n消費電力（W）と、電気代の目安が書かれていれば計算の前提（単価）も見る。\n\n✔ CHECK3　洗濯と使用上の注意\n洗濯できるか、乾燥機の可否、折り曲げなどの注意を読む。\n\n■ 例として、2026/11/29に楽天市場でレビューの多かった商品\n・ふわとろ毛布 電気毛布 掛け敷き ブランケット ふわふわ 毛布（Varya）11,980円、★4.62／1,526件\n・電気毛布 電気掛敷毛布 電気掛け毛布 掛け敷き 掛敷き（タウンランド Townland）4,580円、★4.46／1,024件\n・2年保証付き 電気敷毛布 日本製 タイマー付き 洗える 自動オフ（Sugiyama e-shop）3,780円、★4.50／783件\n\n※2026/11/29に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 電気毛布を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#電気毛布 #寒さ対策 #冬支度 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "電気毛布｜買う前メモ",
+     "title": "電気毛布選びで\n見落としやすい\n3つのこと",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "blanket",
+     "topic": "電気毛布",
+     "pre": "見落としやすい",
+     "num": "3",
+     "post": "つのこと",
+     "month": "2026.11月",
+     "seed": "2026-11-2991"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "ふわとろ毛布 電気毛布 掛け敷き ブランケット ふわふわ 毛布",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/kukuya/cabinet/10021708/hdt/r2-5391-6.jpg?_ex=700x700",
+     "price": "11,980円",
+     "review": "★4.62",
+     "count": "1,526件",
+     "postage": "送料込み",
+     "shop": "Varya",
+     "check": "サイズと使い方",
+     "body": [
+      "敷き用・掛け用・兼用のどれか、",
+      "サイズとあわせて確認する。"
+     ],
+     "date": "2026/11/29"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "電気毛布 電気掛敷毛布 電気掛け毛布 掛け敷き 掛敷き",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/townland/cabinet/denkimoufu/na-013k-sugi11.jpg?_ex=700x700",
+     "price": "4,580円",
+     "review": "★4.46",
+     "count": "1,024件",
+     "postage": "送料込み",
+     "shop": "タウンランド Townland",
+     "check": "消費電力と電気代の目安",
+     "body": [
+      "消費電力（W）と、",
+      "電気代の目安が書かれていれば",
+      "計算の前提（単価）も見る。"
+     ],
+     "date": "2026/11/29"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "2年保証付き 電気敷毛布 日本製 タイマー付き 洗える 自動オフ",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/sugibou/cabinet/img/lp/th_sb-s103_01c.jpg?_ex=700x700",
+     "price": "3,780円",
+     "review": "★4.50",
+     "count": "783件",
+     "postage": "送料込み",
+     "shop": "Sugiyama e-shop",
+     "check": "洗濯と使用上の注意",
+     "body": [
+      "洗濯できるか、乾燥機の可否、",
+      "折り曲げなどの注意を読む。"
+     ],
+     "date": "2026/11/29"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "kukuya:10000147",
+     "rawName": "＼クーポンで最安5,391円～／【楽天1位】ふわとろ毛布 電気毛布 掛け敷き ブランケット ふわふわ 毛布 ポコポコ 洗える モコモコブランケット 電気ひざ掛け 肩掛け 膝掛け 敷き 電気ブランケット 毛布収納 シングル ダブル 厚手 防寒対策",
+     "name": "ふわとろ毛布 電気毛布 掛け敷き ブランケット ふわふわ 毛布",
+     "price": 11980,
+     "shop": "Varya",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ugkto.p3pr28bb.g00ugkto.p3pr3b0b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkukuya%2Fcozywave-r2-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkukuya%2Fi%2F10000147%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ugkto.p3pr28bb.g00ugkto.p3pr3b0b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkukuya%2Fcozywave-r2-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkukuya%2Fi%2F10000147%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1526,
+     "reviewAverage": 4.62,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kukuya/cabinet/10021708/hdt/r2-5391-6.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "townland:10000034",
+     "rawName": "【日本製】電気毛布 電気掛敷毛布 電気掛け毛布 掛け敷き 掛敷き 電気ブランケット 洗える ダニ退治【RCP】 電気かけしき毛布 電気毛布(かけしき)",
+     "name": "電気毛布 電気掛敷毛布 電気掛け毛布 掛け敷き 掛敷き",
+     "price": 4580,
+     "shop": "タウンランド Townland",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qegto.p3pr2ccc.g00qegto.p3pr392f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftownland%2Fr-1805050630002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftownland%2Fi%2F10000034%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qegto.p3pr2ccc.g00qegto.p3pr392f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftownland%2Fr-1805050630002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftownland%2Fi%2F10000034%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1024,
+     "reviewAverage": 4.46,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/townland/cabinet/denkimoufu/na-013k-sugi11.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "sugibou:10000043",
+     "rawName": "【セット買いがお得】2年保証付き　電気敷毛布　日本製　送料無料　タイマー付き　洗える　自動オフ　切り忘れ防止　丸洗い　オフタイマー　ダニ退治　電気毛布　掛け敷き　掛け　敷き　電気敷き毛布　電気しき毛布　頭寒足熱　省エネ　椙山紡織",
+     "name": "2年保証付き 電気敷毛布 日本製 タイマー付き 洗える 自動オフ",
+     "price": 3780,
+     "shop": "Sugiyama e-shop",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tgtfo.p3pr2274.g00tgtfo.p3pr3463/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsugibou%2Fsb-s103%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsugibou%2Fi%2F10000043%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tgtfo.p3pr2274.g00tgtfo.p3pr3463/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsugibou%2Fsb-s103%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsugibou%2Fi%2F10000043%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 783,
+     "reviewAverage": 4.5,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sugibou/cabinet/img/lp/th_sb-s103_01c.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-11-29_s2_reel1_01.jpg",
+    "docs/media/2026-11-29_s2_reel1_02.jpg",
+    "docs/media/2026-11-29_s2_reel1_03.jpg",
+    "docs/media/2026-11-29_s2_reel1_04.jpg"
+   ],
+   "video": "docs/media/2026-11-29_s2_reel1.mp4"
+  },
+  {
+   "date": "2026-11-29",
+   "genre": "kitchen",
+   "title": "キッチン用品、買う前にここ見て",
+   "caption": "【PR】キッチン用品、買う前にここだけは確認👇\n\nキッチン用品を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　置き場所を測る\n置きたい場所の幅・奥行・高さを測り、商品ページの外寸と比べる。\n\n✔ CHECK2　対応の表記を見る\n食洗機・電子レンジ・IHなど使いたい機器に対応しているか、商品ページの表記で確認する。\n\n✔ CHECK3　素材とお手入れを見る\n素材の名前と、お手入れ方法・使用上の注意の欄を読む。\n\n■ 例として、2026/11/29に楽天市場でレビューの多かった商品\n・水筒カバー ペットボトルホルダー ボトルカバー ボトルケース（Neory楽天市場店）630円、★4.27／4,017件\n・曲げわっぱ 弁当箱 日本国内仕上げ お弁当箱 天然木 1段（漆器とキッチン 祭りのええもん）3,080円、★4.40／3,908件\n・GLOBAL 包丁 三徳包丁 刃渡り16cm 日本製（セレクトショップ・AQUA(アクア)）12,100円、★4.76／3,898件\n\n※2026/11/29に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 キッチン用品を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#キッチングッズ #キッチン用品 #キッチン収納 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "キッチン用品｜買う前メモ",
+     "title": "キッチン用品、\n買う前に\nここ見て",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "kitchen",
+     "topic": "キッチン用品",
+     "pre": "買う前にここ見て",
+     "num": "3",
+     "post": "チェック",
+     "month": "2026.11月",
+     "seed": "2026-11-2992"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "水筒カバー ペットボトルホルダー ボトルカバー ボトルケース",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/neoryshop/cabinet/biiino/item/main-image/20251104184145_1.jpg?_ex=700x700",
+     "price": "630円",
+     "review": "★4.27",
+     "count": "4,017件",
+     "postage": "送料込み",
+     "shop": "Neory楽天市場店",
+     "check": "置き場所を測る",
+     "body": [
+      "置きたい場所の幅・奥行・高さを測り、",
+      "商品ページの外寸と比べる。"
+     ],
+     "date": "2026/11/29"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "曲げわっぱ 弁当箱 日本国内仕上げ お弁当箱 天然木 1段",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/eemon/cabinet/02750036/001-265_01.jpg?_ex=700x700",
+     "price": "3,080円",
+     "review": "★4.40",
+     "count": "3,908件",
+     "postage": "送料込み",
+     "shop": "漆器とキッチン 祭りのええもん",
+     "check": "対応の表記を見る",
+     "body": [
+      "食洗機・電子レンジ・IHなど",
+      "使いたい機器に対応しているか、",
+      "商品ページの表記で確認する。"
+     ],
+     "date": "2026/11/29"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "GLOBAL 包丁 三徳包丁 刃渡り16cm 日本製",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/importshopaqua/cabinet/zoom_c/omk1/01/glb-sk2.jpg?_ex=700x700",
+     "price": "12,100円",
+     "review": "★4.76",
+     "count": "3,898件",
+     "postage": "送料込み",
+     "shop": "セレクトショップ・AQUA(アクア)",
+     "check": "素材とお手入れを見る",
+     "body": [
+      "素材の名前と、",
+      "お手入れ方法・使用上の注意の欄を読む。"
+     ],
+     "date": "2026/11/29"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "neoryshop:10000027",
+     "rawName": "【雑誌掲載 改良版】水筒カバー ペットボトルホルダー ボトルカバー ボトルケース ボトルホルダー 水筒ホルダー 水筒ケース カバー ペットボトルカバー 500ml 600ml 肩掛け 子供 ショルダー 小学生",
+     "name": "水筒カバー ペットボトルホルダー ボトルカバー ボトルケース",
+     "price": 630,
+     "shop": "Neory楽天市場店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u5pzo.p3pr26c5.g00u5pzo.p3pr3e85/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fneoryshop%2F10000027%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fneoryshop%2Fi%2F10000027%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u5pzo.p3pr26c5.g00u5pzo.p3pr3e85/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fneoryshop%2F10000027%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fneoryshop%2Fi%2F10000027%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 4017,
+     "reviewAverage": 4.27,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/neoryshop/cabinet/biiino/item/main-image/20251104184145_1.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "eemon:10000317",
+     "rawName": "曲げわっぱ 弁当箱 日本国内仕上げ【小判弁当箱 ナチュラル 白木】【650ml】お弁当箱 天然木 1段 まげわっぱ わっぱ弁当【名入れ可能】仕切り ランチバンド付き 調湿効果 レディース 女性 シンプル おしゃれ かわいい 贈り物 入学祝い ギフト 送料無料 pnt RSL 和風 大人",
+     "name": "曲げわっぱ 弁当箱 日本国内仕上げ お弁当箱 天然木 1段",
+     "price": 3080,
+     "shop": "漆器とキッチン 祭りのええもん",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q63zo.p3pr2744.g00q63zo.p3pr3f5f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feemon%2F001-265%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Feemon%2Fi%2F10000317%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q63zo.p3pr2744.g00q63zo.p3pr3f5f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feemon%2F001-265%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Feemon%2Fi%2F10000317%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 3908,
+     "reviewAverage": 4.4,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/eemon/cabinet/02750036/001-265_01.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "importshopaqua:10003105",
+     "rawName": "【楽天2位】【無料ラッピング】【豪華特典付き】GLOBAL 包丁 三徳包丁 刃渡り16cm 日本製［ グローバル 三徳包丁 G-57 刃渡り16cm ］",
+     "name": "GLOBAL 包丁 三徳包丁 刃渡り16cm 日本製",
+     "price": 12100,
+     "shop": "セレクトショップ・AQUA(アクア)",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pz5qo.p3pr2f2d.g00pz5qo.p3pr30ec/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimportshopaqua%2Fglb-sk2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fimportshopaqua%2Fi%2F10003105%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pz5qo.p3pr2f2d.g00pz5qo.p3pr30ec/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimportshopaqua%2Fglb-sk2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fimportshopaqua%2Fi%2F10003105%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 3898,
+     "reviewAverage": 4.76,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/importshopaqua/cabinet/zoom_c/omk1/01/glb-sk2.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-11-29_s2_reel2_01.jpg",
+    "docs/media/2026-11-29_s2_reel2_02.jpg",
+    "docs/media/2026-11-29_s2_reel2_03.jpg",
+    "docs/media/2026-11-29_s2_reel2_04.jpg"
+   ],
+   "video": "docs/media/2026-11-29_s2_reel2.mp4"
   }
  ],
  "stories": [
@@ -12619,6 +12873,16 @@
     "docs/media/2026-11-28_story_s2.jpg"
    ],
    "media_id": "17962462281013587"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "キッチン用品、買う前にここ見て",
+   "head": "素材とお手入れを見る",
+   "status": "ready",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-11-29_story_s2.jpg"
+   ]
   }
  ]
 }
