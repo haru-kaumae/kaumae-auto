@@ -12558,7 +12558,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/switchbot/cabinet/09377790/10288175/0918amazon/imgrc0096604178.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -12567,7 +12567,8 @@
     "docs/media/2026-11-30_s2_reel1_03.jpg",
     "docs/media/2026-11-30_s2_reel1_04.jpg"
    ],
-   "video": "docs/media/2026-11-30_s2_reel1.mp4"
+   "video": "docs/media/2026-11-30_s2_reel1.mp4",
+   "media_id": "17889955356623727"
   },
   {
    "date": "2026-11-30",
@@ -12684,7 +12685,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bruno-official/cabinet/item/2026_3/9996666_main_xmas.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -12693,7 +12694,8 @@
     "docs/media/2026-11-30_s2_reel2_03.jpg",
     "docs/media/2026-11-30_s2_reel2_04.jpg"
    ],
-   "video": "docs/media/2026-11-30_s2_reel2.mp4"
+   "video": "docs/media/2026-11-30_s2_reel2.mp4",
+   "media_id": "18391924990229716"
   }
  ],
  "stories": [
@@ -13187,11 +13189,12 @@
    "date": "2026-11-30",
    "title": "ポチる前に！カタログギフトの確認リスト",
    "head": "予算とコース",
-   "status": "ready",
+   "status": "posted",
    "slot": "2",
    "images": [
     "docs/media/2026-11-30_story_s2.jpg"
-   ]
+   ],
+   "media_id": "17920372104533398"
   }
  ]
 }
