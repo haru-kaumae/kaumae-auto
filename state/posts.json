@@ -12440,6 +12440,260 @@
    ],
    "video": "docs/media/2026-11-29_s2_reel2.mp4",
    "media_id": "18481958620116761"
+  },
+  {
+   "date": "2026-11-30",
+   "genre": "humid",
+   "title": "加湿器を買う前の3チェック",
+   "caption": "【PR】加湿器、買う前にここだけは確認👇\n\n加湿器を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　加湿方式を確認\n気化式・スチーム式・超音波式・ハイブリッド式などの方式を商品ページの仕様欄で確認する。\n\n✔ CHECK2　適用畳数を確認\n木造とプレハブ（鉄骨）で適用畳数が違うことが多い。使う部屋の広さと比べる。\n\n✔ CHECK3　給水とお手入れ\n上から給水か、タンクを外すか。フィルター交換の有無も見る。\n\n■ 例として、2026/11/30に楽天市場でレビューの多かった商品\n・新色登場＆4重除菌 加湿器 大容量 6.5L 上から給水（Hitidear）16,980円、★4.52／1,802件\n・cado 加湿器 STEM700i ステム700i カドー（インテリアショップ roomy）54,890円、★4.57／1,418件\n・SwitchBot スイッチボット加湿器 気化式 アレクサ 大容量（SwitchBot公式店）19,800円、★4.55／1,274件\n\n※2026/11/30に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 加湿器を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#加湿器 #加湿器 #乾燥対策 #季節家電 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "加湿器｜買う前メモ",
+     "title": "加湿器を買う前の\n3チェック",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "humid",
+     "topic": "加湿器",
+     "pre": "買う前の",
+     "num": "3",
+     "post": "チェック",
+     "month": "2026.11月",
+     "seed": "2026-11-3093"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "新色登場＆4重除菌 加湿器 大容量 6.5L 上から給水",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/hitidear/cabinet/10065696/10914652/hx02-8980.jpg?_ex=700x700",
+     "price": "16,980円",
+     "review": "★4.52",
+     "count": "1,802件",
+     "postage": "送料込み",
+     "shop": "Hitidear",
+     "check": "加湿方式を確認",
+     "body": [
+      "気化式・スチーム式・超音波式・",
+      "ハイブリッド式などの方式を",
+      "商品ページの仕様欄で確認する。"
+     ],
+     "date": "2026/11/30"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "cado 加湿器 STEM700i ステム700i カドー",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/roomy/cabinet/500cart_all/500cart_11g/p10n-4/ecl2011-mz006-1_gt01.jpg?_ex=700x700",
+     "price": "54,890円",
+     "review": "★4.57",
+     "count": "1,418件",
+     "postage": "送料込み",
+     "shop": "インテリアショップ roomy",
+     "check": "適用畳数を確認",
+     "body": [
+      "木造とプレハブ（鉄骨）で",
+      "適用畳数が違うことが多い。",
+      "使う部屋の広さと比べる。"
+     ],
+     "date": "2026/11/30"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "SwitchBot スイッチボット加湿器 気化式 アレクサ 大容量",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/switchbot/cabinet/09377790/10288175/0918amazon/imgrc0096604178.jpg?_ex=700x700",
+     "price": "19,800円",
+     "review": "★4.55",
+     "count": "1,274件",
+     "postage": "送料込み",
+     "shop": "SwitchBot公式店",
+     "check": "給水とお手入れ",
+     "body": [
+      "上から給水か、タンクを外すか。",
+      "フィルター交換の有無も見る。"
+     ],
+     "date": "2026/11/30"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "hitidear:10000171",
+     "rawName": "【クーポンで最安8980円】「楽天1位」「新色登場＆4重除菌」加湿器 大容量 6.5L 上から給水 ハイブリッド加湿器 卓上加湿器 UV除菌機能付き ヒーター機能付き 高温除菌 マイナスイオン機能 アロマディフューザー 卓上 オフィス 加湿機 静音 省エネ",
+     "name": "新色登場＆4重除菌 加湿器 大容量 6.5L 上から給水",
+     "price": 16980,
+     "shop": "Hitidear",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00uab6o.p3pr2d2e.g00uab6o.p3pr386b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhitidear%2Fhx-02%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhitidear%2Fi%2F10000171%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00uab6o.p3pr2d2e.g00uab6o.p3pr386b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhitidear%2Fhx-02%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhitidear%2Fi%2F10000171%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1802,
+     "reviewAverage": 4.52,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/hitidear/cabinet/10065696/10914652/hx02-8980.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "roomy:10016183",
+     "rawName": "cado 加湿器 STEM700i ステム700i カドー【2大特典付き】お手入れ簡単 HM-C700i 加湿機 おしゃれ カドー加湿器 抗菌 除菌 加湿 WiFi対応 上から給水 上部給水 タワー加湿器 フレグランス Wi-Fi 静か 静音 大容量 スリム オフィス リビング 寝室 kado［ cado STEM 700i ］",
+     "name": "cado 加湿器 STEM700i ステム700i カドー",
+     "price": 54890,
+     "shop": "インテリアショップ roomy",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qb0lo.p3pr216f.g00qb0lo.p3pr329c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Froomy%2Fftr13nov01b01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Froomy%2Fi%2F10016183%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qb0lo.p3pr216f.g00qb0lo.p3pr329c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Froomy%2Fftr13nov01b01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Froomy%2Fi%2F10016183%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1418,
+     "reviewAverage": 4.57,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/roomy/cabinet/500cart_all/500cart_11g/p10n-4/ecl2011-mz006-1_gt01.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "switchbot:10000159",
+     "rawName": "SwitchBot スイッチボット加湿器 気化式 アレクサ 大容量 4.5L 最大21畳対応 最大22.5時間連続稼働 パワフル 加湿 除菌 18dB 静音 省エネ 上から給水 加湿量最大750ml/h フィルター自動乾燥 給水＆お手入れかんたん 防カビ 卓上 寝室",
+     "name": "SwitchBot スイッチボット加湿器 気化式 アレクサ 大容量",
+     "price": 19800,
+     "shop": "SwitchBot公式店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00uc4wo.p3pr2575.g00uc4wo.p3pr3b2d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fswitchbot%2F1000010905%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fswitchbot%2Fi%2F10000159%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00uc4wo.p3pr2575.g00uc4wo.p3pr3b2d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fswitchbot%2F1000010905%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fswitchbot%2Fi%2F10000159%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1274,
+     "reviewAverage": 4.55,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/switchbot/cabinet/09377790/10288175/0918amazon/imgrc0096604178.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-11-30_s2_reel1_01.jpg",
+    "docs/media/2026-11-30_s2_reel1_02.jpg",
+    "docs/media/2026-11-30_s2_reel1_03.jpg",
+    "docs/media/2026-11-30_s2_reel1_04.jpg"
+   ],
+   "video": "docs/media/2026-11-30_s2_reel1.mp4"
+  },
+  {
+   "date": "2026-11-30",
+   "genre": "gift",
+   "title": "ポチる前に！カタログギフトの確認リスト",
+   "caption": "【PR】カタログギフト、買う前にここだけは確認👇\n\nカタログギフトを選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　予算とコース\n贈る相手と場面に合う価格のコースを選ぶ。\n\n✔ CHECK2　のし・包装・カード\nのし・包装・メッセージカードに対応しているか確認する。\n\n✔ CHECK3　届け日と有効期限\n届け日の指定ができるか、カタログの申込期限も見る。\n\n■ 例として、2026/11/30に楽天市場でレビューの多かった商品\n・内祝い カタログギフト｜Vチョイス 4900円コース｜引き出物（本舗 Online Store）5,060円、★4.68／858件\n・カタログギフト Premium El カロット 5390円コース（ギフト工房 愛来-内祝・引出物通販）4,216円、★4.78／845件\n・カタログギフト ブルーノ ライトブルー 1万円 コース 香典返し（BRUNOブルーノ公式楽天市場店）11,880円、★4.73／724件\n\n※2026/11/30に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 カタログギフトを選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#カタログギフト #ギフト #カタログギフト #贈り物 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "カタログギフト｜買う前メモ",
+     "title": "ポチる前に！\nカタログギフトの\n確認リスト",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "gift",
+     "topic": "カタログギフト",
+     "pre": "ポチる前に！",
+     "num": "3",
+     "post": "つの確認",
+     "month": "2026.11月",
+     "seed": "2026-11-3094"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "内祝い カタログギフト｜Vチョイス 4900円コース｜引き出物",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/oiwaiya/cabinet/04044218/v-choice-n/vchoice_2025_4900.jpg?_ex=700x700",
+     "price": "5,060円",
+     "review": "★4.68",
+     "count": "858件",
+     "postage": "送料別",
+     "shop": "本舗 Online Store",
+     "check": "予算とコース",
+     "body": [
+      "贈る相手と場面に合う",
+      "価格のコースを選ぶ。"
+     ],
+     "date": "2026/11/30"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "カタログギフト Premium El カロット 5390円コース",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/aikuru/cabinet/catalog-hyoushi/prem_4900.jpg?_ex=700x700",
+     "price": "4,216円",
+     "review": "★4.78",
+     "count": "845件",
+     "postage": "送料込み",
+     "shop": "ギフト工房 愛来-内祝・引出物通販",
+     "check": "のし・包装・カード",
+     "body": [
+      "のし・包装・メッセージカードに",
+      "対応しているか確認する。"
+     ],
+     "date": "2026/11/30"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "カタログギフト ブルーノ ライトブルー 1万円 コース 香典返し",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/bruno-official/cabinet/item/2026_3/9996666_main_xmas.jpg?_ex=700x700",
+     "price": "11,880円",
+     "review": "★4.73",
+     "count": "724件",
+     "postage": "送料込み",
+     "shop": "BRUNOブルーノ公式楽天市場店",
+     "check": "届け日と有効期限",
+     "body": [
+      "届け日の指定ができるか、",
+      "カタログの申込期限も見る。"
+     ],
+     "date": "2026/11/30"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "oiwaiya:10001420",
+     "rawName": "【月間優良ショップ】内祝い カタログギフト｜Vチョイス 4900円コース｜引き出物 出産内祝い 香典返し 快気祝い お祝い 内祝 ギフトカタログ グルメCATALOG GIFT ギフトカタログ 誕生日 体験 温泉 食事 景品",
+     "name": "内祝い カタログギフト｜Vチョイス 4900円コース｜引き出物",
+     "price": 5060,
+     "shop": "本舗 Online Store",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pyvqo.p3pr261c.g00pyvqo.p3pr3d26/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foiwaiya%2F715830%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Foiwaiya%2Fi%2F10001420%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pyvqo.p3pr261c.g00pyvqo.p3pr3d26/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foiwaiya%2F715830%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Foiwaiya%2Fi%2F10001420%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 858,
+     "reviewAverage": 4.68,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/oiwaiya/cabinet/04044218/v-choice-n/vchoice_2025_4900.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "aikuru:10125563",
+     "rawName": "カタログギフト Premium El カロット 5390円コース 内祝い 出産内祝い 結婚内祝い お返し 快気祝い 記念品 法人ギフト 送料無料 ネコポス",
+     "name": "カタログギフト Premium El カロット 5390円コース",
+     "price": 4216,
+     "shop": "ギフト工房 愛来-内祝・引出物通販",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pye9o.p3pr24ad.g00pye9o.p3pr35b7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faikuru%2Fbb4500%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Faikuru%2Fi%2F10125563%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pye9o.p3pr24ad.g00pye9o.p3pr35b7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faikuru%2Fbb4500%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Faikuru%2Fi%2F10125563%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 845,
+     "reviewAverage": 4.78,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/aikuru/cabinet/catalog-hyoushi/prem_4900.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "bruno-official:10001596",
+     "rawName": "カタログギフト ブルーノ ライトブルー 1万円 コース 香典返し 結婚祝い カードタイプ 内祝い お中元 出産祝い 新築祝い 入学祝い 結婚式 引き出物 還暦祝い 誕生日祝い 女性向け bruno【BRUNO 公式】 引っ越し祝い",
+     "name": "カタログギフト ブルーノ ライトブルー 1万円 コース 香典返し",
+     "price": 11880,
+     "shop": "BRUNOブルーノ公式楽天市場店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tf8to.p3pr29af.g00tf8to.p3pr30a1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbruno-official%2F9996666%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbruno-official%2Fi%2F10001596%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tf8to.p3pr29af.g00tf8to.p3pr30a1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbruno-official%2F9996666%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbruno-official%2Fi%2F10001596%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 724,
+     "reviewAverage": 4.73,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bruno-official/cabinet/item/2026_3/9996666_main_xmas.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-11-30_s2_reel2_01.jpg",
+    "docs/media/2026-11-30_s2_reel2_02.jpg",
+    "docs/media/2026-11-30_s2_reel2_03.jpg",
+    "docs/media/2026-11-30_s2_reel2_04.jpg"
+   ],
+   "video": "docs/media/2026-11-30_s2_reel2.mp4"
   }
  ],
  "stories": [
@@ -12928,6 +13182,16 @@
     "docs/media/2026-11-29_story_s2.jpg"
    ],
    "media_id": "18102894128448437"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "ポチる前に！カタログギフトの確認リスト",
+   "head": "予算とコース",
+   "status": "ready",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-11-30_story_s2.jpg"
+   ]
   }
  ]
 }
