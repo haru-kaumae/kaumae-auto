@@ -12696,6 +12696,259 @@
    ],
    "video": "docs/media/2026-11-30_s2_reel2.mp4",
    "media_id": "18391924990229716"
+  },
+  {
+   "date": "2026-12-01",
+   "genre": "sweets",
+   "title": "おやつ・お取り寄せ選びで見落としやすい3つのこと",
+   "caption": "【PR】おやつ・お取り寄せ、買う前にここだけは確認👇\n\nおやつ・お取り寄せを選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　内容量と賞味期限\n量と、届いてからの賞味期限の目安を確認する。\n\n✔ CHECK2　保存方法\n常温・冷蔵・冷凍のどれか。冷凍なら冷凍庫の空きを先に見る。\n\n✔ CHECK3　アレルギー表示\n原材料とアレルギー表示を商品ページとパッケージで確認する。\n\n■ 例として、2026/12/1に楽天市場でレビューの多かった商品\n・訳あり ハイカカオ 高カカオ 大容量 チョコ クーベルチュール（ショコドーネ）1,300円、★4.59／3,804件\n・お歳暮 クリスマス 翌日発送 スイーツ 食品 5種セット 詰め合わせ（サロンドロワイヤル）2,510円、★4.55／3,738件\n・超お買い得 アイスクリーム福袋 合計40〜50個入り アイスクリーム（のみモン）5,555円、★4.52／3,734件\n\n※2026/12/1に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 おやつ・お取り寄せを選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#お取り寄せ #おやつ #楽天グルメ #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "おやつ・お取り寄せ｜買う前メモ",
+     "title": "おやつ・お取り寄せ選びで\n見落としやすい\n3つのこと",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "sweets",
+     "topic": "おやつ・お取り寄せ",
+     "pre": "見落としやすい",
+     "num": "3",
+     "post": "つのこと",
+     "month": "2026.12月",
+     "seed": "2026-12-0195"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "訳あり ハイカカオ 高カカオ 大容量 チョコ クーベルチュール",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/chocodone/cabinet/cr/cart/70x1_kago_01_nesage.jpg?_ex=700x700",
+     "price": "1,300円",
+     "review": "★4.59",
+     "count": "3,804件",
+     "postage": "送料込み",
+     "shop": "ショコドーネ",
+     "check": "内容量と賞味期限",
+     "body": [
+      "量と、届いてからの",
+      "賞味期限の目安を確認する。"
+     ],
+     "date": "2026/12/1"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "お歳暮 クリスマス 翌日発送 スイーツ 食品 5種セット 詰め合わせ",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/s-royal/cabinet/itemthumb/imgrc0136475251.jpg?_ex=700x700",
+     "price": "2,510円",
+     "review": "★4.55",
+     "count": "3,738件",
+     "postage": "送料込み",
+     "shop": "サロンドロワイヤル",
+     "check": "保存方法",
+     "body": [
+      "常温・冷蔵・冷凍のどれか。",
+      "冷凍なら冷凍庫の空きを先に見る。"
+     ],
+     "date": "2026/12/1"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "超お買い得 アイスクリーム福袋 合計40〜50個入り アイスクリーム",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/threenice/cabinet/aiga-/693-yoko1.jpg?_ex=700x700",
+     "price": "5,555円",
+     "review": "★4.52",
+     "count": "3,734件",
+     "postage": "送料別",
+     "shop": "のみモン",
+     "check": "アレルギー表示",
+     "body": [
+      "原材料とアレルギー表示を",
+      "商品ページとパッケージで確認する。"
+     ],
+     "date": "2026/12/1"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "chocodone:10000075",
+     "rawName": "【＼値下げしました！／ 訳ありカカオ70％チョコレート 270g ※※】訳あり ハイカカオ 高カカオ 大容量 チョコ クーベルチュール カカオ70％以上 手作り 業務用サイズ カカオニブ カカオマス 効果 プチギフト カカオ80% カカオ90%より食べやすい！送料無料 クリスマス",
+     "name": "訳あり ハイカカオ 高カカオ 大容量 チョコ クーベルチュール",
+     "price": 1300,
+     "shop": "ショコドーネ",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s5qqo.p3pr2793.g00s5qqo.p3pr3d09/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchocodone%2Fchococacao-70%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fchocodone%2Fi%2F10000075%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s5qqo.p3pr2793.g00s5qqo.p3pr3d09/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchocodone%2Fchococacao-70%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fchocodone%2Fi%2F10000075%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 3804,
+     "reviewAverage": 4.59,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/chocodone/cabinet/cr/cart/70x1_kago_01_nesage.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "s-royal:10000527",
+     "rawName": "お歳暮 クリスマス 翌日発送(条件あり) スイーツ プレゼント 食品 送料無料/ WEB限定2パターンから選ぶチョコレートプチギフト 5種セット 詰め合わせ 贈り物 洋菓子 手土産 個包装 ピーカンナッツ お配り",
+     "name": "お歳暮 クリスマス 翌日発送 スイーツ 食品 5種セット 詰め合わせ",
+     "price": 2510,
+     "shop": "サロンドロワイヤル",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00r8jxo.p3pr222a.g00r8jxo.p3pr346b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fs-royal%2F934%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fs-royal%2Fi%2F10000527%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00r8jxo.p3pr222a.g00r8jxo.p3pr346b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fs-royal%2F934%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fs-royal%2Fi%2F10000527%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 3738,
+     "reviewAverage": 4.55,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/s-royal/cabinet/itemthumb/imgrc0136475251.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "threenice:10003882",
+     "rawName": "これまでに5万個以上売れた 超お買い得 アイスクリーム福袋 合計40〜50個入り (中身は当店お任せ) アイスクリーム アイス 福袋 詰め合わせ 大容量 訳あり 　fukubukuro",
+     "name": "超お買い得 アイスクリーム福袋 合計40〜50個入り アイスクリーム",
+     "price": 5555,
+     "shop": "のみモン",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00redso.p3pr2764.g00redso.p3pr3bda/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fthreenice%2F20000693%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fthreenice%2Fi%2F10003882%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00redso.p3pr2764.g00redso.p3pr3bda/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fthreenice%2F20000693%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fthreenice%2Fi%2F10003882%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 3734,
+     "reviewAverage": 4.52,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/threenice/cabinet/aiga-/693-yoko1.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-01_s2_reel1_01.jpg",
+    "docs/media/2026-12-01_s2_reel1_02.jpg",
+    "docs/media/2026-12-01_s2_reel1_03.jpg",
+    "docs/media/2026-12-01_s2_reel1_04.jpg"
+   ],
+   "video": "docs/media/2026-12-01_s2_reel1.mp4"
+  },
+  {
+   "date": "2026-12-01",
+   "genre": "storage",
+   "title": "収納家具、買う前にここ見て",
+   "caption": "【PR】収納家具、買う前にここだけは確認👇\n\n収納家具を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　置き場所の3か所を測る\n幅・奥行・高さを測る。扉や引き出しが開く範囲も忘れずに。\n\n✔ CHECK2　内寸と外寸を分けて見る\n入れたい物は「内寸」、置き場所は「外寸」と比べる。\n\n✔ CHECK3　耐荷重を確認\n上に物を置く・重い物を入れるなら耐荷重の表記を確認する。書かれていなければ問い合わせる。\n\n■ 例として、2026/12/1に楽天市場でレビューの多かった商品\n・カラーボックス 3段 2個セット 収納ボックス 棚 本棚（収納・家具・寝具の収納宅配館）4,280円、★4.41／11,139件\n・スラックス ハンガーラック スリム ズボン 収納 パンツラック（ラックタウン-収納用品の店-）2,980円、★4.53／7,720件\n・選べる天板 チェスト スリム/ワイド 3段/4段/5段 奥行42（くらしのeショップ）4,699円、★4.35／7,636件\n\n※2026/12/1に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 収納家具を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#収納 #収納アイデア #整理整頓 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "収納家具｜買う前メモ",
+     "title": "収納家具、\n買う前に\nここ見て",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "storage",
+     "topic": "収納家具",
+     "pre": "買う前にここ見て",
+     "num": "3",
+     "post": "チェック",
+     "month": "2026.12月",
+     "seed": "2026-12-0196"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "カラーボックス 3段 2個セット 収納ボックス 棚 本棚",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/rack-kan/cabinet/samune01/imgrc0114756181.jpg?_ex=700x700",
+     "price": "4,280円",
+     "review": "★4.41",
+     "count": "11,139件",
+     "postage": "送料込み",
+     "shop": "収納・家具・寝具の収納宅配館",
+     "check": "置き場所の3か所を測る",
+     "body": [
+      "幅・奥行・高さを測る。",
+      "扉や引き出しが開く範囲も忘れずに。"
+     ],
+     "date": "2026/12/1"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "スラックス ハンガーラック スリム ズボン 収納 パンツラック",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/rack-town/cabinet/05688465/13525966/smn_2026new.jpg?_ex=700x700",
+     "price": "2,980円",
+     "review": "★4.53",
+     "count": "7,720件",
+     "postage": "送料込み",
+     "shop": "ラックタウン-収納用品の店-",
+     "check": "内寸と外寸を分けて見る",
+     "body": [
+      "入れたい物は「内寸」、",
+      "置き場所は「外寸」と比べる。"
+     ],
+     "date": "2026/12/1"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "選べる天板 チェスト スリム/ワイド 3段/4段/5段 奥行42",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/rank-img/021/main-t4q66-01.jpg?_ex=700x700",
+     "price": "4,699円",
+     "review": "★4.35",
+     "count": "7,636件",
+     "postage": "送料込み",
+     "shop": "くらしのeショップ",
+     "check": "耐荷重を確認",
+     "body": [
+      "上に物を置く・重い物を入れるなら",
+      "耐荷重の表記を確認する。",
+      "書かれていなければ問い合わせる。"
+     ],
+     "date": "2026/12/1"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "rack-kan:10008115",
+     "rawName": "カラーボックス 3段 2個セット 収納ボックス 棚 本棚 アイリスオーヤマ 横置き収納 幅41.5 奥行29 収納 収納棚 漫画 CD リビング 子供部屋 おもちゃ シェルフ 縦置き ランドリー 新生活 三段 3段ボックス CX-3 *",
+     "name": "カラーボックス 3段 2個セット 収納ボックス 棚 本棚",
+     "price": 4280,
+     "shop": "収納・家具・寝具の収納宅配館",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pr3yo.p3pr2481.g00pr3yo.p3pr3132/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frack-kan%2F882921%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frack-kan%2Fi%2F10008115%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pr3yo.p3pr2481.g00pr3yo.p3pr3132/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frack-kan%2F882921%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frack-kan%2Fi%2F10008115%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 11139,
+     "reviewAverage": 4.41,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rack-kan/cabinet/samune01/imgrc0114756181.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "rack-town:10000724",
+     "rawName": "【1日限定ポイント3倍！】 スラックス ハンガーラック スリム ズボン 収納 パンツラック ズボンラック 押入れ クローゼット おしゃれ パンツハンガー ズボンハンガー ラック ボトムス ハンガー キャスター付き コンパクト",
+     "name": "スラックス ハンガーラック スリム ズボン 収納 パンツラック",
+     "price": 2980,
+     "shop": "ラックタウン-収納用品の店-",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00r1lto.p3pr2c3e.g00r1lto.p3pr364d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frack-town%2F3s-320043%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frack-town%2Fi%2F10000724%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00r1lto.p3pr2c3e.g00r1lto.p3pr364d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frack-town%2F3s-320043%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frack-town%2Fi%2F10000724%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 7720,
+     "reviewAverage": 4.53,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rack-town/cabinet/05688465/13525966/smn_2026new.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "e-kurashi:10007962",
+     "rawName": "選べる天板 チェスト スリム/ワイド 3段/4段/5段 幅34/54 奥行42 高さ68.5/88/107.5cm タンス 衣装ケース 収納ケース 引き出し 洗面所 収納 子供部屋 クローゼット 隠す収納 ランドリーチェスト ルームス 日本製 サンカ SANKA 【送料無料】",
+     "name": "選べる天板 チェスト スリム/ワイド 3段/4段/5段 奥行42",
+     "price": 4699,
+     "shop": "くらしのeショップ",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pui9o.p3pr24f7.g00pui9o.p3pr3e49/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2Fq5363%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kurashi%2Fi%2F10007962%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pui9o.p3pr24f7.g00pui9o.p3pr3e49/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2Fq5363%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kurashi%2Fi%2F10007962%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 7636,
+     "reviewAverage": 4.35,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/rank-img/021/main-t4q66-01.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-01_s2_reel2_01.jpg",
+    "docs/media/2026-12-01_s2_reel2_02.jpg",
+    "docs/media/2026-12-01_s2_reel2_03.jpg",
+    "docs/media/2026-12-01_s2_reel2_04.jpg"
+   ],
+   "video": "docs/media/2026-12-01_s2_reel2.mp4"
   }
  ],
  "stories": [
@@ -13195,6 +13448,16 @@
     "docs/media/2026-11-30_story_s2.jpg"
    ],
    "media_id": "17920372104533398"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "収納家具、買う前にここ見て",
+   "head": "内寸と外寸を分けて見る",
+   "status": "ready",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-01_story_s2.jpg"
+   ]
   }
  ]
 }
