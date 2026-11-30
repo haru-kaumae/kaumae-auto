@@ -12812,7 +12812,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/threenice/cabinet/aiga-/693-yoko1.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -12821,7 +12821,8 @@
     "docs/media/2026-12-01_s2_reel1_03.jpg",
     "docs/media/2026-12-01_s2_reel1_04.jpg"
    ],
-   "video": "docs/media/2026-12-01_s2_reel1.mp4"
+   "video": "docs/media/2026-12-01_s2_reel1.mp4",
+   "media_id": "18513878329097770"
   },
   {
    "date": "2026-12-01",
@@ -12939,7 +12940,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/rank-img/021/main-t4q66-01.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -12948,7 +12949,8 @@
     "docs/media/2026-12-01_s2_reel2_03.jpg",
     "docs/media/2026-12-01_s2_reel2_04.jpg"
    ],
-   "video": "docs/media/2026-12-01_s2_reel2.mp4"
+   "video": "docs/media/2026-12-01_s2_reel2.mp4",
+   "media_id": "18115216115243027"
   }
  ],
  "stories": [
@@ -13453,11 +13455,12 @@
    "date": "2026-12-01",
    "title": "収納家具、買う前にここ見て",
    "head": "内寸と外寸を分けて見る",
-   "status": "ready",
+   "status": "posted",
    "slot": "2",
    "images": [
     "docs/media/2026-12-01_story_s2.jpg"
-   ]
+   ],
+   "media_id": "18131125828915303"
   }
  ]
 }
