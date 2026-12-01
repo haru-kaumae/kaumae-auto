@@ -13068,7 +13068,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/vivacia/cabinet/08cr/ly190x130/main-ly190-1.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "failed",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -13194,7 +13194,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/antina/cabinet/products_259/25987010_p2.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -13203,7 +13203,8 @@
     "docs/media/2026-12-02_s2_reel2_03.jpg",
     "docs/media/2026-12-02_s2_reel2_04.jpg"
    ],
-   "video": "docs/media/2026-12-02_s2_reel2.mp4"
+   "video": "docs/media/2026-12-02_s2_reel2.mp4",
+   "media_id": "18225601630341816"
   }
  ],
  "stories": [
@@ -13719,11 +13720,12 @@
    "date": "2026-12-02",
    "title": "ポチる前に！カタログギフトの確認リスト",
    "head": "届け日と有効期限",
-   "status": "ready",
+   "status": "posted",
    "slot": "2",
    "images": [
     "docs/media/2026-12-02_story_s2.jpg"
-   ]
+   ],
+   "media_id": "18135193585695946"
   }
  ]
 }
