@@ -12951,6 +12951,259 @@
    ],
    "video": "docs/media/2026-12-01_s2_reel2.mp4",
    "media_id": "18115216115243027"
+  },
+  {
+   "date": "2026-12-02",
+   "genre": "blanket",
+   "title": "電気毛布を買う前の3チェック",
+   "caption": "【PR】電気毛布、買う前にここだけは確認👇\n\n電気毛布を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　サイズと使い方\n敷き用・掛け用・兼用のどれか、サイズとあわせて確認する。\n\n✔ CHECK2　消費電力と電気代の目安\n消費電力（W）と、電気代の目安が書かれていれば計算の前提（単価）も見る。\n\n✔ CHECK3　洗濯と使用上の注意\n洗濯できるか、乾燥機の可否、折り曲げなどの注意を読む。\n\n■ 例として、2026/12/2に楽天市場でレビューの多かった商品\n・電気毛布 掛け敷き USB給電 バッテリー付き 電気ブランケット（Mikirona）3,590円、★4.33／429件\n・電気毛布 掛け敷き兼用 160×80cm 188×130cm（快適睡眠 寝具専門店）12,800円、★4.74／411件\n・電気毛布 ふわとろ毛布 掛け敷き ひざ掛け 190*130cm（VIVACIA楽天市場店）12,900円、★4.60／371件\n\n※2026/12/2に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 電気毛布を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#電気毛布 #寒さ対策 #冬支度 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "電気毛布｜買う前メモ",
+     "title": "電気毛布を買う前の\n3チェック",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "blanket",
+     "topic": "電気毛布",
+     "pre": "買う前の",
+     "num": "3",
+     "post": "チェック",
+     "month": "2026.12月",
+     "seed": "2026-12-0297"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "電気毛布 掛け敷き USB給電 バッテリー付き 電気ブランケット",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/mikirona/cabinet/10345820/a0.jpg?_ex=700x700",
+     "price": "3,590円",
+     "review": "★4.33",
+     "count": "429件",
+     "postage": "送料込み",
+     "shop": "Mikirona",
+     "check": "サイズと使い方",
+     "body": [
+      "敷き用・掛け用・兼用のどれか、",
+      "サイズとあわせて確認する。"
+     ],
+     "date": "2026/12/2"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "電気毛布 掛け敷き兼用 160×80cm 188×130cm",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/denkimono/cabinet/13716340/13811340/top-10.jpg?_ex=700x700",
+     "price": "12,800円",
+     "review": "★4.74",
+     "count": "411件",
+     "postage": "送料込み",
+     "shop": "快適睡眠 寝具専門店",
+     "check": "消費電力と電気代の目安",
+     "body": [
+      "消費電力（W）と、",
+      "電気代の目安が書かれていれば",
+      "計算の前提（単価）も見る。"
+     ],
+     "date": "2026/12/2"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "電気毛布 ふわとろ毛布 掛け敷き ひざ掛け 190*130cm",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/vivacia/cabinet/08cr/ly190x130/main-ly190-1.jpg?_ex=700x700",
+     "price": "12,900円",
+     "review": "★4.60",
+     "count": "371件",
+     "postage": "送料込み",
+     "shop": "VIVACIA楽天市場店",
+     "check": "洗濯と使用上の注意",
+     "body": [
+      "洗濯できるか、乾燥機の可否、",
+      "折り曲げなどの注意を読む。"
+     ],
+     "date": "2026/12/2"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "mikirona:10000065",
+     "rawName": "【SS半額クーポン配布中〜・楽天1位】電気毛布 掛け敷き USB給電 バッテリー付き 電気ブランケット 洗える ふわとろ 大判 フランネル 日本製ヒーター SNS人気 ひざ掛け ダニ退治 コードレス 保温性 丸洗い 省エネ 3段階調節 過熱保護 ふわふわ 抗菌 大判 オフィス在宅 速暖",
+     "name": "電気毛布 掛け敷き USB給電 バッテリー付き 電気ブランケット",
+     "price": 3590,
+     "shop": "Mikirona",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u8azo.p3pr26e6.g00u8azo.p3pr3375/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmikirona%2Fs-mt01-gy%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmikirona%2Fi%2F10000065%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u8azo.p3pr26e6.g00u8azo.p3pr3375/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmikirona%2Fs-mt01-gy%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmikirona%2Fi%2F10000065%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 429,
+     "reviewAverage": 4.33,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/mikirona/cabinet/10345820/a0.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "denkimono:10000020",
+     "rawName": "【50％OFF⇒最安6,400円】 電気毛布 「楽天1位」 掛け敷き兼用 160×80cm 188×130cm 電気毛布 ひざ掛け 電気毛布 タイマー付き 電気毛布 掛け敷き 電気毛布 敷き 電気毛布 掛け 電気毛布 かわいい 電気ブランケット 洗える ふわ肌触り 省エネ 防寒対策 KAZEMORI",
+     "name": "電気毛布 掛け敷き兼用 160×80cm 188×130cm",
+     "price": 12800,
+     "shop": "快適睡眠 寝具専門店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00unwpo.p3pr2528.g00unwpo.p3pr390f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdenkimono%2Fgljp-1103%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdenkimono%2Fi%2F10000020%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00unwpo.p3pr2528.g00unwpo.p3pr390f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdenkimono%2Fgljp-1103%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdenkimono%2Fi%2F10000020%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 411,
+     "reviewAverage": 4.74,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/denkimono/cabinet/13716340/13811340/top-10.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "vivacia:10010069",
+     "rawName": "★Max65%OFFクーポン→4515円★【楽天1位】 電気毛布 ふわとろ毛布 掛け敷き ひざ掛け 190*130cm 140*80cm毛布 即暖 保温 洗える 電気敷毛布 6時間 タイマー付き 6段階温度 ダニ退治 自動電源オフ 省エネ もこもこ ふわふわ 電気毛布 キャンプ",
+     "name": "電気毛布 ふわとろ毛布 掛け敷き ひざ掛け 190*130cm",
+     "price": 12900,
+     "shop": "VIVACIA楽天市場店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rzt9o.p3pr2800.g00rzt9o.p3pr313c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvivacia%2Fly190x130-08cr%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvivacia%2Fi%2F10010069%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rzt9o.p3pr2800.g00rzt9o.p3pr313c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvivacia%2Fly190x130-08cr%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvivacia%2Fi%2F10010069%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 371,
+     "reviewAverage": 4.6,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/vivacia/cabinet/08cr/ly190x130/main-ly190-1.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-02_s2_reel1_01.jpg",
+    "docs/media/2026-12-02_s2_reel1_02.jpg",
+    "docs/media/2026-12-02_s2_reel1_03.jpg",
+    "docs/media/2026-12-02_s2_reel1_04.jpg"
+   ],
+   "video": "docs/media/2026-12-02_s2_reel1.mp4"
+  },
+  {
+   "date": "2026-12-02",
+   "genre": "gift",
+   "title": "ポチる前に！カタログギフトの確認リスト",
+   "caption": "【PR】カタログギフト、買う前にここだけは確認👇\n\nカタログギフトを選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　予算とコース\n贈る相手と場面に合う価格のコースを選ぶ。\n\n✔ CHECK2　のし・包装・カード\nのし・包装・メッセージカードに対応しているか確認する。\n\n✔ CHECK3　届け日と有効期限\n届け日の指定ができるか、カタログの申込期限も見る。\n\n■ 例として、2026/12/2に楽天市場でレビューの多かった商品\n・カタログギフト グルメ 内祝い 結婚祝い 出産祝い 出産内祝い お肉（西武・そごう ごっつお便）3,740円、★4.72／531件\n・香典返し カタログギフト 高雅 リンドウ 6490円コース 法事（ギフト工房 愛来-内祝・引出物通販）4,980円、★4.73／515件\n・ACTUS カタログギフト 内祝い 結婚祝い 結婚内祝い 出産祝い（アンティナギフトスタジオ）6,490円、★4.80／494件\n\n※2026/12/2に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 カタログギフトを選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#カタログギフト #ギフト #カタログギフト #贈り物 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "カタログギフト｜買う前メモ",
+     "title": "ポチる前に！\nカタログギフトの\n確認リスト",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "gift",
+     "topic": "カタログギフト",
+     "pre": "ポチる前に！",
+     "num": "3",
+     "post": "つの確認",
+     "month": "2026.12月",
+     "seed": "2026-12-0298"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "カタログギフト グルメ 内祝い 結婚祝い 出産祝い 出産内祝い お肉",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/gottsuobin/cabinet/thumb/09588642/09656803/21530_7off.jpg?_ex=700x700",
+     "price": "3,740円",
+     "review": "★4.72",
+     "count": "531件",
+     "postage": "送料込み",
+     "shop": "西武・そごう ごっつお便",
+     "check": "予算とコース",
+     "body": [
+      "贈る相手と場面に合う",
+      "価格のコースを選ぶ。"
+     ],
+     "date": "2026/12/2"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "香典返し カタログギフト 高雅 リンドウ 6490円コース 法事",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/aikuru/cabinet/catalog-hyoushi/kou_5900.jpg?_ex=700x700",
+     "price": "4,980円",
+     "review": "★4.73",
+     "count": "515件",
+     "postage": "送料込み",
+     "shop": "ギフト工房 愛来-内祝・引出物通販",
+     "check": "のし・包装・カード",
+     "body": [
+      "のし・包装・メッセージカードに",
+      "対応しているか確認する。"
+     ],
+     "date": "2026/12/2"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "ACTUS カタログギフト 内祝い 結婚祝い 結婚内祝い 出産祝い",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/antina/cabinet/products_259/25987010_p2.jpg?_ex=700x700",
+     "price": "6,490円",
+     "review": "★4.80",
+     "count": "494件",
+     "postage": "送料込み",
+     "shop": "アンティナギフトスタジオ",
+     "check": "届け日と有効期限",
+     "body": [
+      "届け日の指定ができるか、",
+      "カタログの申込期限も見る。"
+     ],
+     "date": "2026/12/2"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "gottsuobin:10002628",
+     "rawName": "【期間限定クーポン7％】カタログギフト グルメ 内祝い 結婚祝い 出産祝い 出産内祝い お肉 5000円 1万円コース 2万円コース 5万円コース 引き出物 快気祝い 誕生日 新築祝い お返し ギフト 食べ物 送料無料 ごっつお便 百貨店 西武 そごう お歳暮 冬ギフト お歳暮",
+     "name": "カタログギフト グルメ 内祝い 結婚祝い 出産祝い 出産内祝い お肉",
+     "price": 3740,
+     "shop": "西武・そごう ごっつお便",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00twnro.p3pr257b.g00twnro.p3pr3503/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgottsuobin%2F21530%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgottsuobin%2Fi%2F10002628%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00twnro.p3pr257b.g00twnro.p3pr3503/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgottsuobin%2F21530%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgottsuobin%2Fi%2F10002628%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 531,
+     "reviewAverage": 4.72,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/gottsuobin/cabinet/thumb/09588642/09656803/21530_7off.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "aikuru:10097792",
+     "rawName": "香典返し カタログギフト 高雅 リンドウ 6490円コース 法事 法要 満中陰志 お返し 挨拶状・奉書無料 送料無料 ネコポス",
+     "name": "香典返し カタログギフト 高雅 リンドウ 6490円コース 法事",
+     "price": 4980,
+     "shop": "ギフト工房 愛来-内祝・引出物通販",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pye9o.p3pr24ad.g00pye9o.p3pr35b7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faikuru%2F10097792%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Faikuru%2Fi%2F10097792%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pye9o.p3pr24ad.g00pye9o.p3pr35b7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faikuru%2F10097792%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Faikuru%2Fi%2F10097792%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 515,
+     "reviewAverage": 4.73,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/aikuru/cabinet/catalog-hyoushi/kou_5900.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "antina:10004972",
+     "rawName": "【ポイント2倍】ACTUS カタログギフト＜KAZE(風)＞ 内祝い 結婚祝い 結婚内祝い 出産祝い 引き出物 カタログ ギフト グルメ おしゃれ 結婚 内祝 引出物 引越し祝い 引っ越し 新築祝い お返し アクタス",
+     "name": "ACTUS カタログギフト 内祝い 結婚祝い 結婚内祝い 出産祝い",
+     "price": 6490,
+     "shop": "アンティナギフトスタジオ",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rfaao.p3pr2e3f.g00rfaao.p3pr3ec2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fantina%2F11062010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fantina%2Fi%2F10004972%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rfaao.p3pr2e3f.g00rfaao.p3pr3ec2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fantina%2F11062010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fantina%2Fi%2F10004972%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 494,
+     "reviewAverage": 4.8,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/antina/cabinet/products_259/25987010_p2.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-02_s2_reel2_01.jpg",
+    "docs/media/2026-12-02_s2_reel2_02.jpg",
+    "docs/media/2026-12-02_s2_reel2_03.jpg",
+    "docs/media/2026-12-02_s2_reel2_04.jpg"
+   ],
+   "video": "docs/media/2026-12-02_s2_reel2.mp4"
   }
  ],
  "stories": [
@@ -13461,6 +13714,16 @@
     "docs/media/2026-12-01_story_s2.jpg"
    ],
    "media_id": "18131125828915303"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "ポチる前に！カタログギフトの確認リスト",
+   "head": "届け日と有効期限",
+   "status": "ready",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-02_story_s2.jpg"
+   ]
   }
  ]
 }
