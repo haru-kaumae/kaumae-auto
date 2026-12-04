@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04 01:46",
+ "updated": "2026-12-04 18:47",
  "followers": 42,
- "media": 80,
+ "media": 82,
  "posts": [
   {
    "date": "2026-11-02",
@@ -1268,6 +1268,53 @@
    "views": 5,
    "total_interactions": 0,
    "avg_watch": 12.3
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "2",
+   "kind": "reel",
+   "title": "加湿器選びで見落としやすい3つのこと",
+   "genre": "humid",
+   "likes": 0,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/reel/DggJydLtWvX/",
+   "reach": 1,
+   "saved": 0,
+   "shares": 0,
+   "views": 1,
+   "total_interactions": 0,
+   "avg_watch": 0.5
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "2",
+   "kind": "reel",
+   "title": "クロス、買う前にここ見て",
+   "genre": "clean",
+   "likes": 0,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/reel/DggJ3rWtrXI/",
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "views": 0,
+   "total_interactions": 0,
+   "avg_watch": 0.0
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "2",
+   "kind": "story",
+   "title": "クロス、買う前にここ見て",
+   "genre": "",
+   "likes": 0,
+   "comments": 0,
+   "permalink": "https://www.instagram.com/stories/kaumae._.memo/4044276210553674217",
+   "reach": null,
+   "saved": null,
+   "shares": null,
+   "views": null,
+   "total_interactions": null
   }
  ],
  "problems": [
