@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 18:47",
+ "updated": "2026-12-05 04:21",
  "followers": 42,
  "media": 82,
  "posts": [
@@ -1278,12 +1278,12 @@
    "likes": 0,
    "comments": 0,
    "permalink": "https://www.instagram.com/reel/DggJydLtWvX/",
-   "reach": 1,
+   "reach": 2,
    "saved": 0,
    "shares": 0,
-   "views": 1,
+   "views": 2,
    "total_interactions": 0,
-   "avg_watch": 0.5
+   "avg_watch": 0.6
   },
   {
    "date": "2026-12-04",
@@ -1294,12 +1294,12 @@
    "likes": 0,
    "comments": 0,
    "permalink": "https://www.instagram.com/reel/DggJ3rWtrXI/",
-   "reach": 0,
+   "reach": 39,
    "saved": 0,
    "shares": 0,
-   "views": 0,
+   "views": 39,
    "total_interactions": 0,
-   "avg_watch": 0.0
+   "avg_watch": 1.0
   },
   {
    "date": "2026-12-04",
