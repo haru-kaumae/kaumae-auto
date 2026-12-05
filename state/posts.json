@@ -13462,6 +13462,259 @@
    ],
    "video": "docs/media/2026-12-04_s2_reel2.mp4",
    "media_id": "18077077259777523"
+  },
+  {
+   "date": "2026-12-05",
+   "genre": "kitchen",
+   "title": "まな板を買う前の3チェック",
+   "caption": "【PR】まな板、買う前にここだけは確認👇\n\nまな板を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　置き場所を測る\n置きたい場所の幅・奥行・高さを測り、商品ページの外寸と比べる。\n\n✔ CHECK2　対応の表記を見る\n食洗機・電子レンジ・IHなど使いたい機器に対応しているか、商品ページの表記で確認する。\n\n✔ CHECK3　素材とお手入れを見る\n素材の名前と、お手入れ方法・使用上の注意の欄を読む。\n\n■ 例として、2026/12/5に楽天市場でレビューの多かった商品\n・まな板 丸いまな板 かまぼこ型 丸型 D型 抗菌 耐熱 熱湯消毒OK（EXCEPTION本店）2,480円、★4.58／7,567件\n・まな板 かまぼこ型 丸 グレージュ 黒 半月 まないた おしゃれ（e-kit(いーきっと)）1,580円、★4.71／7,447件\n・20:00～ 丸いまな板 耐熱 エラストマー まな板 かまぼこ型（京童工房(きょうわらべこうぼう)）1,996円、★4.71／5,490件\n\n※2026/12/5に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 まな板を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#まな板 #キッチングッズ #キッチン用品 #キッチン収納 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "キッチン用品｜買う前メモ",
+     "title": "まな板を買う前の\n3チェック",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "kitchen",
+     "topic": "まな板",
+     "pre": "買う前の",
+     "num": "3",
+     "post": "チェック",
+     "month": "2026.12月",
+     "seed": "2026-12-05101"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "まな板 丸いまな板 かまぼこ型 丸型 D型 抗菌 耐熱 熱湯消毒OK",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/exception5251/cabinet/11219683/11219687/main_image/c-00037.jpg?_ex=700x700",
+     "price": "2,480円",
+     "review": "★4.58",
+     "count": "7,567件",
+     "postage": "送料別",
+     "shop": "EXCEPTION本店",
+     "check": "置き場所を測る",
+     "body": [
+      "置きたい場所の幅・奥行・高さを測り、",
+      "商品ページの外寸と比べる。"
+     ],
+     "date": "2026/12/5"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "まな板 かまぼこ型 丸 グレージュ 黒 半月 まないた おしゃれ",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kit/cabinet/description/ek-dcb3/ek-dcb3_1_sale.jpg?_ex=700x700",
+     "price": "1,580円",
+     "review": "★4.71",
+     "count": "7,447件",
+     "postage": "送料込み",
+     "shop": "e-kit(いーきっと)",
+     "check": "対応の表記を見る",
+     "body": [
+      "食洗機・電子レンジ・IHなど",
+      "使いたい機器に対応しているか、",
+      "商品ページの表記で確認する。"
+     ],
+     "date": "2026/12/5"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "20:00～ 丸いまな板 耐熱 エラストマー まな板 かまぼこ型",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/eunicedress/cabinet/item2/euni-48r.jpg?_ex=700x700",
+     "price": "1,996円",
+     "review": "★4.71",
+     "count": "5,490件",
+     "postage": "送料込み",
+     "shop": "京童工房(きょうわらべこうぼう)",
+     "check": "素材とお手入れを見る",
+     "body": [
+      "素材の名前と、",
+      "お手入れ方法・使用上の注意の欄を読む。"
+     ],
+     "date": "2026/12/5"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "exception5251:10000492",
+     "rawName": "【楽天ランキング1位】まな板 丸いまな板 かまぼこ型 丸型 D型 抗菌 耐熱 熱湯消毒OK エラストマー やわらかい刃あたり 食洗機 乾燥機 対応 ノンスリップ 滑らない 両面利用可能 薄型 軽量 おしゃれ お手入れ簡単 M L c-00037",
+     "name": "まな板 丸いまな板 かまぼこ型 丸型 D型 抗菌 耐熱 熱湯消毒OK",
+     "price": 2480,
+     "shop": "EXCEPTION本店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00uaejo.p3pr2e38.g00uaejo.p3pr3450/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fexception5251%2Fc-00037%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fexception5251%2Fi%2F10000492%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00uaejo.p3pr2e38.g00uaejo.p3pr3450/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fexception5251%2Fc-00037%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fexception5251%2Fi%2F10000492%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 7567,
+     "reviewAverage": 4.58,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/exception5251/cabinet/11219683/11219687/main_image/c-00037.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "e-kit:10042755",
+     "rawName": "【最大700円OFF】 [圧倒的高評価] まな板 かまぼこ型 丸 グレージュ 黒 半月 まないた おしゃれ 食洗機対応 ゴム 丸いまな板 エラストマー 抗菌 滑らない カッティングボード 丸型 D型 丸まな板 円形 半円 かまぼこ 耐熱 薄型 軽量 [S/M/L ブラック/グレージュ] [CICADA]",
+     "name": "まな板 かまぼこ型 丸 グレージュ 黒 半月 まないた おしゃれ",
+     "price": 1580,
+     "shop": "e-kit(いーきっと)",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sw2co.p3pr220c.g00sw2co.p3pr3190/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kit%2Fek-dcb%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kit%2Fi%2F10042755%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sw2co.p3pr220c.g00sw2co.p3pr3190/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kit%2Fek-dcb%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kit%2Fi%2F10042755%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 7447,
+     "reviewAverage": 4.71,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kit/cabinet/description/ek-dcb3/ek-dcb3_1_sale.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "eunicedress:10001804",
+     "rawName": "12/4 20:00～【1点579円～ 71％OFFクーポンで】送料無料 楽天1位 丸いまな板 耐熱 エラストマー まな板 かまぼこ型 D型 抗菌 丸型 柔軟性 洗いやすい 食洗機対応 滑らない 両面利用可 おしゃれ 母の日 ブラック グレー ベージュ",
+     "name": "20:00～ 丸いまな板 耐熱 エラストマー まな板 かまぼこ型",
+     "price": 1996,
+     "shop": "京童工房(きょうわらべこうぼう)",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sv25o.p3pr2d05.g00sv25o.p3pr37f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feunicedress%2Feuni-48%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Feunicedress%2Fi%2F10001804%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sv25o.p3pr2d05.g00sv25o.p3pr37f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feunicedress%2Feuni-48%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Feunicedress%2Fi%2F10001804%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 5490,
+     "reviewAverage": 4.71,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/eunicedress/cabinet/item2/euni-48r.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-05_s2_reel1_01.jpg",
+    "docs/media/2026-12-05_s2_reel1_02.jpg",
+    "docs/media/2026-12-05_s2_reel1_03.jpg",
+    "docs/media/2026-12-05_s2_reel1_04.jpg"
+   ],
+   "video": "docs/media/2026-12-05_s2_reel1.mp4"
+  },
+  {
+   "date": "2026-12-05",
+   "genre": "gift",
+   "title": "ポチる前に！カタログギフトの確認リスト",
+   "caption": "【PR】カタログギフト、買う前にここだけは確認👇\n\nカタログギフトを選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　予算とコース\n贈る相手と場面に合う価格のコースを選ぶ。\n\n✔ CHECK2　のし・包装・カード\nのし・包装・メッセージカードに対応しているか確認する。\n\n✔ CHECK3　届け日と有効期限\n届け日の指定ができるか、カタログの申込期限も見る。\n\n■ 例として、2026/12/5に楽天市場でレビューの多かった商品\n・神戸牛 特選 カタログギフト 5000円コース（神戸牛専門店 辰屋）5,500円、★4.78／491件\n・カタログギフト 高評価レビュー多数 お祝い返し お中元 お歳暮（ギフトなごみや楽天市場店）8,030円、★4.52／487件\n・出産祝い カタログギフト 内祝い リンベル チャオ Ciao（【公式】ギフトフィールドマリー）3,740円、★4.73／481件\n\n※2026/12/5に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 カタログギフトを選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#カタログギフト #ギフト #カタログギフト #贈り物 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "カタログギフト｜買う前メモ",
+     "title": "ポチる前に！\nカタログギフトの\n確認リスト",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "gift",
+     "topic": "カタログギフト",
+     "pre": "ポチる前に！",
+     "num": "3",
+     "post": "つの確認",
+     "month": "2026.12月",
+     "seed": "2026-12-05102"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "神戸牛 特選 カタログギフト 5000円コース",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/kobebeef/cabinet/main_pup1204/cat05_new2026v3.jpg?_ex=700x700",
+     "price": "5,500円",
+     "review": "★4.78",
+     "count": "491件",
+     "postage": "送料込み",
+     "shop": "神戸牛専門店 辰屋",
+     "check": "予算とコース",
+     "body": [
+      "贈る相手と場面に合う",
+      "価格のコースを選ぶ。"
+     ],
+     "date": "2026/12/5"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "カタログギフト 高評価レビュー多数 お祝い返し お中元 お歳暮",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/giftnagomiya/cabinet/img/premium_25/na-110.jpg?_ex=700x700",
+     "price": "8,030円",
+     "review": "★4.52",
+     "count": "487件",
+     "postage": "送料込み",
+     "shop": "ギフトなごみや楽天市場店",
+     "check": "のし・包装・カード",
+     "body": [
+      "のし・包装・メッセージカードに",
+      "対応しているか確認する。"
+     ],
+     "date": "2026/12/5"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "出産祝い カタログギフト 内祝い リンベル チャオ Ciao",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/marry-gift/cabinet/ringbell/rgr-ciao_1.jpg?_ex=700x700",
+     "price": "3,740円",
+     "review": "★4.73",
+     "count": "481件",
+     "postage": "送料別",
+     "shop": "【公式】ギフトフィールドマリー",
+     "check": "届け日と有効期限",
+     "body": [
+      "届け日の指定ができるか、",
+      "カタログの申込期限も見る。"
+     ],
+     "date": "2026/12/5"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "kobebeef:10000372",
+     "rawName": "【P10倍11日am2時まで】神戸牛 特選 カタログギフト 5000円コース 送料無料【ギフト 御歳暮 お歳暮 プレゼント ギフト券 ギフトカタログ グルメ 内祝い お返し お祝い 誕生日 結婚祝い 引き出物 出産祝い 結婚内祝い 出産内祝い 香典返し 景品 牛肉 肉】",
+     "name": "神戸牛 特選 カタログギフト 5000円コース",
+     "price": 5500,
+     "shop": "神戸牛専門店 辰屋",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q27so.p3pr277e.g00q27so.p3pr33c9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkobebeef%2Fcat05%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkobebeef%2Fi%2F10000372%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q27so.p3pr277e.g00q27so.p3pr33c9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkobebeef%2Fcat05%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkobebeef%2Fi%2F10000372%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 491,
+     "reviewAverage": 4.78,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kobebeef/cabinet/main_pup1204/cat05_new2026v3.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "giftnagomiya:10000781",
+     "rawName": "カタログギフト 33％OFF 高評価レビュー多数 お祝い返し お中元 お歳暮 出産内祝い 引き出物 高級人気プレミアムカタログギフト 11990円コース 送料無料 ※表紙画像・掲載商品画像はイメージ画像となります。",
+     "name": "カタログギフト 高評価レビュー多数 お祝い返し お中元 お歳暮",
+     "price": 8030,
+     "shop": "ギフトなごみや楽天市場店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qikjo.p3pr2589.g00qikjo.p3pr3742/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgiftnagomiya%2Fna-110%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgiftnagomiya%2Fi%2F10000781%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qikjo.p3pr2589.g00qikjo.p3pr3742/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgiftnagomiya%2Fna-110%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgiftnagomiya%2Fi%2F10000781%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 487,
+     "reviewAverage": 4.52,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/giftnagomiya/cabinet/img/premium_25/na-110.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "marry-gift:10061370",
+     "rawName": "【高評価4.73】＼2023 年間ベストショップ受賞／出産祝い カタログギフト 内祝い リンベル チャオ Ciao 全6コース 3000円 5000円 1万円 3万円 コース リンベルカタログギフト 出産内祝い お祝い お返し プレゼント 男の子 女の子 赤ちゃん ベビー用品 お歳暮 クリスマス",
+     "name": "出産祝い カタログギフト 内祝い リンベル チャオ Ciao",
+     "price": 3740,
+     "shop": "【公式】ギフトフィールドマリー",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qa7ro.p3pr2564.g00qa7ro.p3pr3a1d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmarry-gift%2Frg_ciao_hohoemi%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmarry-gift%2Fi%2F10061370%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qa7ro.p3pr2564.g00qa7ro.p3pr3a1d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmarry-gift%2Frg_ciao_hohoemi%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmarry-gift%2Fi%2F10061370%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 481,
+     "reviewAverage": 4.73,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/marry-gift/cabinet/ringbell/rgr-ciao_1.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-05_s2_reel2_01.jpg",
+    "docs/media/2026-12-05_s2_reel2_02.jpg",
+    "docs/media/2026-12-05_s2_reel2_03.jpg",
+    "docs/media/2026-12-05_s2_reel2_04.jpg"
+   ],
+   "video": "docs/media/2026-12-05_s2_reel2.mp4"
   }
  ],
  "stories": [
@@ -13994,6 +14247,16 @@
     "docs/media/2026-12-04_story_s2.jpg"
    ],
    "media_id": "18378393256246820"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "ポチる前に！カタログギフトの確認リスト",
+   "head": "届け日と有効期限",
+   "status": "ready",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-05_story_s2.jpg"
+   ]
   }
  ]
 }
