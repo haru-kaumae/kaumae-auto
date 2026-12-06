@@ -13715,6 +13715,259 @@
     "docs/media/2026-12-05_s2_reel2_04.jpg"
    ],
    "video": "docs/media/2026-12-05_s2_reel2.mp4"
+  },
+  {
+   "date": "2026-12-06",
+   "genre": "sweets",
+   "title": "ミックスナッツ選びで見落としやすい3つのこと",
+   "caption": "【PR】ミックスナッツ、買う前にここだけは確認👇\n\nミックスナッツを選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　内容量と賞味期限\n量と、届いてからの賞味期限の目安を確認する。\n\n✔ CHECK2　保存方法\n常温・冷蔵・冷凍のどれか。冷凍なら冷凍庫の空きを先に見る。\n\n✔ CHECK3　アレルギー表示\n原材料とアレルギー表示を商品ページとパッケージで確認する。\n\n■ 例として、2026/12/6に楽天市場でレビューの多かった商品\n・無添加 ごちそうミックスナッツ 2種類のグレードから選べる ⇒ or（祖の食庵）1,399円、★4.62／3,097件\n・ミックスナッツ 無添加 無塩 素焼き ナッツ 小分け 個包装 ナッツ（ナッツクリエイト このみみ）1,480円、★4.74／2,940件\n・ミックスナッツ 700g 無塩 5種ミックスナッツ 健康効果（食と暮らしにPlus らびっとらん）1,480円、★4.59／2,818件\n\n※2026/12/6に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 ミックスナッツを選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#ミックスナッツ #お取り寄せ #おやつ #楽天グルメ #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "おやつ・お取り寄せ｜買う前メモ",
+     "title": "ミックスナッツ選びで\n見落としやすい\n3つのこと",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "sweets",
+     "topic": "ミックスナッツ",
+     "pre": "見落としやすい",
+     "num": "3",
+     "post": "つのこと",
+     "month": "2026.12月",
+     "seed": "2026-12-06103"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "無添加 ごちそうミックスナッツ 2種類のグレードから選べる ⇒ or",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/sonoshokuan/cabinet/item/nuts/imgrc0085637482.jpg?_ex=700x700",
+     "price": "1,399円",
+     "review": "★4.62",
+     "count": "3,097件",
+     "postage": "送料別",
+     "shop": "祖の食庵",
+     "check": "内容量と賞味期限",
+     "body": [
+      "量と、届いてからの",
+      "賞味期限の目安を確認する。"
+     ],
+     "date": "2026/12/6"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "ミックスナッツ 無添加 無塩 素焼き ナッツ 小分け 個包装 ナッツ",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/konomimi/cabinet/08131161/6mixnuts-00.jpg?_ex=700x700",
+     "price": "1,480円",
+     "review": "★4.74",
+     "count": "2,940件",
+     "postage": "送料別",
+     "shop": "ナッツクリエイト このみみ",
+     "check": "保存方法",
+     "body": [
+      "常温・冷蔵・冷凍のどれか。",
+      "冷凍なら冷凍庫の空きを先に見る。"
+     ],
+     "date": "2026/12/6"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "ミックスナッツ 700g 無塩 5種ミックスナッツ 健康効果",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/rabbitrun/cabinet/nuts/4972151075168/5mixnuts700_01.jpg?_ex=700x700",
+     "price": "1,480円",
+     "review": "★4.59",
+     "count": "2,818件",
+     "postage": "送料込み",
+     "shop": "食と暮らしにPlus らびっとらん",
+     "check": "アレルギー表示",
+     "body": [
+      "原材料とアレルギー表示を",
+      "商品ページとパッケージで確認する。"
+     ],
+     "date": "2026/12/6"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "sonoshokuan:10000001",
+     "rawName": "楽天ランキング1位獲得！無添加（無塩＆無油）ごちそうミックスナッツ 2種類のグレードから選べる！⇒【プレミアム8種類300g】or【ボリューム満点4種類450g】 よりどりまとめ買いクーポン対象商品！【受賞記念セール】",
+     "name": "無添加 ごちそうミックスナッツ 2種類のグレードから選べる ⇒ or",
+     "price": 1399,
+     "shop": "祖の食庵",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u0eto.p3pr2548.g00u0eto.p3pr3d12/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsonoshokuan%2F900010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsonoshokuan%2Fi%2F10000001%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u0eto.p3pr2548.g00u0eto.p3pr3d12/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsonoshokuan%2F900010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsonoshokuan%2Fi%2F10000001%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 3097,
+     "reviewAverage": 4.62,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sonoshokuan/cabinet/item/nuts/imgrc0085637482.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "konomimi:10000126",
+     "rawName": "送料無料 ミックスナッツ 無添加 無塩 素焼き ナッツ 小分け 個包装 ナッツ 256g 320g (個包装込み） ミックスナッツ ピーカンナッツ アーモンド ピスタチオ カシューナッツ マカダミア ヘーゼルナッツ このみみ Premium 贅沢6種のミックスナッツ オイル不使用 間食",
+     "name": "ミックスナッツ 無添加 無塩 素焼き ナッツ 小分け 個包装 ナッツ",
+     "price": 1480,
+     "shop": "ナッツクリエイト このみみ",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tncoo.p3pr25fd.g00tncoo.p3pr3b29/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkonomimi%2F111%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkonomimi%2Fi%2F10000126%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tncoo.p3pr25fd.g00tncoo.p3pr3b29/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkonomimi%2F111%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkonomimi%2Fi%2F10000126%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 2940,
+     "reviewAverage": 4.74,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/konomimi/cabinet/08131161/6mixnuts-00.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "rabbitrun:10000155",
+     "rawName": "【5%OFFクーポン配布中♪ 12/11 1:59まで】 ミックスナッツ 700g 無塩 送料無料 5種ミックスナッツ 健康効果 スーパーフード ヘルシー ロカボ 美容 カシューナッツ アーモンド くるみ クルミ ピーカンナッツ ピーナッツ ペカンナッツ",
+     "name": "ミックスナッツ 700g 無塩 5種ミックスナッツ 健康効果",
+     "price": 1480,
+     "shop": "食と暮らしにPlus らびっとらん",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tzdbo.p3pr2fcc.g00tzdbo.p3pr319b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frabbitrun%2F10000075-o%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frabbitrun%2Fi%2F10000155%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tzdbo.p3pr2fcc.g00tzdbo.p3pr319b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frabbitrun%2F10000075-o%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frabbitrun%2Fi%2F10000155%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 2818,
+     "reviewAverage": 4.59,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rabbitrun/cabinet/nuts/4972151075168/5mixnuts700_01.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-06_s2_reel1_01.jpg",
+    "docs/media/2026-12-06_s2_reel1_02.jpg",
+    "docs/media/2026-12-06_s2_reel1_03.jpg",
+    "docs/media/2026-12-06_s2_reel1_04.jpg"
+   ],
+   "video": "docs/media/2026-12-06_s2_reel1.mp4"
+  },
+  {
+   "date": "2026-12-06",
+   "genre": "storage",
+   "title": "ラック、買う前にここ見て",
+   "caption": "【PR】ラック、買う前にここだけは確認👇\n\nラックを選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　置き場所の3か所を測る\n幅・奥行・高さを測る。扉や引き出しが開く範囲も忘れずに。\n\n✔ CHECK2　内寸と外寸を分けて見る\n入れたい物は「内寸」、置き場所は「外寸」と比べる。\n\n✔ CHECK3　耐荷重を確認\n上に物を置く・重い物を入れるなら耐荷重の表記を確認する。書かれていなければ問い合わせる。\n\n■ 例として、2026/12/6に楽天市場でレビューの多かった商品\n・オープンラック 木製 幅60 奥行30 スリム ブラック ホワイト（LikeAiインテリア家具と雑貨）5,580円、★4.21／1,794件\n・ランドリーラック 突っ張り 防水パン 棚 3段 洗濯機ラック 幅60（ヤマソロ 楽天市場店）10,620円、★4.30／1,729件\n・本棚 ラック 収納 ブックシェルフ コミック収納 コミックラック（MODEL(インテリア・雑貨)）5,580円、★4.24／1,695件\n\n※2026/12/6に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 ラックを選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#ラック #収納 #収納アイデア #整理整頓 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "収納家具｜買う前メモ",
+     "title": "ラック、\n買う前に\nここ見て",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "storage",
+     "topic": "ラック",
+     "pre": "買う前にここ見て",
+     "num": "3",
+     "post": "チェック",
+     "month": "2026.12月",
+     "seed": "2026-12-06104"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "オープンラック 木製 幅60 奥行30 スリム ブラック ホワイト",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/bon-like/cabinet/living-dining3/z110929y1401lss.jpg?_ex=700x700",
+     "price": "5,580円",
+     "review": "★4.21",
+     "count": "1,794件",
+     "postage": "送料込み",
+     "shop": "LikeAiインテリア家具と雑貨",
+     "check": "置き場所の3か所を測る",
+     "body": [
+      "幅・奥行・高さを測る。",
+      "扉や引き出しが開く範囲も忘れずに。"
+     ],
+     "date": "2026/12/6"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "ランドリーラック 突っ張り 防水パン 棚 3段 洗濯機ラック 幅60",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/alamode/cabinet/event261224_thum1/78-3690.jpg?_ex=700x700",
+     "price": "10,620円",
+     "review": "★4.30",
+     "count": "1,729件",
+     "postage": "送料込み",
+     "shop": "ヤマソロ 楽天市場店",
+     "check": "内寸と外寸を分けて見る",
+     "body": [
+      "入れたい物は「内寸」、",
+      "置き場所は「外寸」と比べる。"
+     ],
+     "date": "2026/12/6"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "本棚 ラック 収納 ブックシェルフ コミック収納 コミックラック",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/model-bon/cabinet/other3/z081114s1401.jpg?_ex=700x700",
+     "price": "5,580円",
+     "review": "★4.24",
+     "count": "1,695件",
+     "postage": "送料込み",
+     "shop": "MODEL(インテリア・雑貨)",
+     "check": "耐荷重を確認",
+     "body": [
+      "上に物を置く・重い物を入れるなら",
+      "耐荷重の表記を確認する。",
+      "書かれていなければ問い合わせる。"
+     ],
+     "date": "2026/12/6"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "bon-like:10007093",
+     "rawName": "オープンラック 木製 幅60 奥行30 スリム ブラック ホワイト 2段 3段 ブックシェルフ 絵本棚 絵本ラック おもちゃ箱 絵本 収納 シェルフ ブックラック CD収納 DVD収納 コミックラック 本棚 ラック 黒 ランドセル おしゃれ 【組立品/完成品が選べる】",
+     "name": "オープンラック 木製 幅60 奥行30 スリム ブラック ホワイト",
+     "price": 5580,
+     "shop": "LikeAiインテリア家具と雑貨",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qlg2o.p3pr255c.g00qlg2o.p3pr3966/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbon-like%2Fabr920093%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbon-like%2Fi%2F10007093%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qlg2o.p3pr255c.g00qlg2o.p3pr3966/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbon-like%2Fabr920093%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbon-like%2Fi%2F10007093%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1794,
+     "reviewAverage": 4.21,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bon-like/cabinet/living-dining3/z110929y1401lss.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "alamode:10021350",
+     "rawName": "【楽天スーパーSALE限定特別価格】ランドリーラック 突っ張り 防水パン 棚 3段 洗濯機ラック 幅60 スリム ランドリー収納 洗面所 収納 伸縮 北欧 おしゃれ ランドリー ラック 脱衣所 洗濯機 隙間 壁面収納 ウォールラック エコー Echo",
+     "name": "ランドリーラック 突っ張り 防水パン 棚 3段 洗濯機ラック 幅60",
+     "price": 10620,
+     "shop": "ヤマソロ 楽天市場店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pum9o.p3pr231f.g00pum9o.p3pr3855/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falamode%2F78-3690%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Falamode%2Fi%2F10021350%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pum9o.p3pr231f.g00pum9o.p3pr3855/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falamode%2F78-3690%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Falamode%2Fi%2F10021350%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1729,
+     "reviewAverage": 4.3,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/alamode/cabinet/event261224_thum1/78-3690.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "model-bon:10001317",
+     "rawName": "本棚 ラック 収納 ブックシェルフ コミック収納 コミックラック 木製 漫画収納 スリム 薄型 文庫本 オープンラック 幅60 高さ90cm おしゃれ オシャレ カラーボックス 4段 キッズ こども 北欧 ホワイト オーク ウォールナット ブラック 白 【組立品/完成品が選べる】",
+     "name": "本棚 ラック 収納 ブックシェルフ コミック収納 コミックラック",
+     "price": 5580,
+     "shop": "MODEL(インテリア・雑貨)",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qe32o.p3pr281e.g00qe32o.p3pr3fb6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmodel-bon%2Fmokusei-multi-rack%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmodel-bon%2Fi%2F10001317%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qe32o.p3pr281e.g00qe32o.p3pr3fb6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmodel-bon%2Fmokusei-multi-rack%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmodel-bon%2Fi%2F10001317%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1695,
+     "reviewAverage": 4.24,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/model-bon/cabinet/other3/z081114s1401.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-06_s2_reel2_01.jpg",
+    "docs/media/2026-12-06_s2_reel2_02.jpg",
+    "docs/media/2026-12-06_s2_reel2_03.jpg",
+    "docs/media/2026-12-06_s2_reel2_04.jpg"
+   ],
+   "video": "docs/media/2026-12-06_s2_reel2.mp4"
   }
  ],
  "stories": [
@@ -14256,6 +14509,16 @@
    "slot": "2",
    "images": [
     "docs/media/2026-12-05_story_s2.jpg"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "title": "ラック、買う前にここ見て",
+   "head": "置き場所の3か所を測る",
+   "status": "ready",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-06_story_s2.jpg"
    ]
   }
  ]
