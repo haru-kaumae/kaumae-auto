@@ -13989,6 +13989,261 @@
     "docs/media/2026-12-06_s2_reel2_04.jpg"
    ],
    "video": "docs/media/2026-12-06_s2_reel2.mp4"
+  },
+  {
+   "date": "2026-12-07",
+   "genre": "humid",
+   "title": "加湿器を買う前の3チェック",
+   "caption": "【PR】加湿器、買う前にここだけは確認👇\n\n加湿器を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　加湿方式を確認\n気化式・スチーム式・超音波式・ハイブリッド式などの方式を商品ページの仕様欄で確認する。\n\n✔ CHECK2　適用畳数を確認\n木造とプレハブ（鉄骨）で適用畳数が違うことが多い。使う部屋の広さと比べる。\n\n✔ CHECK3　給水とお手入れ\n上から給水か、タンクを外すか。フィルター交換の有無も見る。\n\n■ 例として、2026/12/7に楽天市場でレビューの多かった商品\n・加湿器 コードレス 卓上 加湿器 大容量600ml 枕元 卓上加湿器（LAMA Store 楽天市場店）1,880円、★4.25／1,172件\n・加湿器 卓上加湿器 アロマ加湿器 ダブル噴霧 ミスト 加湿器（名城インテリ）2,380円、★4.46／1,103件\n・加湿器 卓上 ハイブリッド式 おしゃれ 上部給水 大容量 3.8L（ウエノ電器 楽天市場店）12,800円、★4.38／883件\n\n※2026/12/7に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 加湿器を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#加湿器 #加湿器 #乾燥対策 #季節家電 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "加湿器｜買う前メモ",
+     "title": "加湿器を買う前の\n3チェック",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "humid",
+     "topic": "加湿器",
+     "pre": "買う前の",
+     "num": "3",
+     "post": "チェック",
+     "month": "2026.12月",
+     "seed": "2026-12-07105"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "加湿器 コードレス 卓上 加湿器 大容量600ml 枕元 卓上加湿器",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/la-ma/cabinet/j/j302090/j302090.jpg?_ex=700x700",
+     "price": "1,880円",
+     "review": "★4.25",
+     "count": "1,172件",
+     "postage": "送料別",
+     "shop": "LAMA Store 楽天市場店",
+     "check": "加湿方式を確認",
+     "body": [
+      "気化式・スチーム式・超音波式・",
+      "ハイブリッド式などの方式を",
+      "商品ページの仕様欄で確認する。"
+     ],
+     "date": "2026/12/7"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "加湿器 卓上加湿器 アロマ加湿器 ダブル噴霧 ミスト 加湿器",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/meijo/cabinet/11282825/12530720/imgrc0086678938.jpg?_ex=700x700",
+     "price": "2,380円",
+     "review": "★4.46",
+     "count": "1,103件",
+     "postage": "送料込み",
+     "shop": "名城インテリ",
+     "check": "適用畳数を確認",
+     "body": [
+      "木造とプレハブ（鉄骨）で",
+      "適用畳数が違うことが多い。",
+      "使う部屋の広さと比べる。"
+     ],
+     "date": "2026/12/7"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "加湿器 卓上 ハイブリッド式 おしゃれ 上部給水 大容量 3.8L",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/u-denki/cabinet/ranking/imgrc0107552945.jpg?_ex=700x700",
+     "price": "12,800円",
+     "review": "★4.38",
+     "count": "883件",
+     "postage": "送料込み",
+     "shop": "ウエノ電器 楽天市場店",
+     "check": "給水とお手入れ",
+     "body": [
+      "上から給水か、タンクを外すか。",
+      "フィルター交換の有無も見る。"
+     ],
+     "date": "2026/12/7"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "la-ma:10000978",
+     "rawName": "クーポン利用で最安1,780円【楽天第1位】加湿器 コードレス 卓上 加湿器 大容量600ml 枕元 卓上加湿器 静音 小型 加湿器 LEDライト ミニ加湿器 ミスト化 モード調節 上部給水 超音波 コンパクト お手入れ簡単 おしゃれ 乾燥対策オフィス寝室",
+     "name": "加湿器 コードレス 卓上 加湿器 大容量600ml 枕元 卓上加湿器",
+     "price": 1880,
+     "shop": "LAMA Store 楽天市場店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00t69do.p3pr20d0.g00t69do.p3pr372e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fla-ma%2Fj302090%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fla-ma%2Fi%2F10000978%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00t69do.p3pr20d0.g00t69do.p3pr372e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fla-ma%2Fj302090%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fla-ma%2Fi%2F10000978%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1172,
+     "reviewAverage": 4.25,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/la-ma/cabinet/j/j302090/j302090.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "meijo:10000000",
+     "rawName": "★スーパーSALE限定クーポン2280円★加湿器 卓上加湿器 アロマ加湿器 2/5/8h自動OFFタイマー ダブル噴霧 ミスト 加湿器 超音波式 マイナスイオン 次亜塩素酸水対応 コードレス 加湿器 ミニ加湿器 空焚き防止 充電式 連続加湿 静音 ナイトライト 部屋寝室 車載加湿器 乾燥対策",
+     "name": "加湿器 卓上加湿器 アロマ加湿器 ダブル噴霧 ミスト 加湿器",
+     "price": 2380,
+     "shop": "名城インテリ",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00uncuo.p3pr29d2.g00uncuo.p3pr38d1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmeijo%2Fjsq01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmeijo%2Fi%2F10000000%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00uncuo.p3pr29d2.g00uncuo.p3pr38d1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmeijo%2Fjsq01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmeijo%2Fi%2F10000000%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1103,
+     "reviewAverage": 4.46,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/meijo/cabinet/11282825/12530720/imgrc0086678938.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "u-denki:10034107",
+     "rawName": "＼楽天1位／ 加湿器 卓上 ハイブリッド式 おしゃれ 上部給水 大容量 3.8L 静音 パワフル加湿 加湿で省エネ 15畳 お手入れ簡単 静電タッチパネル おやすみモード 切タイマー 加熱超音波式 乾燥 冬 AHM-HU55A アイリスオーヤマ *【1112K】",
+     "name": "加湿器 卓上 ハイブリッド式 おしゃれ 上部給水 大容量 3.8L",
+     "price": 12800,
+     "shop": "ウエノ電器 楽天市場店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00su2mo.p3pr2d35.g00su2mo.p3pr3da4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fu-denki%2F517428%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fu-denki%2Fi%2F10034107%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00su2mo.p3pr2d35.g00su2mo.p3pr3da4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fu-denki%2F517428%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fu-denki%2Fi%2F10034107%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 883,
+     "reviewAverage": 4.38,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/u-denki/cabinet/ranking/imgrc0107552945.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-07_s2_reel1_01.jpg",
+    "docs/media/2026-12-07_s2_reel1_02.jpg",
+    "docs/media/2026-12-07_s2_reel1_03.jpg",
+    "docs/media/2026-12-07_s2_reel1_04.jpg"
+   ],
+   "video": "docs/media/2026-12-07_s2_reel1.mp4"
+  },
+  {
+   "date": "2026-12-07",
+   "genre": "blanket",
+   "title": "ポチる前に！電気毛布の確認リスト",
+   "caption": "【PR】電気毛布、買う前にここだけは確認👇\n\n電気毛布を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　サイズと使い方\n敷き用・掛け用・兼用のどれか、サイズとあわせて確認する。\n\n✔ CHECK2　消費電力と電気代の目安\n消費電力（W）と、電気代の目安が書かれていれば計算の前提（単価）も見る。\n\n✔ CHECK3　洗濯と使用上の注意\n洗濯できるか、乾燥機の可否、折り曲げなどの注意を読む。\n\n■ 例として、2026/12/7に楽天市場でレビューの多かった商品\n・着る毛布 電気毛布 ブランケット 着る電気毛布 curun クルン（KURASHI NO KATACHI）15,900円、★4.41／363件\n・電気毛布 電磁波カット 掛け敷き 洗える ひざ掛け タイマー（AICORP）4,990円、★4.67／329件\n・電気毛布 洗える 電気毛布 掛け敷き 毛布 敷き 電気毛布 掛け（RAKINO楽天市場店）3,780円、★4.50／326件\n\n※2026/12/7に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 電気毛布を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#電気毛布 #寒さ対策 #冬支度 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "電気毛布｜買う前メモ",
+     "title": "ポチる前に！\n電気毛布の\n確認リスト",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "blanket",
+     "topic": "電気毛布",
+     "pre": "ポチる前に！",
+     "num": "3",
+     "post": "つの確認",
+     "month": "2026.12月",
+     "seed": "2026-12-07106"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "着る毛布 電気毛布 ブランケット 着る電気毛布 curun クルン",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/ffws/cabinet/mbimg-ib/333-3/33300017_m_2.jpg?_ex=700x700",
+     "price": "15,900円",
+     "review": "★4.41",
+     "count": "363件",
+     "postage": "送料込み",
+     "shop": "KURASHI NO KATACHI",
+     "check": "サイズと使い方",
+     "body": [
+      "敷き用・掛け用・兼用のどれか、",
+      "サイズとあわせて確認する。"
+     ],
+     "date": "2026/12/7"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "電気毛布 電磁波カット 掛け敷き 洗える ひざ掛け タイマー",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/ai-corp/cabinet/jrt02/1030-1.jpg?_ex=700x700",
+     "price": "4,990円",
+     "review": "★4.67",
+     "count": "329件",
+     "postage": "送料込み",
+     "shop": "AICORP",
+     "check": "消費電力と電気代の目安",
+     "body": [
+      "消費電力（W）と、",
+      "電気代の目安が書かれていれば",
+      "計算の前提（単価）も見る。"
+     ],
+     "date": "2026/12/7"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "電気毛布 洗える 電気毛布 掛け敷き 毛布 敷き 電気毛布 掛け",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/snailax-shop/cabinet/2024-09-23/23817-1.jpg?_ex=700x700",
+     "price": "3,780円",
+     "review": "★4.50",
+     "count": "326件",
+     "postage": "送料込み",
+     "shop": "RAKINO楽天市場店",
+     "check": "洗濯と使用上の注意",
+     "body": [
+      "洗濯できるか、乾燥機の可否、",
+      "折り曲げなどの注意を読む。"
+     ],
+     "date": "2026/12/7"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "ffws:10017671",
+     "rawName": "【10%OFFクーポン対象！】着る毛布 電気毛布 ブランケット 着る電気毛布 curun クルン アーバンスタイル ノルディックスタイル 140x140cm レギュラーサイズ 電気ブランケット 電気ひざ掛け あったか 北欧 洗濯 洗える 柔らか 日本製 着る電気毛布",
+     "name": "着る毛布 電気毛布 ブランケット 着る電気毛布 curun クルン",
+     "price": 15900,
+     "shop": "KURASHI NO KATACHI",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qntmo.p3pr21b2.g00qntmo.p3pr3ce5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fffws%2F33300017%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fffws%2Fi%2F10017671%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qntmo.p3pr21b2.g00qntmo.p3pr3ce5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fffws%2F33300017%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fffws%2Fi%2F10017671%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 363,
+     "reviewAverage": 4.41,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ffws/cabinet/mbimg-ib/333-3/33300017_m_2.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "ai-corp:10000142",
+     "rawName": "【楽天1位】電気毛布 電磁波カット 掛け敷き 洗える ひざ掛け タイマー 電熱毛布 電気ブランケット ホットカーペット 毛布 省エネ タイマー 電気カーペット ダニ退治 フランネル 丸洗い 敷き キャンプ 持運び 暖かい 毛布 ブランケット 冬 テント セット",
+     "name": "電気毛布 電磁波カット 掛け敷き 洗える ひざ掛け タイマー",
+     "price": 4990,
+     "shop": "AICORP",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00twjxo.p3pr2009.g00twjxo.p3pr3d0d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fai-corp%2Faijrt02ae%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fai-corp%2Fi%2F10000142%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00twjxo.p3pr2009.g00twjxo.p3pr3d0d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fai-corp%2Faijrt02ae%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fai-corp%2Fi%2F10000142%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 329,
+     "reviewAverage": 4.67,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ai-corp/cabinet/jrt02/1030-1.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "snailax-shop:10000119",
+     "rawName": "＼★SS期間限定クーポン有り★／【温度調節＆タイマー】 電気毛布 洗える 電気毛布 掛け敷き 毛布 敷き 電気毛布 掛け 電気ブランケット 毛布 ブランケット 頭寒足熱 タイマー付き 5段階温度調節 ダニ退治 丸洗い 省エネ 電気ひざ掛け 膝掛け チェック柄 140×80cm",
+     "name": "電気毛布 洗える 電気毛布 掛け敷き 毛布 敷き 電気毛布 掛け",
+     "price": 3780,
+     "shop": "RAKINO楽天市場店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ubb9o.p3pr20d4.g00ubb9o.p3pr3444/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsnailax-shop%2F23817%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsnailax-shop%2Fi%2F10000119%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ubb9o.p3pr20d4.g00ubb9o.p3pr3444/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsnailax-shop%2F23817%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsnailax-shop%2Fi%2F10000119%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 326,
+     "reviewAverage": 4.5,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/snailax-shop/cabinet/2024-09-23/23817-1.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-07_s2_reel2_01.jpg",
+    "docs/media/2026-12-07_s2_reel2_02.jpg",
+    "docs/media/2026-12-07_s2_reel2_03.jpg",
+    "docs/media/2026-12-07_s2_reel2_04.jpg"
+   ],
+   "video": "docs/media/2026-12-07_s2_reel2.mp4"
   }
  ],
  "stories": [
@@ -14540,6 +14795,16 @@
    "slot": "2",
    "images": [
     "docs/media/2026-12-06_story_s2.jpg"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "title": "ポチる前に！電気毛布の確認リスト",
+   "head": "消費電力と電気代の目安",
+   "status": "ready",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-07_story_s2.jpg"
    ]
   }
  ]
