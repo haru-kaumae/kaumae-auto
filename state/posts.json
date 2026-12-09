@@ -14497,6 +14497,261 @@
     "docs/media/2026-12-08_s2_reel2_04.jpg"
    ],
    "video": "docs/media/2026-12-08_s2_reel2.mp4"
+  },
+  {
+   "date": "2026-12-09",
+   "genre": "humid",
+   "title": "加湿器を買う前の3チェック",
+   "caption": "【PR】加湿器、買う前にここだけは確認👇\n\n加湿器を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　加湿方式を確認\n気化式・スチーム式・超音波式・ハイブリッド式などの方式を商品ページの仕様欄で確認する。\n\n✔ CHECK2　適用畳数を確認\n木造とプレハブ（鉄骨）で適用畳数が違うことが多い。使う部屋の広さと比べる。\n\n✔ CHECK3　給水とお手入れ\n上から給水か、タンクを外すか。フィルター交換の有無も見る。\n\n■ 例として、2026/12/9に楽天市場でレビューの多かった商品\n・超音波式 加湿器 上部給水 アロマ 卓上 小型 スリム エレス（インテリアショップroomy garden）8,140円、★4.41／334件\n・加湿器 卓上 4.4L 大容量 ハイブリッド加湿器 卓上加湿器（NATURAL SLEEP LABO）6,999円、★4.24／333件\n・加湿器 ハイブリッド加湿器 上部給水 卓上加湿器 3重除菌 6L（vision shop）6,980円、★4.31／313件\n\n※2026/12/9に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 加湿器を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#加湿器 #加湿器 #乾燥対策 #季節家電 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "加湿器｜買う前メモ",
+     "title": "加湿器を買う前の\n3チェック",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "humid",
+     "topic": "加湿器",
+     "pre": "買う前の",
+     "num": "3",
+     "post": "チェック",
+     "month": "2026.12月",
+     "seed": "2026-12-09109"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "超音波式 加湿器 上部給水 アロマ 卓上 小型 スリム エレス",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/roomy-garden/cabinet/500cart_all/500cart_11g/p10n-7/elc2011-rx008-1_gt02.jpg?_ex=700x700",
+     "price": "8,140円",
+     "review": "★4.41",
+     "count": "334件",
+     "postage": "送料込み",
+     "shop": "インテリアショップroomy garden",
+     "check": "加湿方式を確認",
+     "body": [
+      "気化式・スチーム式・超音波式・",
+      "ハイブリッド式などの方式を",
+      "商品ページの仕様欄で確認する。"
+     ],
+     "date": "2026/12/9"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "加湿器 卓上 4.4L 大容量 ハイブリッド加湿器 卓上加湿器",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/arianza/cabinet/htjs-007_th.jpg?_ex=700x700",
+     "price": "6,999円",
+     "review": "★4.24",
+     "count": "333件",
+     "postage": "送料込み",
+     "shop": "NATURAL SLEEP LABO",
+     "check": "適用畳数を確認",
+     "body": [
+      "木造とプレハブ（鉄骨）で",
+      "適用畳数が違うことが多い。",
+      "使う部屋の広さと比べる。"
+     ],
+     "date": "2026/12/9"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "加湿器 ハイブリッド加湿器 上部給水 卓上加湿器 3重除菌 6L",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/visionshop/cabinet/11147435/hap-js002-0203.jpg?_ex=700x700",
+     "price": "6,980円",
+     "review": "★4.31",
+     "count": "313件",
+     "postage": "送料別",
+     "shop": "vision shop",
+     "check": "給水とお手入れ",
+     "body": [
+      "上から給水か、タンクを外すか。",
+      "フィルター交換の有無も見る。"
+     ],
+     "date": "2026/12/9"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "roomy-garden:10023491",
+     "rawName": "【特典付き】超音波式 加湿器 上部給水 アロマ 卓上 小型 スリム エレス エルズ ヒュミディファイア ジェット おしゃれ リビング 寝室 オフィス 超音波加湿器 超音波 キャンドル ろうそく 炎 火 LEDライト ELAiCE LS-HFJ24【ポイント10倍 送料無料】［ L's Humidifier jet ］",
+     "name": "超音波式 加湿器 上部給水 アロマ 卓上 小型 スリム エレス",
+     "price": 8140,
+     "shop": "インテリアショップroomy garden",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s0xfo.p3pr2266.g00s0xfo.p3pr3d11/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Froomy-garden%2Felc17oct27e01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Froomy-garden%2Fi%2F10023491%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s0xfo.p3pr2266.g00s0xfo.p3pr3d11/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Froomy-garden%2Felc17oct27e01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Froomy-garden%2Fi%2F10023491%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 334,
+     "reviewAverage": 4.41,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/roomy-garden/cabinet/500cart_all/500cart_11g/p10n-7/elc2011-rx008-1_gt02.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "arianza:10000259",
+     "rawName": "[10%クーポン／11日2時まで] 加湿器 卓上 最大10畳対応 4.4L 大容量 ハイブリッド加湿器 卓上加湿器 おしゃれ ハイブリッド式加湿器 アロマ加湿器 小型 コンパクト タイマー付き リモコン付き タッチセンサー オフィス 自動停止機能 静音 省エネ 節電",
+     "name": "加湿器 卓上 4.4L 大容量 ハイブリッド加湿器 卓上加湿器",
+     "price": 6999,
+     "shop": "NATURAL SLEEP LABO",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s0v7o.p3pr21bc.g00s0v7o.p3pr3c90/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Farianza%2Fhtjs-007%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Farianza%2Fi%2F10000259%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s0v7o.p3pr21bc.g00s0v7o.p3pr3c90/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Farianza%2Fhtjs-007%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Farianza%2Fi%2F10000259%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 333,
+     "reviewAverage": 4.24,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/arianza/cabinet/htjs-007_th.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "visionshop:10000492",
+     "rawName": "＼20％OFFクーポンあり！！数量限定／加湿器 ハイブリッド加湿器 上部給水 卓上加湿器 3重除菌 6L 大容量 次亜塩素酸水対応 UVライト除菌 ヒーター除菌 抗菌カートリッジ 超音波加熱式 タイマー マイナスイオン機能 32畳対応 省エネ 静音 空焚き防止",
+     "name": "加湿器 ハイブリッド加湿器 上部給水 卓上加湿器 3重除菌 6L",
+     "price": 6980,
+     "shop": "vision shop",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u6uco.p3pr20b7.g00u6uco.p3pr369c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvisionshop%2Fhap-js002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvisionshop%2Fi%2F10000492%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u6uco.p3pr20b7.g00u6uco.p3pr369c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvisionshop%2Fhap-js002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvisionshop%2Fi%2F10000492%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 313,
+     "reviewAverage": 4.31,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/visionshop/cabinet/11147435/hap-js002-0203.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-09_s2_reel1_01.jpg",
+    "docs/media/2026-12-09_s2_reel1_02.jpg",
+    "docs/media/2026-12-09_s2_reel1_03.jpg",
+    "docs/media/2026-12-09_s2_reel1_04.jpg"
+   ],
+   "video": "docs/media/2026-12-09_s2_reel1.mp4"
+  },
+  {
+   "date": "2026-12-09",
+   "genre": "kitchen",
+   "title": "ポチる前に！キッチン用品の確認リスト",
+   "caption": "【PR】キッチン用品、買う前にここだけは確認👇\n\nキッチン用品を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　置き場所を測る\n置きたい場所の幅・奥行・高さを測り、商品ページの外寸と比べる。\n\n✔ CHECK2　対応の表記を見る\n食洗機・電子レンジ・IHなど使いたい機器に対応しているか、商品ページの表記で確認する。\n\n✔ CHECK3　素材とお手入れを見る\n素材の名前と、お手入れ方法・使用上の注意の欄を読む。\n\n■ 例として、2026/12/9に楽天市場でレビューの多かった商品\n・NO MORE 浸水 sakuraku NEWシリコンマット（くらしの雑貨屋さん）5,990円、★4.66／5,052件\n・重箱 二段 桜型 7.5寸 23cm 3人用〜4人用 仕切り付き（タベルニー お弁当箱専門店）6,600円、★4.70／4,984件\n・せいろ せいろ蒸し器 蒸し器 中華せいろ せいろ蒸し 蒸籠 蒸篭（Cranely 楽天市場店）2,610円、★4.62／4,974件\n\n※2026/12/9に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 キッチン用品を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#キッチングッズ #キッチン用品 #キッチン収納 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "キッチン用品｜買う前メモ",
+     "title": "ポチる前に！\nキッチン用品の\n確認リスト",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "kitchen",
+     "topic": "キッチン用品",
+     "pre": "ポチる前に！",
+     "num": "3",
+     "post": "つの確認",
+     "month": "2026.12月",
+     "seed": "2026-12-09110"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "NO MORE 浸水 sakuraku NEWシリコンマット",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/kurashi-zakka/cabinet/sm-003_01_2604.jpg?_ex=700x700",
+     "price": "5,990円",
+     "review": "★4.66",
+     "count": "5,052件",
+     "postage": "送料別",
+     "shop": "くらしの雑貨屋さん",
+     "check": "置き場所を測る",
+     "body": [
+      "置きたい場所の幅・奥行・高さを測り、",
+      "商品ページの外寸と比べる。"
+     ],
+     "date": "2026/12/9"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "重箱 二段 桜型 7.5寸 23cm 3人用〜4人用 仕切り付き",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/yellowstudio/cabinet/itemimg/10841_tn.jpg?_ex=700x700",
+     "price": "6,600円",
+     "review": "★4.70",
+     "count": "4,984件",
+     "postage": "送料別",
+     "shop": "タベルニー お弁当箱専門店",
+     "check": "対応の表記を見る",
+     "body": [
+      "食洗機・電子レンジ・IHなど",
+      "使いたい機器に対応しているか、",
+      "商品ページの表記で確認する。"
+     ],
+     "date": "2026/12/9"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "せいろ せいろ蒸し器 蒸し器 中華せいろ せいろ蒸し 蒸籠 蒸篭",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/cranely/cabinet/compass1796382121.jpg?_ex=700x700",
+     "price": "2,610円",
+     "review": "★4.62",
+     "count": "4,974件",
+     "postage": "送料込み",
+     "shop": "Cranely 楽天市場店",
+     "check": "素材とお手入れを見る",
+     "body": [
+      "素材の名前と、",
+      "お手入れ方法・使用上の注意の欄を読む。"
+     ],
+     "date": "2026/12/9"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "kurashi-zakka:10001500",
+     "rawName": "＼55％OFFクーポン！12/10！先着1000枚！／NO MORE 浸水 sakuraku NEWシリコンマット ＼ピタッとエッジで水の侵入を「防ぐ」／60×80 60×60 60×40 60×90 耐熱 キッチン 調理台 保護シート 厚さ1.8mm 吸音 シンクマット 拭ける【特許・意匠出願済】",
+     "name": "NO MORE 浸水 sakuraku NEWシリコンマット",
+     "price": 5990,
+     "shop": "くらしの雑貨屋さん",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qx1go.p3pr2e21.g00qx1go.p3pr37a5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashi-zakka%2Fsm-003%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurashi-zakka%2Fi%2F10001500%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qx1go.p3pr2e21.g00qx1go.p3pr37a5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashi-zakka%2Fsm-003%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurashi-zakka%2Fi%2F10001500%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 5052,
+     "reviewAverage": 4.66,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kurashi-zakka/cabinet/sm-003_01_2604.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "yellowstudio:10002738",
+     "rawName": "重箱 二段 桜型 7.5寸 23cm 3人用〜4人用 仕切り付き 2600ml 1300ml x 2段 2段重 二段重 お重箱 弁当箱 お弁当箱 さくら おしゃれ かわいい 家族用 フタ付き シール蓋 シール中蓋付き 中子 仕切り 迎春 日本 [ 初桜 2段 重箱 Lサイズ 10841]",
+     "name": "重箱 二段 桜型 7.5寸 23cm 3人用〜4人用 仕切り付き",
+     "price": 6600,
+     "shop": "タベルニー お弁当箱専門店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q2gio.p3pr29b6.g00q2gio.p3pr3c8f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyellowstudio%2F10841%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyellowstudio%2Fi%2F10002738%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q2gio.p3pr29b6.g00q2gio.p3pr3c8f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyellowstudio%2F10841%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyellowstudio%2Fi%2F10002738%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 4984,
+     "reviewAverage": 4.7,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/yellowstudio/cabinet/itemimg/10841_tn.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "cranely:10000009",
+     "rawName": "【楽天SS限定10％オフ】楽天1位【ポイント5倍】 せいろ せいろ蒸し器 蒸し器 中華せいろ せいろ蒸し 蒸籠 蒸篭 セット 二段 蓋 本体 竹製 セイロ 蒸し 18cm 21cm 24cm 点心 中華 肉まん 小籠包 シュウマイ 中華セイロ 竹 ＼豪華特典あり／【1年保証】★テレビで話題★",
+     "name": "せいろ せいろ蒸し器 蒸し器 中華せいろ せいろ蒸し 蒸籠 蒸篭",
+     "price": 2610,
+     "shop": "Cranely 楽天市場店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ul7go.p3pr28eb.g00ul7go.p3pr3a8d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcranely%2Fseiro%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcranely%2Fi%2F10000009%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ul7go.p3pr28eb.g00ul7go.p3pr3a8d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcranely%2Fseiro%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcranely%2Fi%2F10000009%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 4974,
+     "reviewAverage": 4.62,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/cranely/cabinet/compass1796382121.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-09_s2_reel2_01.jpg",
+    "docs/media/2026-12-09_s2_reel2_02.jpg",
+    "docs/media/2026-12-09_s2_reel2_03.jpg",
+    "docs/media/2026-12-09_s2_reel2_04.jpg"
+   ],
+   "video": "docs/media/2026-12-09_s2_reel2.mp4"
   }
  ],
  "stories": [
@@ -15068,6 +15323,16 @@
    "slot": "2",
    "images": [
     "docs/media/2026-12-08_story_s2.jpg"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "title": "ポチる前に！キッチン用品の確認リスト",
+   "head": "置き場所を測る",
+   "status": "ready",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-09_story_s2.jpg"
    ]
   }
  ]
