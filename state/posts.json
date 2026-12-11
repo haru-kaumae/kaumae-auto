@@ -15004,6 +15004,259 @@
     "docs/media/2026-12-10_s2_reel2_04.jpg"
    ],
    "video": "docs/media/2026-12-10_s2_reel2.mp4"
+  },
+  {
+   "date": "2026-12-11",
+   "genre": "storage",
+   "title": "収納家具を買う前の3チェック",
+   "caption": "【PR】収納家具、買う前にここだけは確認👇\n\n収納家具を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　置き場所の3か所を測る\n幅・奥行・高さを測る。扉や引き出しが開く範囲も忘れずに。\n\n✔ CHECK2　内寸と外寸を分けて見る\n入れたい物は「内寸」、置き場所は「外寸」と比べる。\n\n✔ CHECK3　耐荷重を確認\n上に物を置く・重い物を入れるなら耐荷重の表記を確認する。書かれていなければ問い合わせる。\n\n■ 例として、2026/12/11に楽天市場でレビューの多かった商品\n・本棚 スリム 薄型 4段 単品/2個組 幅59.5 奥行17（くらしのeショップ）4,099円、★4.54／1,651件\n・チェスト キャスター付き 4段 完成品 アイリスオーヤマ（収納・家具・寝具の収納宅配館）7,080円、★4.55／1,650件\n・ラック スチールラック 棚 収納ラック メタル ラック 収納（ラック・照明 専門店 オールライト）3,980円、★4.63／1,642件\n\n※2026/12/11に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 収納家具を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#収納 #収納アイデア #整理整頓 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "収納家具｜買う前メモ",
+     "title": "収納家具を買う前の\n3チェック",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "storage",
+     "topic": "収納家具",
+     "pre": "買う前の",
+     "num": "3",
+     "post": "チェック",
+     "month": "2026.12月",
+     "seed": "2026-12-11113"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "本棚 スリム 薄型 4段 単品/2個組 幅59.5 奥行17",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/main-img/020/main-43022_tg3.jpg?_ex=700x700",
+     "price": "4,099円",
+     "review": "★4.54",
+     "count": "1,651件",
+     "postage": "送料込み",
+     "shop": "くらしのeショップ",
+     "check": "置き場所の3か所を測る",
+     "body": [
+      "幅・奥行・高さを測る。",
+      "扉や引き出しが開く範囲も忘れずに。"
+     ],
+     "date": "2026/12/11"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "チェスト キャスター付き 4段 完成品 アイリスオーヤマ",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/rack-kan/cabinet/08800146/221980_rka.jpg?_ex=700x700",
+     "price": "7,080円",
+     "review": "★4.55",
+     "count": "1,650件",
+     "postage": "送料込み",
+     "shop": "収納・家具・寝具の収納宅配館",
+     "check": "内寸と外寸を分けて見る",
+     "body": [
+      "入れたい物は「内寸」、",
+      "置き場所は「外寸」と比べる。"
+     ],
+     "date": "2026/12/11"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "ラック スチールラック 棚 収納ラック メタル ラック 収納",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-rack/cabinet/rack/m1560305bk/13235937/m156030-aaa.jpg?_ex=700x700",
+     "price": "3,980円",
+     "review": "★4.63",
+     "count": "1,642件",
+     "postage": "送料込み",
+     "shop": "ラック・照明 専門店 オールライト",
+     "check": "耐荷重を確認",
+     "body": [
+      "上に物を置く・重い物を入れるなら",
+      "耐荷重の表記を確認する。",
+      "書かれていなければ問い合わせる。"
+     ],
+     "date": "2026/12/11"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "e-kurashi:10004647",
+     "rawName": "本棚 スリム 薄型 4段 単品/2個組 幅59.5 奥行17 高さ89cm コミックラック 書棚 ブックシェルフ 収納ラック CDラック DVDラック 収納ボックス ラック 薄型 隙間収納 棚 シェルフ 山善 YAMAZEN 【送料無料】",
+     "name": "本棚 スリム 薄型 4段 単品/2個組 幅59.5 奥行17",
+     "price": 4099,
+     "shop": "くらしのeショップ",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pui9o.p3pr24f7.g00pui9o.p3pr3e49/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2F1522421%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kurashi%2Fi%2F10004647%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pui9o.p3pr24f7.g00pui9o.p3pr3e49/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2F1522421%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kurashi%2Fi%2F10004647%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1651,
+     "reviewAverage": 4.54,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/main-img/020/main-43022_tg3.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "rack-kan:10002129",
+     "rawName": "チェスト キャスター付き 4段 完成品 アイリスオーヤマ 収納ボックス 収納ケース 衣類収納 衣類収納ボックス 洋服収納 引き出し プラスチック 北欧洋服収納タンス 収納用品 透明 新生活 クリア ウッドトップチェスト WTW-544[RNG][2612SE]",
+     "name": "チェスト キャスター付き 4段 完成品 アイリスオーヤマ",
+     "price": 7080,
+     "shop": "収納・家具・寝具の収納宅配館",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pr3yo.p3pr2481.g00pr3yo.p3pr3132/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frack-kan%2F221980%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frack-kan%2Fi%2F10002129%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pr3yo.p3pr2481.g00pr3yo.p3pr3132/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frack-kan%2F221980%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frack-kan%2Fi%2F10002129%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1650,
+     "reviewAverage": 4.55,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rack-kan/cabinet/08800146/221980_rka.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "e-rack:10007247",
+     "rawName": "【サイズ・カラーが選べる】 ラック スチールラック 棚 収納ラック メタル ラック 収納 ラック棚 スチール キッチンラック オープンラック ワイヤーラック シルバーラック パイプラック シェルフ スリム 5段 ルミナス 幅60 奥行30 黒 ドウシシャ",
+     "name": "ラック スチールラック 棚 収納ラック メタル ラック 収納",
+     "price": 3980,
+     "shop": "ラック・照明 専門店 オールライト",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rfnao.p3pr2923.g00rfnao.p3pr39cf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-rack%2Fm1560305bk%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-rack%2Fi%2F10007247%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rfnao.p3pr2923.g00rfnao.p3pr39cf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-rack%2Fm1560305bk%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-rack%2Fi%2F10007247%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1642,
+     "reviewAverage": 4.63,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-rack/cabinet/rack/m1560305bk/13235937/m156030-aaa.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-11_s2_reel1_01.jpg",
+    "docs/media/2026-12-11_s2_reel1_02.jpg",
+    "docs/media/2026-12-11_s2_reel1_03.jpg",
+    "docs/media/2026-12-11_s2_reel1_04.jpg"
+   ],
+   "video": "docs/media/2026-12-11_s2_reel1.mp4"
+  },
+  {
+   "date": "2026-12-11",
+   "genre": "gift",
+   "title": "ポチる前に！カタログギフトの確認リスト",
+   "caption": "【PR】カタログギフト、買う前にここだけは確認👇\n\nカタログギフトを選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　予算とコース\n贈る相手と場面に合う価格のコースを選ぶ。\n\n✔ CHECK2　のし・包装・カード\nのし・包装・メッセージカードに対応しているか確認する。\n\n✔ CHECK3　届け日と有効期限\n届け日の指定ができるか、カタログの申込期限も見る。\n\n■ 例として、2026/12/11に楽天市場でレビューの多かった商品\n・香典返し カタログギフト 満中陰志 お香典返し 法事 四十九日 法要（ギフトジャパン）9,592円、★4.75／481件\n・内祝い カタログギフト 4840円コース ネコポス配送（ギフト工房 愛来-内祝・引出物通販）3,837円、★4.82／481件\n・4年連続ギフト大賞 カタログギフト ポスト投函 最高級 ザ（ソムリエ@ギフト）7,050円、★4.61／473件\n\n※2026/12/11に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 カタログギフトを選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#カタログギフト #ギフト #カタログギフト #贈り物 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "カタログギフト｜買う前メモ",
+     "title": "ポチる前に！\nカタログギフトの\n確認リスト",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "gift",
+     "topic": "カタログギフト",
+     "pre": "ポチる前に！",
+     "num": "3",
+     "post": "つの確認",
+     "month": "2026.12月",
+     "seed": "2026-12-11114"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "香典返し カタログギフト 満中陰志 お香典返し 法事 四十九日 法要",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/gift-jpn/cabinet/01945687/tn_10900.jpg?_ex=700x700",
+     "price": "9,592円",
+     "review": "★4.75",
+     "count": "481件",
+     "postage": "送料込み",
+     "shop": "ギフトジャパン",
+     "check": "予算とコース",
+     "body": [
+      "贈る相手と場面に合う",
+      "価格のコースを選ぶ。"
+     ],
+     "date": "2026/12/11"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "内祝い カタログギフト 4840円コース ネコポス配送",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/aikuru/cabinet/catalog-hyoushi/prem_4400.jpg?_ex=700x700",
+     "price": "3,837円",
+     "review": "★4.82",
+     "count": "481件",
+     "postage": "送料込み",
+     "shop": "ギフト工房 愛来-内祝・引出物通販",
+     "check": "のし・包装・カード",
+     "body": [
+      "のし・包装・メッセージカードに",
+      "対応しているか確認する。"
+     ],
+     "date": "2026/12/11"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "4年連続ギフト大賞 カタログギフト ポスト投函 最高級 ザ",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/1211/gift/catalog8800_m.jpg?_ex=700x700",
+     "price": "7,050円",
+     "review": "★4.61",
+     "count": "473件",
+     "postage": "送料込み",
+     "shop": "ソムリエ@ギフト",
+     "check": "届け日と有効期限",
+     "body": [
+      "届け日の指定ができるか、",
+      "カタログの申込期限も見る。"
+     ],
+     "date": "2026/12/11"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "gift-jpn:10002840",
+     "rawName": "香典返し カタログギフト 送料無料 10900円コース/20%OFF 満中陰志 お香典返し 法事 四十九日 法要 忌明け 49日",
+     "name": "香典返し カタログギフト 満中陰志 お香典返し 法事 四十九日 法要",
+     "price": 9592,
+     "shop": "ギフトジャパン",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00r4zxo.p3pr24ca.g00r4zxo.p3pr3cb3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgift-jpn%2F001-11025%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgift-jpn%2Fi%2F10002840%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00r4zxo.p3pr24ca.g00r4zxo.p3pr3cb3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgift-jpn%2F001-11025%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgift-jpn%2Fi%2F10002840%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 481,
+     "reviewAverage": 4.75,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/gift-jpn/cabinet/01945687/tn_10900.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "aikuru:10125562",
+     "rawName": "内祝い カタログギフト 4840円コース 送料無料 ネコポス配送 「Premium El」 ギフト お返し 内祝い 出産内祝い 結婚内祝いお返し 入園内祝い 快気祝い 4400円",
+     "name": "内祝い カタログギフト 4840円コース ネコポス配送",
+     "price": 3837,
+     "shop": "ギフト工房 愛来-内祝・引出物通販",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pye9o.p3pr24ad.g00pye9o.p3pr35b7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faikuru%2Fbb4000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Faikuru%2Fi%2F10125562%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pye9o.p3pr24ad.g00pye9o.p3pr35b7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faikuru%2Fbb4000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Faikuru%2Fi%2F10125562%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 481,
+     "reviewAverage": 4.82,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/aikuru/cabinet/catalog-hyoushi/prem_4400.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "bellevie-harima:10046946",
+     "rawName": "4年連続ギフト大賞 カタログギフト ポスト投函 最高級 ザ プレミアムカタログギフト ブラック シルバー ゴールド 8900円コース ギフトカタログ （S-HO）（メール便）（手提げ袋不可) 引き出物 結婚内祝い 内祝い 大量 (リュンヌコース) gws 送料無料 お歳暮 冬ギフト お年賀",
+     "name": "4年連続ギフト大賞 カタログギフト ポスト投函 最高級 ザ",
+     "price": 7050,
+     "shop": "ソムリエ@ギフト",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9o.p3pr2fa6.g00q1q9o.p3pr34c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fcatalog-selection-mail_8000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10046946%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9o.p3pr2fa6.g00q1q9o.p3pr34c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fcatalog-selection-mail_8000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10046946%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 473,
+     "reviewAverage": 4.61,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/1211/gift/catalog8800_m.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-11_s2_reel2_01.jpg",
+    "docs/media/2026-12-11_s2_reel2_02.jpg",
+    "docs/media/2026-12-11_s2_reel2_03.jpg",
+    "docs/media/2026-12-11_s2_reel2_04.jpg"
+   ],
+   "video": "docs/media/2026-12-11_s2_reel2.mp4"
   }
  ],
  "stories": [
@@ -15595,6 +15848,16 @@
    "slot": "2",
    "images": [
     "docs/media/2026-12-10_story_s2.jpg"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "ポチる前に！カタログギフトの確認リスト",
+   "head": "届け日と有効期限",
+   "status": "ready",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-11_story_s2.jpg"
    ]
   }
  ]
