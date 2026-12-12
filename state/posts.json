@@ -15257,6 +15257,261 @@
     "docs/media/2026-12-11_s2_reel2_04.jpg"
    ],
    "video": "docs/media/2026-12-11_s2_reel2.mp4"
+  },
+  {
+   "date": "2026-12-12",
+   "genre": "humid",
+   "title": "加湿器選びで見落としやすい3つのこと",
+   "caption": "【PR】加湿器、買う前にここだけは確認👇\n\n加湿器を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　加湿方式を確認\n気化式・スチーム式・超音波式・ハイブリッド式などの方式を商品ページの仕様欄で確認する。\n\n✔ CHECK2　適用畳数を確認\n木造とプレハブ（鉄骨）で適用畳数が違うことが多い。使う部屋の広さと比べる。\n\n✔ CHECK3　給水とお手入れ\n上から給水か、タンクを外すか。フィルター交換の有無も見る。\n\n■ 例として、2026/12/12に楽天市場でレビューの多かった商品\n・加湿器 大容量 8L 超音波式加湿器 上から給水 タワー型（ハッピーみなもと）13,800円、★4.43／724件\n・加湿器 小型 超静音 ダブルノズル 卓上加湿器 1.2L大容量 軽量（iwamotoshn）3,980円、★4.38／677件\n・即納 加湿器 大容量 加湿器 卓上 加湿器 おしゃれ 4L 超音波（ZNEWMARK(ジニューマーク)）4,980円、★4.43／665件\n\n※2026/12/12に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 加湿器を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#加湿器 #加湿器 #乾燥対策 #季節家電 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "加湿器｜買う前メモ",
+     "title": "加湿器選びで\n見落としやすい\n3つのこと",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "humid",
+     "topic": "加湿器",
+     "pre": "見落としやすい",
+     "num": "3",
+     "post": "つのこと",
+     "month": "2026.12月",
+     "seed": "2026-12-12115"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "加湿器 大容量 8L 超音波式加湿器 上から給水 タワー型",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/happyminamoto/cabinet/11281897/6800z.jpg?_ex=700x700",
+     "price": "13,800円",
+     "review": "★4.43",
+     "count": "724件",
+     "postage": "送料込み",
+     "shop": "ハッピーみなもと",
+     "check": "加湿方式を確認",
+     "body": [
+      "気化式・スチーム式・超音波式・",
+      "ハイブリッド式などの方式を",
+      "商品ページの仕様欄で確認する。"
+     ],
+     "date": "2026/12/12"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "加湿器 小型 超静音 ダブルノズル 卓上加湿器 1.2L大容量 軽量",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/iwamotoshn/cabinet/09927067/jsq-01/111111.jpg?_ex=700x700",
+     "price": "3,980円",
+     "review": "★4.38",
+     "count": "677件",
+     "postage": "送料込み",
+     "shop": "iwamotoshn",
+     "check": "適用畳数を確認",
+     "body": [
+      "木造とプレハブ（鉄骨）で",
+      "適用畳数が違うことが多い。",
+      "使う部屋の広さと比べる。"
+     ],
+     "date": "2026/12/12"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "即納 加湿器 大容量 加湿器 卓上 加湿器 おしゃれ 4L 超音波",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/znewmark/cabinet/urjsq03aw/imgrc0125572717.jpg?_ex=700x700",
+     "price": "4,980円",
+     "review": "★4.43",
+     "count": "665件",
+     "postage": "送料込み",
+     "shop": "ZNEWMARK(ジニューマーク)",
+     "check": "給水とお手入れ",
+     "body": [
+      "上から給水か、タンクを外すか。",
+      "フィルター交換の有無も見る。"
+     ],
+     "date": "2026/12/12"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "happyminamoto:10000295",
+     "rawName": "加湿器 大容量【楽天1位★クーポンで6,800円！AI恒湿・多重除菌・省エネ】8L 超音波式加湿器 上から給水 タワー型 3段階ミスト調節 60H連続稼働 UV除菌 静音 12Hタイマー リモコン 空焚き防止 アロマ 360度吹き出し 床置き 転倒防止 分解可能 お手入れ簡単 40畳対応",
+     "name": "加湿器 大容量 8L 超音波式加湿器 上から給水 タワー型",
+     "price": 13800,
+     "shop": "ハッピーみなもと",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tzeno.p3pr2b16.g00tzeno.p3pr34d4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhappyminamoto%2Fmk8lksk%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhappyminamoto%2Fi%2F10000295%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tzeno.p3pr2b16.g00tzeno.p3pr34d4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhappyminamoto%2Fmk8lksk%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhappyminamoto%2Fi%2F10000295%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 724,
+     "reviewAverage": 4.43,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/happyminamoto/cabinet/11281897/6800z.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "iwamotoshn:10000057",
+     "rawName": "＼クーポンで2980円！／加湿器 小型 超静音 ダブルノズル 卓上加湿器 1.2L大容量 軽量 超音波式 アロマ対応 除菌 LEDライト 空焚き防止 2種類加湿モード 保湿 上部給水式 type-c充電式 乾燥 花粉症対策 子供部屋 寝室 家庭用 職場仕事 オフィス リビング",
+     "name": "加湿器 小型 超静音 ダブルノズル 卓上加湿器 1.2L大容量 軽量",
+     "price": 3980,
+     "shop": "iwamotoshn",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ufsmo.p3pr238d.g00ufsmo.p3pr30f0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiwamotoshn%2Fjsq-01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fiwamotoshn%2Fi%2F10000057%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ufsmo.p3pr238d.g00ufsmo.p3pr30f0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fiwamotoshn%2Fjsq-01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fiwamotoshn%2Fi%2F10000057%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 677,
+     "reviewAverage": 4.38,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/iwamotoshn/cabinet/09927067/jsq-01/111111.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "znewmark:10000864",
+     "rawName": "即納！＼2026最新改良2way！／【楽天1位】 加湿器 大容量 加湿器 卓上【7色LEDライト単独でもOK・リモコン付】 【3重除菌】 加湿器 おしゃれ 4L 超音波 上から給水 加湿器 アロマ 次亜塩素酸水対応 除菌 タッチセンサー タイマー付 静音 省エネ 節電 エコ ギフト",
+     "name": "即納 加湿器 大容量 加湿器 卓上 加湿器 おしゃれ 4L 超音波",
+     "price": 4980,
+     "shop": "ZNEWMARK(ジニューマーク)",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sap7o.p3pr2806.g00sap7o.p3pr3e0a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fznewmark%2Furjsq03aw%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fznewmark%2Fi%2F10000864%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sap7o.p3pr2806.g00sap7o.p3pr3e0a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fznewmark%2Furjsq03aw%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fznewmark%2Fi%2F10000864%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 665,
+     "reviewAverage": 4.43,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/znewmark/cabinet/urjsq03aw/imgrc0125572717.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-12_s2_reel1_01.jpg",
+    "docs/media/2026-12-12_s2_reel1_02.jpg",
+    "docs/media/2026-12-12_s2_reel1_03.jpg",
+    "docs/media/2026-12-12_s2_reel1_04.jpg"
+   ],
+   "video": "docs/media/2026-12-12_s2_reel1.mp4"
+  },
+  {
+   "date": "2026-12-12",
+   "genre": "clean",
+   "title": "スポンジ、買う前にここ見て",
+   "caption": "【PR】スポンジ、買う前にここだけは確認👇\n\nスポンジを選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　使う場所の素材を確かめる\n塗装・コーティング・木材など傷つきやすい素材に使えるか、注意書きを確認する。\n\n✔ CHECK2　サイズと対応の表記を見る\n対応口径・対応サイズ・対応機種が書かれていれば、先に自宅で測る。\n\n✔ CHECK3　セット数と替えを確認\n何個入りか、替えやフィルターを別に買う必要があるかを見る。\n\n■ 例として、2026/12/12に楽天市場でレビューの多かった商品\n・ダンプダスター スポンジ 掃除用 クリーンスポンジ（森川楽天市場店）1,280円、★4.37／486件\n・POCO洗面スポンジ 吸盤付き 洗面所 洗面台 掃除 スポンジ 丸（マーナ公式楽天市場店）462円、★4.69／468件\n・tidy バス用スポンジ バススポンジ バスクリーナー 日本製（ヤマソロ 楽天市場店）1,980円、★4.48／466件\n\n※2026/12/12に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 スポンジを選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#スポンジ #掃除グッズ #掃除 #大掃除 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "掃除用品｜買う前メモ",
+     "title": "スポンジ、\n買う前に\nここ見て",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "clean",
+     "topic": "スポンジ",
+     "pre": "買う前にここ見て",
+     "num": "3",
+     "post": "チェック",
+     "month": "2026.12月",
+     "seed": "2026-12-12116"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "ダンプダスター スポンジ 掃除用 クリーンスポンジ",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/morigawa1019/cabinet/13610497/imgrc0129049246.jpg?_ex=700x700",
+     "price": "1,280円",
+     "review": "★4.37",
+     "count": "486件",
+     "postage": "送料込み",
+     "shop": "森川楽天市場店",
+     "check": "使う場所の素材を確かめる",
+     "body": [
+      "塗装・コーティング・木材など",
+      "傷つきやすい素材に使えるか、",
+      "注意書きを確認する。"
+     ],
+     "date": "2026/12/12"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "POCO洗面スポンジ 吸盤付き 洗面所 洗面台 掃除 スポンジ 丸",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/shopmarna/cabinet/item_top/w/w700.jpg?_ex=700x700",
+     "price": "462円",
+     "review": "★4.69",
+     "count": "468件",
+     "postage": "送料別",
+     "shop": "マーナ公式楽天市場店",
+     "check": "サイズと対応の表記を見る",
+     "body": [
+      "対応口径・対応サイズ・対応機種が",
+      "書かれていれば、先に自宅で測る。"
+     ],
+     "date": "2026/12/12"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "tidy バス用スポンジ バススポンジ バスクリーナー 日本製",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/alamode/cabinet/actworks/0155-0050.jpg?_ex=700x700",
+     "price": "1,980円",
+     "review": "★4.48",
+     "count": "466件",
+     "postage": "送料別",
+     "shop": "ヤマソロ 楽天市場店",
+     "check": "セット数と替えを確認",
+     "body": [
+      "何個入りか、替えやフィルターを",
+      "別に買う必要があるかを見る。"
+     ],
+     "date": "2026/12/12"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "morigawa1019:10000922",
+     "rawName": "＼楽天1位 MAX80%OFF／ダンプダスター スポンジ 掃除用 クリーンスポンジ 湿ったクリーンダスタースポンジ クリーニング用品 キッチン 浴室 オフィス 家庭用 ベースボード 通気口 手すり ミラー 窓 トラック 溝 傷つけない 再利用可能 マジックスポンジ消しゴム スクラブ",
+     "name": "ダンプダスター スポンジ 掃除用 クリーンスポンジ",
+     "price": 1280,
+     "shop": "森川楽天市場店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ullyo.p3pr2d38.g00ullyo.p3pr33d6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmorigawa1019%2Fsponge_cloth_b%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmorigawa1019%2Fi%2F10000922%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ullyo.p3pr2d38.g00ullyo.p3pr33d6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmorigawa1019%2Fsponge_cloth_b%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmorigawa1019%2Fi%2F10000922%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 486,
+     "reviewAverage": 4.37,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/morigawa1019/cabinet/13610497/imgrc0129049246.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "shopmarna:10005835",
+     "rawName": "POCO洗面スポンジ 吸盤付き【マーナ公式】 洗面所 洗面台 掃除 スポンジ 丸 ミニ へたらない おしゃれ かわいい 浮かせる 収納 スポンジホルダー 小さい 掃除用品 グレー ホワイト 白 シンプル 水垢とり 引っ越し 挨拶 ギフト ポコ W700 marna",
+     "name": "POCO洗面スポンジ 吸盤付き 洗面所 洗面台 掃除 スポンジ 丸",
+     "price": 462,
+     "shop": "マーナ公式楽天市場店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qtg2o.p3pr2de7.g00qtg2o.p3pr3648/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshopmarna%2Fw615%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshopmarna%2Fi%2F10005835%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qtg2o.p3pr2de7.g00qtg2o.p3pr3648/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshopmarna%2Fw615%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshopmarna%2Fi%2F10005835%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 468,
+     "reviewAverage": 4.69,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/shopmarna/cabinet/item_top/w/w700.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "alamode:10022491",
+     "rawName": "【当店限定特典付】tidy バス用スポンジ バススポンジ バスクリーナー 日本製 柄付き スポンジ お風呂掃除 ブラシ ロング お掃除ブラシ お風呂 CL-666-310 ティディ",
+     "name": "tidy バス用スポンジ バススポンジ バスクリーナー 日本製",
+     "price": 1980,
+     "shop": "ヤマソロ 楽天市場店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pum9o.p3pr231f.g00pum9o.p3pr3855/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falamode%2F0155-0050%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Falamode%2Fi%2F10022491%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pum9o.p3pr231f.g00pum9o.p3pr3855/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falamode%2F0155-0050%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Falamode%2Fi%2F10022491%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 466,
+     "reviewAverage": 4.48,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/alamode/cabinet/actworks/0155-0050.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-12_s2_reel2_01.jpg",
+    "docs/media/2026-12-12_s2_reel2_02.jpg",
+    "docs/media/2026-12-12_s2_reel2_03.jpg",
+    "docs/media/2026-12-12_s2_reel2_04.jpg"
+   ],
+   "video": "docs/media/2026-12-12_s2_reel2.mp4"
   }
  ],
  "stories": [
@@ -15858,6 +16113,16 @@
    "slot": "2",
    "images": [
     "docs/media/2026-12-11_story_s2.jpg"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "title": "スポンジ、買う前にここ見て",
+   "head": "使う場所の素材を確かめる",
+   "status": "ready",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-12_story_s2.jpg"
    ]
   }
  ]
