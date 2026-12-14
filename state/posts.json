@@ -15765,6 +15765,258 @@
     "docs/media/2026-12-13_s2_reel2_04.jpg"
    ],
    "video": "docs/media/2026-12-13_s2_reel2.mp4"
+  },
+  {
+   "date": "2026-12-14",
+   "genre": "sweets",
+   "title": "チョコレート選びで見落としやすい3つのこと",
+   "caption": "【PR】チョコレート、買う前にここだけは確認👇\n\nチョコレートを選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　内容量と賞味期限\n量と、届いてからの賞味期限の目安を確認する。\n\n✔ CHECK2　保存方法\n常温・冷蔵・冷凍のどれか。冷凍なら冷凍庫の空きを先に見る。\n\n✔ CHECK3　アレルギー表示\n原材料とアレルギー表示を商品ページとパッケージで確認する。\n\n■ 例として、2026/12/14に楽天市場でレビューの多かった商品\n・チョコたっぷり 柿の種チョコレート 200g 選り取り チョコ（旨い食材お取り寄せ めしや）1,290円、★4.50／3,345件\n・リンツ チョコレート リンドール テイスティングセット（リンツ チョコレート 楽天市場店）2,980円、★4.72／3,322件\n・チョコレート スイーツ 贅沢ハイカカオはじめ 4種から選べる（ぼくの玉手箱屋ー）3,500円、★4.40／2,853件\n\n※2026/12/14に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 チョコレートを選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#チョコレート #お取り寄せ #おやつ #楽天グルメ #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "おやつ・お取り寄せ｜買う前メモ",
+     "title": "チョコレート選びで\n見落としやすい\n3つのこと",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "sweets",
+     "topic": "チョコレート",
+     "pre": "見落としやすい",
+     "num": "3",
+     "post": "つのこと",
+     "month": "2026.12月",
+     "seed": "2026-12-14119"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "チョコたっぷり 柿の種チョコレート 200g 選り取り チョコ",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/kaisenshop/cabinet/item51/018-0268-046e.jpg?_ex=700x700",
+     "price": "1,290円",
+     "review": "★4.50",
+     "count": "3,345件",
+     "postage": "送料込み",
+     "shop": "旨い食材お取り寄せ めしや",
+     "check": "内容量と賞味期限",
+     "body": [
+      "量と、届いてからの",
+      "賞味期限の目安を確認する。"
+     ],
+     "date": "2026/12/14"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "リンツ チョコレート リンドール テイスティングセット",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/lindt-chocolate/cabinet/9800606_a.jpg?_ex=700x700",
+     "price": "2,980円",
+     "review": "★4.72",
+     "count": "3,322件",
+     "postage": "送料込み",
+     "shop": "リンツ チョコレート 楽天市場店",
+     "check": "保存方法",
+     "body": [
+      "常温・冷蔵・冷凍のどれか。",
+      "冷凍なら冷凍庫の空きを先に見る。"
+     ],
+     "date": "2026/12/14"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "チョコレート スイーツ 贅沢ハイカカオはじめ 4種から選べる",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/bokunotamatebakoya/cabinet/lp/cl/4c-amn/4amn26-img01-300.jpg?_ex=700x700",
+     "price": "3,500円",
+     "review": "★4.40",
+     "count": "2,853件",
+     "postage": "送料込み",
+     "shop": "ぼくの玉手箱屋ー",
+     "check": "アレルギー表示",
+     "body": [
+      "原材料とアレルギー表示を",
+      "商品ページとパッケージで確認する。"
+     ],
+     "date": "2026/12/14"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "kaisenshop:10007830",
+     "rawName": "チョコたっぷり！ 柿の種チョコレート 200g 選り取り [ ミルク / ミックス ]【送料無料】［メール便］【3～4営業日以内に出荷】 チョコ チョコレート 柿の種 柿の種チョコ バレンタイン バレンタインデー ばらまき 義理チョコ 本命 おしゃれ かわいい ギフト プチギフト",
+     "name": "チョコたっぷり 柿の種チョコレート 200g 選り取り チョコ",
+     "price": 1290,
+     "shop": "旨い食材お取り寄せ めしや",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qvx2o.p3pr294c.g00qvx2o.p3pr3202/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaisenshop%2F018-0268-046%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkaisenshop%2Fi%2F10007830%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qvx2o.p3pr294c.g00qvx2o.p3pr3202/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaisenshop%2F018-0268-046%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkaisenshop%2Fi%2F10007830%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 3345,
+     "reviewAverage": 4.5,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kaisenshop/cabinet/item51/018-0268-046e.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "lindt-chocolate:10001570",
+     "rawName": "【公式】 リンツ チョコレート リンドール テイスティングセット 16個入｜クリスマス ギフト 可愛い スイーツ お菓子 おしゃれ 誕生日 手土産 お礼 お返し 家族 子供 個包装 ご褒美 自分へのご褒美 プチギフト【レビューキャンペーン対象】",
+     "name": "リンツ チョコレート リンドール テイスティングセット",
+     "price": 2980,
+     "shop": "リンツ チョコレート 楽天市場店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sjjgo.p3pr2174.g00sjjgo.p3pr3a26/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flindt-chocolate%2F9800606%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flindt-chocolate%2Fi%2F10001570%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sjjgo.p3pr2174.g00sjjgo.p3pr3a26/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flindt-chocolate%2F9800606%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flindt-chocolate%2Fi%2F10001570%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 3322,
+     "reviewAverage": 4.72,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/lindt-chocolate/cabinet/9800606_a.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "bokunotamatebakoya:10002400",
+     "rawName": "【期間限定 ポイント10倍】 チョコレート スイーツ「 贅沢ハイカカオはじめ 4種から選べる アーモンドチョコ 大容量 300g (ハイカカオ / ミルク / ダーク /ホワイト)」 送料無料 [ 無選別 ハイカカオ ハイビター アーモンド ]",
+     "name": "チョコレート スイーツ 贅沢ハイカカオはじめ 4種から選べる",
+     "price": 3500,
+     "shop": "ぼくの玉手箱屋ー",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tnjco.p3pr25e8.g00tnjco.p3pr360d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbokunotamatebakoya%2Fa1004683%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbokunotamatebakoya%2Fi%2F10002400%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tnjco.p3pr25e8.g00tnjco.p3pr360d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbokunotamatebakoya%2Fa1004683%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbokunotamatebakoya%2Fi%2F10002400%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 2853,
+     "reviewAverage": 4.4,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bokunotamatebakoya/cabinet/lp/cl/4c-amn/4amn26-img01-300.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-14_s2_reel1_01.jpg",
+    "docs/media/2026-12-14_s2_reel1_02.jpg",
+    "docs/media/2026-12-14_s2_reel1_03.jpg",
+    "docs/media/2026-12-14_s2_reel1_04.jpg"
+   ],
+   "video": "docs/media/2026-12-14_s2_reel1.mp4"
+  },
+  {
+   "date": "2026-12-14",
+   "genre": "gift",
+   "title": "カタログギフト、買う前にここ見て",
+   "caption": "【PR】カタログギフト、買う前にここだけは確認👇\n\nカタログギフトを選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　予算とコース\n贈る相手と場面に合う価格のコースを選ぶ。\n\n✔ CHECK2　のし・包装・カード\nのし・包装・メッセージカードに対応しているか確認する。\n\n✔ CHECK3　届け日と有効期限\n届け日の指定ができるか、カタログの申込期限も見る。\n\n■ 例として、2026/12/14に楽天市場でレビューの多かった商品\n・カタログギフト 8900円 8000円コース ギフトカタログ（ソムリエ@ギフト）7,050円、★4.68／7,098件\n・カタログギフト 内祝い 出産祝い 15900円コース 結婚内祝い（愛dealギフト-内祝い・引き出物）11,792円、★4.68／1,456件\n・内祝い カタログギフト Vチョイス 5900円コース（本舗 Online Store）5,830円、★4.67／1,241件\n\n※2026/12/14に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 カタログギフトを選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#カタログギフト #ギフト #カタログギフト #贈り物 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "カタログギフト｜買う前メモ",
+     "title": "カタログギフト、\n買う前に\nここ見て",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "gift",
+     "topic": "カタログギフト",
+     "pre": "買う前にここ見て",
+     "num": "3",
+     "post": "チェック",
+     "month": "2026.12月",
+     "seed": "2026-12-14120"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "カタログギフト 8900円 8000円コース ギフトカタログ",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/1215/gift/catalog8800_bs.jpg?_ex=700x700",
+     "price": "7,050円",
+     "review": "★4.68",
+     "count": "7,098件",
+     "postage": "送料別",
+     "shop": "ソムリエ@ギフト",
+     "check": "予算とコース",
+     "body": [
+      "贈る相手と場面に合う",
+      "価格のコースを選ぶ。"
+     ],
+     "date": "2026/12/14"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "カタログギフト 内祝い 出産祝い 15900円コース 結婚内祝い",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/jyoei/cabinet/e-choice_kouga/16275.jpg?_ex=700x700",
+     "price": "11,792円",
+     "review": "★4.68",
+     "count": "1,456件",
+     "postage": "送料込み",
+     "shop": "愛dealギフト-内祝い・引き出物",
+     "check": "のし・包装・カード",
+     "body": [
+      "のし・包装・メッセージカードに",
+      "対応しているか確認する。"
+     ],
+     "date": "2026/12/14"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "内祝い カタログギフト Vチョイス 5900円コース",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/oiwaiya/cabinet/04044218/v-choice-n/vchoice_2025_5900.jpg?_ex=700x700",
+     "price": "5,830円",
+     "review": "★4.67",
+     "count": "1,241件",
+     "postage": "送料別",
+     "shop": "本舗 Online Store",
+     "check": "届け日と有効期限",
+     "body": [
+      "届け日の指定ができるか、",
+      "カタログの申込期限も見る。"
+     ],
+     "date": "2026/12/14"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "bellevie-harima:10013196",
+     "rawName": "カタログギフト 楽天1位ギフト大賞 [ソムリエアットギフト 最高級 ザ プレミアムカタログギフト ブラック シルバー ゴールド] 8900円(S-HO) 8000円コース ギフトカタログ 出産内祝い 結婚祝い 引き出物 内祝い お返し gws 誕生日 お歳暮 冬ギフト お年賀 クリスマス",
+     "name": "カタログギフト 8900円 8000円コース ギフトカタログ",
+     "price": 7050,
+     "shop": "ソムリエ@ギフト",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9o.p3pr2fa6.g00q1q9o.p3pr34c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2F10013196%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10013196%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9o.p3pr2fa6.g00q1q9o.p3pr34c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2F10013196%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10013196%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 7098,
+     "reviewAverage": 4.68,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/1215/gift/catalog8800_bs.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "jyoei:10000610",
+     "rawName": "楽天ランキング受賞！ カタログギフト 内祝い 出産祝い 15900円コース 結婚内祝い お返し カタログ E-AEO-X 選べる ギフトカタログ グルメ 出産内祝い 結婚祝い 快気祝い 退職祝い おしゃれ 引き出物 引出物 法人 企業 お歳暮 お年賀 お年始 astk",
+     "name": "カタログギフト 内祝い 出産祝い 15900円コース 結婚内祝い",
+     "price": 11792,
+     "shop": "愛dealギフト-内祝い・引き出物",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pzibo.p3pr2386.g00pzibo.p3pr333f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjyoei%2F16275%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjyoei%2Fi%2F10000610%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pzibo.p3pr2386.g00pzibo.p3pr333f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjyoei%2F16275%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjyoei%2Fi%2F10000610%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1456,
+     "reviewAverage": 4.68,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/jyoei/cabinet/e-choice_kouga/16275.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "oiwaiya:10001421",
+     "rawName": "【月間優良ショップ】 内祝い カタログギフト Vチョイス 5900円コース グルメカタログギフト 約6000円コース グルメギフトカタログ 退職祝い 引っ越し祝い 引き出物 出産内祝い 香典返し 快気祝い お祝い 退院祝い 新築祝い 入学祝い 卒業祝い",
+     "name": "内祝い カタログギフト Vチョイス 5900円コース",
+     "price": 5830,
+     "shop": "本舗 Online Store",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pyvqo.p3pr261c.g00pyvqo.p3pr3d26/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foiwaiya%2F715831%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Foiwaiya%2Fi%2F10001421%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pyvqo.p3pr261c.g00pyvqo.p3pr3d26/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foiwaiya%2F715831%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Foiwaiya%2Fi%2F10001421%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1241,
+     "reviewAverage": 4.67,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/oiwaiya/cabinet/04044218/v-choice-n/vchoice_2025_5900.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-14_s2_reel2_01.jpg",
+    "docs/media/2026-12-14_s2_reel2_02.jpg",
+    "docs/media/2026-12-14_s2_reel2_03.jpg",
+    "docs/media/2026-12-14_s2_reel2_04.jpg"
+   ],
+   "video": "docs/media/2026-12-14_s2_reel2.mp4"
   }
  ],
  "stories": [
@@ -16386,6 +16638,16 @@
    "slot": "2",
    "images": [
     "docs/media/2026-12-13_story_s2.jpg"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "title": "カタログギフト、買う前にここ見て",
+   "head": "届け日と有効期限",
+   "status": "ready",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-14_story_s2.jpg"
    ]
   }
  ]
