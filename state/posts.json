@@ -16017,6 +16017,261 @@
     "docs/media/2026-12-14_s2_reel2_04.jpg"
    ],
    "video": "docs/media/2026-12-14_s2_reel2.mp4"
+  },
+  {
+   "date": "2026-12-16",
+   "genre": "storage",
+   "title": "収納家具を買う前の3チェック",
+   "caption": "【PR】収納家具、買う前にここだけは確認👇\n\n収納家具を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　置き場所の3か所を測る\n幅・奥行・高さを測る。扉や引き出しが開く範囲も忘れずに。\n\n✔ CHECK2　内寸と外寸を分けて見る\n入れたい物は「内寸」、置き場所は「外寸」と比べる。\n\n✔ CHECK3　耐荷重を確認\n上に物を置く・重い物を入れるなら耐荷重の表記を確認する。書かれていなければ問い合わせる。\n\n■ 例として、2026/12/16に楽天市場でレビューの多かった商品\n・傘立て おしゃれ コンパクト 玄関収納 大容量 傘たて かさたて（インテリアショップ roomy）6,050円、★4.55／2,049件\n・収納ケース 引き出し チェスト ルームス 3段 4段 5段 スリム（クラハコ）4,528円、★4.44／2,026件\n・天板 水に強い 耐荷重10kg ズレない 板 中が透けない 壁付き（くらしのeショップ）2,299円、★4.52／1,995件\n\n※2026/12/16に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 収納家具を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#収納 #収納アイデア #整理整頓 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "収納家具｜買う前メモ",
+     "title": "収納家具を買う前の\n3チェック",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "storage",
+     "topic": "収納家具",
+     "pre": "買う前の",
+     "num": "3",
+     "post": "チェック",
+     "month": "2026.12月",
+     "seed": "2026-12-16121"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "傘立て おしゃれ コンパクト 玄関収納 大容量 傘たて かさたて",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/roomy/cabinet/500cart_all/500cart_11g/p2n-7/ash1001-00001-0_gt03.jpg?_ex=700x700",
+     "price": "6,050円",
+     "review": "★4.55",
+     "count": "2,049件",
+     "postage": "送料込み",
+     "shop": "インテリアショップ roomy",
+     "check": "置き場所の3か所を測る",
+     "body": [
+      "幅・奥行・高さを測る。",
+      "扉や引き出しが開く範囲も忘れずに。"
+     ],
+     "date": "2026/12/16"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "収納ケース 引き出し チェスト ルームス 3段 4段 5段 スリム",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/3s-kikaku/cabinet/shuno/rooms/rooms_2026.jpg?_ex=700x700",
+     "price": "4,528円",
+     "review": "★4.44",
+     "count": "2,026件",
+     "postage": "送料込み",
+     "shop": "クラハコ",
+     "check": "内寸と外寸を分けて見る",
+     "body": [
+      "入れたい物は「内寸」、",
+      "置き場所は「外寸」と比べる。"
+     ],
+     "date": "2026/12/16"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "天板 水に強い 耐荷重10kg ズレない 板 中が透けない 壁付き",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/rank-img/021/main-s6z70-03.jpg?_ex=700x700",
+     "price": "2,299円",
+     "review": "★4.52",
+     "count": "1,995件",
+     "postage": "送料込み",
+     "shop": "くらしのeショップ",
+     "check": "耐荷重を確認",
+     "body": [
+      "上に物を置く・重い物を入れるなら",
+      "耐荷重の表記を確認する。",
+      "書かれていなければ問い合わせる。"
+     ],
+     "date": "2026/12/16"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "roomy:10015315",
+     "rawName": "【特典付き】傘立て おしゃれ コンパクト 玄関収納 大容量 傘たて かさたて 北欧 長傘 傘 かさ かわいい 折りたたみ傘 アンブレラスタンド アンブレラホルダー インテリア 雑貨 玄関 傘 収納 傘収納 スリム 狭い玄関 スプラッシュ［ +d SPLASH standard ］",
+     "name": "傘立て おしゃれ コンパクト 玄関収納 大容量 傘たて かさたて",
+     "price": 6050,
+     "shop": "インテリアショップ roomy",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qb0lo.p3pr216f.g00qb0lo.p3pr329c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Froomy%2Fsplash%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Froomy%2Fi%2F10015315%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qb0lo.p3pr216f.g00qb0lo.p3pr329c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Froomy%2Fsplash%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Froomy%2Fi%2F10015315%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 2049,
+     "reviewAverage": 4.55,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/roomy/cabinet/500cart_all/500cart_11g/p2n-7/ash1001-00001-0_gt03.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "3s-kikaku:10000082",
+     "rawName": "【12/15(火)限定 クーポンで店内ほぼ全品10%OFF!】 収納ケース 引き出し チェスト ルームス 3段 4段 5段 スリム ワイド 中身が透けない 簡単組み立て 日本製 収納ボックス プラスチック おしゃれ 衣装ケース 幅34 幅54 奥行42 サンカ SANKA リ",
+     "name": "収納ケース 引き出し チェスト ルームス 3段 4段 5段 スリム",
+     "price": 4528,
+     "shop": "クラハコ",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sykvo.p3pr2db7.g00sykvo.p3pr3702/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F3s-kikaku%2F217398%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F3s-kikaku%2Fi%2F10000082%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sykvo.p3pr2db7.g00sykvo.p3pr3702/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F3s-kikaku%2F217398%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F3s-kikaku%2Fi%2F10000082%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 2026,
+     "reviewAverage": 4.44,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/3s-kikaku/cabinet/shuno/rooms/rooms_2026.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "e-kurashi:10048739",
+     "rawName": "天板 水に強い 耐荷重10kg ズレない 板 中が透けない 壁付き チェスト 専用 チェスト用 収納ケース用 収納ボックス用 シェルフ 棚 【天板のみ ※本体別売り】 山善 YAMAZEN 【送料無料】",
+     "name": "天板 水に強い 耐荷重10kg ズレない 板 中が透けない 壁付き",
+     "price": 2299,
+     "shop": "くらしのeショップ",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pui9o.p3pr24f7.g00pui9o.p3pr3e49/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2Fs1y43%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kurashi%2Fi%2F10048739%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pui9o.p3pr24f7.g00pui9o.p3pr3e49/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2Fs1y43%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kurashi%2Fi%2F10048739%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1995,
+     "reviewAverage": 4.52,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/rank-img/021/main-s6z70-03.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-16_s2_reel1_01.jpg",
+    "docs/media/2026-12-16_s2_reel1_02.jpg",
+    "docs/media/2026-12-16_s2_reel1_03.jpg",
+    "docs/media/2026-12-16_s2_reel1_04.jpg"
+   ],
+   "video": "docs/media/2026-12-16_s2_reel1.mp4"
+  },
+  {
+   "date": "2026-12-16",
+   "genre": "humid",
+   "title": "ポチる前に！加湿器の確認リスト",
+   "caption": "【PR】加湿器、買う前にここだけは確認👇\n\n加湿器を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　加湿方式を確認\n気化式・スチーム式・超音波式・ハイブリッド式などの方式を商品ページの仕様欄で確認する。\n\n✔ CHECK2　適用畳数を確認\n木造とプレハブ（鉄骨）で適用畳数が違うことが多い。使う部屋の広さと比べる。\n\n✔ CHECK3　給水とお手入れ\n上から給水か、タンクを外すか。フィルター交換の有無も見る。\n\n■ 例として、2026/12/16に楽天市場でレビューの多かった商品\n・プラズマ除菌 気化式加湿器 5L 大容量 450ml/h（TOKYOBIKEN 楽天市場店）19,800円、★4.52／635件\n・スチーム加湿器 GLASS グラス ガラスポッド式 大容量 2.6L（QUADS公式楽天市場店）19,800円、★4.56／631件\n・加湿器 卓上 アロマ 除菌 超音波 オフィス 卓上加湿器 星空ライト（RONE_SHOP）2,999円、★4.39／620件\n\n※2026/12/16に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 加湿器を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#加湿器 #加湿器 #乾燥対策 #季節家電 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "加湿器｜買う前メモ",
+     "title": "ポチる前に！\n加湿器の\n確認リスト",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "humid",
+     "topic": "加湿器",
+     "pre": "ポチる前に！",
+     "num": "3",
+     "post": "つの確認",
+     "month": "2026.12月",
+     "seed": "2026-12-16122"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "プラズマ除菌 気化式加湿器 5L 大容量 450ml/h",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/tokyobiken/cabinet/aijsq/10800.jpg?_ex=700x700",
+     "price": "19,800円",
+     "review": "★4.52",
+     "count": "635件",
+     "postage": "送料込み",
+     "shop": "TOKYOBIKEN 楽天市場店",
+     "check": "加湿方式を確認",
+     "body": [
+      "気化式・スチーム式・超音波式・",
+      "ハイブリッド式などの方式を",
+      "商品ページの仕様欄で確認する。"
+     ],
+     "date": "2026/12/16"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "スチーム加湿器 GLASS グラス ガラスポッド式 大容量 2.6L",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/quads/cabinet/26aw/top_tmb/qs649_top_tmb_2.jpg?_ex=700x700",
+     "price": "19,800円",
+     "review": "★4.56",
+     "count": "631件",
+     "postage": "送料込み",
+     "shop": "QUADS公式楽天市場店",
+     "check": "適用畳数を確認",
+     "body": [
+      "木造とプレハブ（鉄骨）で",
+      "適用畳数が違うことが多い。",
+      "使う部屋の広さと比べる。"
+     ],
+     "date": "2026/12/16"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "加湿器 卓上 アロマ 除菌 超音波 オフィス 卓上加湿器 星空ライト",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/r1-shop/cabinet/10018776/10044679/6.jpg?_ex=700x700",
+     "price": "2,999円",
+     "review": "★4.39",
+     "count": "620件",
+     "postage": "送料込み",
+     "shop": "RONE_SHOP",
+     "check": "給水とお手入れ",
+     "body": [
+      "上から給水か、タンクを外すか。",
+      "フィルター交換の有無も見る。"
+     ],
+     "date": "2026/12/16"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "tokyobiken:10000147",
+     "rawName": "＼クーポンで10,800円／【楽天1位】プラズマ除菌 気化式加湿器 5L 大容量 450ml/h AI自動調湿 加湿器 5段階調整 ミストなし 白い粉が出ない 床が濡れない 上部給水 静音 おやすみモード タイマー リモコン付き 省エネ フィルター式 卓上 リビング 寝室 子供部屋",
+     "name": "プラズマ除菌 気化式加湿器 5L 大容量 450ml/h",
+     "price": 19800,
+     "shop": "TOKYOBIKEN 楽天市場店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ugv4o.p3pr29b6.g00ugv4o.p3pr3316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftokyobiken%2Fai-jsq%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftokyobiken%2Fi%2F10000147%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ugv4o.p3pr29b6.g00ugv4o.p3pr3316/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftokyobiken%2Fai-jsq%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftokyobiken%2Fi%2F10000147%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 635,
+     "reviewAverage": 4.52,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/tokyobiken/cabinet/aijsq/10800.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "quads:10000095",
+     "rawName": "【QUADS公式】[2月上旬発送] スチーム加湿器 GLASS グラス ガラスポッド式 大容量 2.6L 上部給水 最大17畳 最大加湿650ml/h 抗菌 LEDライト 間接照明 2段階調整 クワッズ公式【メーカー保証付き】",
+     "name": "スチーム加湿器 GLASS グラス ガラスポッド式 大容量 2.6L",
+     "price": 19800,
+     "shop": "QUADS公式楽天市場店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ugo6o.p3pr2f94.g00ugo6o.p3pr3bbe/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fquads%2Fqs549%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fquads%2Fi%2F10000095%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ugo6o.p3pr2f94.g00ugo6o.p3pr3bbe/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fquads%2Fqs549%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fquads%2Fi%2F10000095%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 631,
+     "reviewAverage": 4.56,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/quads/cabinet/26aw/top_tmb/qs649_top_tmb_2.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "r1-shop:10000164",
+     "rawName": "「クーポンで最安1,699円」加湿器 卓上 アロマ 除菌 超音波 オフィス 卓上加湿器 星空ライト 大容量 280ml 7色LEDライト 次亜塩素酸水対応 長時間連続加湿 ミニ加湿器 持ち運び便利 空焚き防止 おしゃれ 角度調整 静音 省エネ コンパクト お手入れ簡単 車載 おすすめ 2026",
+     "name": "加湿器 卓上 アロマ 除菌 超音波 オフィス 卓上加湿器 星空ライト",
+     "price": 2999,
+     "shop": "RONE_SHOP",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ue8bo.p3pr2afc.g00ue8bo.p3pr35b8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr1-shop%2Fjsqx208d%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr1-shop%2Fi%2F10000164%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ue8bo.p3pr2afc.g00ue8bo.p3pr35b8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr1-shop%2Fjsqx208d%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fr1-shop%2Fi%2F10000164%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 620,
+     "reviewAverage": 4.39,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/r1-shop/cabinet/10018776/10044679/6.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-16_s2_reel2_01.jpg",
+    "docs/media/2026-12-16_s2_reel2_02.jpg",
+    "docs/media/2026-12-16_s2_reel2_03.jpg",
+    "docs/media/2026-12-16_s2_reel2_04.jpg"
+   ],
+   "video": "docs/media/2026-12-16_s2_reel2.mp4"
   }
  ],
  "stories": [
@@ -16648,6 +16903,16 @@
    "slot": "2",
    "images": [
     "docs/media/2026-12-14_story_s2.jpg"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "ポチる前に！加湿器の確認リスト",
+   "head": "適用畳数を確認",
+   "status": "ready",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-16_story_s2.jpg"
    ]
   }
  ]
