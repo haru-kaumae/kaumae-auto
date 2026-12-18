@@ -16525,6 +16525,229 @@
     "docs/media/2026-12-17_s2_reel2_04.jpg"
    ],
    "video": "docs/media/2026-12-17_s2_reel2.mp4"
+  },
+  {
+   "date": "2026-12-18",
+   "genre": "kitchen",
+   "title": "キッチン用品を買う前の3チェック",
+   "caption": "【PR】キッチン用品、買う前にここだけは確認👇\n\nキッチン用品を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　置き場所を測る\n置きたい場所の幅・奥行・高さを測り、商品ページの外寸と比べる。\n\n✔ CHECK2　対応の表記を見る\n食洗機・電子レンジ・IHなど使いたい機器に対応しているか、商品ページの表記で確認する。\n\n✔ CHECK3　素材とお手入れを見る\n素材の名前と、お手入れ方法・使用上の注意の欄を読む。\n\n■ 例として、2026/12/18に楽天市場でレビューの多かった商品\n・キッチンドレインネオ 2 キッチンドレイン 正規品（e-kit(いーきっと)）1,980円、★4.65／4,947件\n・ストロー整列 sakuraku 水切りラック L型 シンク上 スリム（くらしの雑貨屋さん）6,500円、★4.71／4,941件\n・山崎実業 tower キッチンペーパー ホルダー マグネット 収納（インテリアショップ roomy）2,640円、★4.71／4,936件\n\n※2026/12/18に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 キッチン用品を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#キッチングッズ #キッチン用品 #キッチン収納 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "キッチン用品｜買う前メモ",
+     "title": "キッチン用品を買う前の\n3チェック",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "kitchen",
+     "topic": "キッチン用品",
+     "pre": "買う前の",
+     "num": "3",
+     "post": "チェック",
+     "month": "2026.12月",
+     "seed": "2026-12-18125"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "キッチンドレインネオ 2 キッチンドレイン 正規品",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kit/cabinet/description/ek-kd22/ek-kd2_1.jpg?_ex=700x700",
+     "price": "1,980円",
+     "review": "★4.65",
+     "count": "4,947件",
+     "postage": "送料込み",
+     "shop": "e-kit(いーきっと)",
+     "check": "置き場所を測る",
+     "body": [
+      "置きたい場所の幅・奥行・高さを測り、",
+      "商品ページの外寸と比べる。"
+     ],
+     "date": "2026/12/18"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "ストロー整列 sakuraku 水切りラック L型 シンク上 スリム",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/kurashi-zakka/cabinet/thum_blk_wide.jpg?_ex=700x700",
+     "price": "6,500円",
+     "review": "★4.71",
+     "count": "4,941件",
+     "postage": "送料込み",
+     "shop": "くらしの雑貨屋さん",
+     "check": "対応の表記を見る",
+     "body": [
+      "食洗機・電子レンジ・IHなど",
+      "使いたい機器に対応しているか、",
+      "商品ページの表記で確認する。"
+     ],
+     "date": "2026/12/18"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "山崎実業 tower キッチンペーパー ホルダー マグネット 収納",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/roomy/cabinet/500cart_all/500cart_11g/p5-4/ymz5505-np023-0_gt01.jpg?_ex=700x700",
+     "price": "2,640円",
+     "review": "★4.71",
+     "count": "4,936件",
+     "postage": "送料込み",
+     "shop": "インテリアショップ roomy",
+     "check": "素材とお手入れを見る",
+     "body": [
+      "素材の名前と、",
+      "お手入れ方法・使用上の注意の欄を読む。"
+     ],
+     "date": "2026/12/18"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "e-kit:10042824",
+     "rawName": "【※先着200枚※12/19限定全品半額クーポン】 キッチンドレインネオ 2 キッチンドレイン 正規品 三角コーナーいらず 浮かせる 三角コーナー 折り畳み 生ゴミ 水切りネット 50枚付き ネット ホルダー シンク ラック キッチン いらず シンク おしゃれ 水切りラック",
+     "name": "キッチンドレインネオ 2 キッチンドレイン 正規品",
+     "price": 1980,
+     "shop": "e-kit(いーきっと)",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sw2co.p3pr220c.g00sw2co.p3pr3190/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kit%2Fek-kd2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kit%2Fi%2F10042824%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sw2co.p3pr220c.g00sw2co.p3pr3190/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kit%2Fek-kd2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kit%2Fi%2F10042824%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 4947,
+     "reviewAverage": 4.65,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kit/cabinet/description/ek-kd22/ek-kd2_1.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "kurashi-zakka:10002471",
+     "rawName": "＼52％OFFクーポン！12/20！先着1000枚／ストロー整列！sakuraku 水切りラック L型 ＼食洗器対応／ シンク上 スリム 折りたたみ◎伸縮◎18-8ステンレス錆びにくい◎／＼お皿も 水筒も 立てかけられる／【意匠登録済】",
+     "name": "ストロー整列 sakuraku 水切りラック L型 シンク上 スリム",
+     "price": 6500,
+     "shop": "くらしの雑貨屋さん",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qx1go.p3pr2e21.g00qx1go.p3pr37a5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashi-zakka%2Fjin-603%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurashi-zakka%2Fi%2F10002471%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qx1go.p3pr2e21.g00qx1go.p3pr37a5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashi-zakka%2Fjin-603%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurashi-zakka%2Fi%2F10002471%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 4941,
+     "reviewAverage": 4.71,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kurashi-zakka/cabinet/thum_blk_wide.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "roomy:10015772",
+     "rawName": "【ヒルナンデスで紹介】［ 片手でカットマグネットキッチンペーパーホルダー タワー ］山崎実業 tower キッチンペーパー ホルダー マグネット 収納 キッチン 片手で切れる 冷蔵庫横 壁掛け 磁石 シンプル 台所 おしゃれ 浮かせる収納 ブラック ホワイト 4941 4942 公式",
+     "name": "山崎実業 tower キッチンペーパー ホルダー マグネット 収納",
+     "price": 2640,
+     "shop": "インテリアショップ roomy",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qb0lo.p3pr216f.g00qb0lo.p3pr329c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Froomy%2Fymz20feb26h17%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Froomy%2Fi%2F10015772%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qb0lo.p3pr216f.g00qb0lo.p3pr329c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Froomy%2Fymz20feb26h17%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Froomy%2Fi%2F10015772%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 4936,
+     "reviewAverage": 4.71,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/roomy/cabinet/500cart_all/500cart_11g/p5-4/ymz5505-np023-0_gt01.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-18_s2_reel1_01.jpg",
+    "docs/media/2026-12-18_s2_reel1_02.jpg",
+    "docs/media/2026-12-18_s2_reel1_03.jpg",
+    "docs/media/2026-12-18_s2_reel1_04.jpg"
+   ],
+   "video": "docs/media/2026-12-18_s2_reel1.mp4"
+  },
+  {
+   "date": "2026-12-18",
+   "genre": "humid",
+   "title": "ポチる前に！加湿器の確認リスト",
+   "caption": "【PR】加湿器、買う前にここだけは確認👇\n\n加湿器を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　加湿方式を確認\n気化式・スチーム式・超音波式・ハイブリッド式などの方式を商品ページの仕様欄で確認する。\n\n✔ CHECK2　適用畳数を確認\n木造とプレハブ（鉄骨）で適用畳数が違うことが多い。使う部屋の広さと比べる。\n\n✔ CHECK3　給水とお手入れ\n上から給水か、タンクを外すか。フィルター交換の有無も見る。\n\n■ 例として、2026/12/18に楽天市場でレビューの多かった商品\n・ハイポジション 超音波式 加湿器 4L 大容量 3段階加湿（リコメン堂インテリア館）6,999円、★4.23／407件\n・加湿器 卓上 小型 超音波式 卓上加湿器 オフィス 静音 小型（ilemon）2,680円、★4.29／308件\n\n※2026/12/18に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 加湿器を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#加湿器 #加湿器 #乾燥対策 #季節家電 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "加湿器｜買う前メモ",
+     "title": "ポチる前に！\n加湿器の\n確認リスト",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "humid",
+     "topic": "加湿器",
+     "pre": "ポチる前に！",
+     "num": "3",
+     "post": "つの確認",
+     "month": "2026.12月",
+     "seed": "2026-12-18126"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "ハイポジション 超音波式 加湿器 4L 大容量 3段階加湿",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/rcmdin/cabinet/7s01/7s-hp-40-wh.jpg?_ex=700x700",
+     "price": "6,999円",
+     "review": "★4.23",
+     "count": "407件",
+     "postage": "送料別",
+     "shop": "リコメン堂インテリア館",
+     "check": "加湿方式を確認",
+     "body": [
+      "気化式・スチーム式・超音波式・",
+      "ハイブリッド式などの方式を",
+      "商品ページの仕様欄で確認する。"
+     ],
+     "date": "2026/12/18"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "加湿器 卓上 小型 超音波式 卓上加湿器 オフィス 静音 小型",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/ilemon/cabinet/top/mja1046.jpg?_ex=700x700",
+     "price": "2,680円",
+     "review": "★4.29",
+     "count": "308件",
+     "postage": "送料込み",
+     "shop": "ilemon",
+     "check": "適用畳数を確認",
+     "body": [
+      "木造とプレハブ（鉄骨）で",
+      "適用畳数が違うことが多い。",
+      "使う部屋の広さと比べる。"
+     ],
+     "date": "2026/12/18"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "rcmdin:11022562",
+     "rawName": "ハイポジション 超音波式 加湿器 4L 大容量 最大加湿量220mL/h 3段階加湿 アロマ対応 おやすみモード 空焚き防止 静音 最長30時間連続運転 12〜18畳 simplus シンプラス SP-NDHP-01【送料無料】",
+     "name": "ハイポジション 超音波式 加湿器 4L 大容量 3段階加湿",
+     "price": 6999,
+     "shop": "リコメン堂インテリア館",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00r09to.p3pr2597.g00r09to.p3pr3694/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frcmdin%2F7s-hp-40-wh%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frcmdin%2Fi%2F11022562%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00r09to.p3pr2597.g00r09to.p3pr3694/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frcmdin%2F7s-hp-40-wh%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frcmdin%2Fi%2F11022562%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 407,
+     "reviewAverage": 4.23,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rcmdin/cabinet/7s01/7s-hp-40-wh.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "ilemon:10000165",
+     "rawName": "【双口噴霧設計】加湿器 卓上 小型 超音波式 卓上加湿器 オフィス 静音 小型 400ml 大容量 コードレス 長時間 気化式 加湿器 車載用 双口 噴霧 超音波加湿器 充電式 車載 USB 充電式 おしゃれ かわいい コンパクト 双口噴霧 LEDライト搭載 リビング 空気清浄 人気 おすすめ",
+     "name": "加湿器 卓上 小型 超音波式 卓上加湿器 オフィス 静音 小型",
+     "price": 2680,
+     "shop": "ilemon",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00t17vo.p3pr2a32.g00t17vo.p3pr3149/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Filemon%2Fmja1046%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Filemon%2Fi%2F10000165%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00t17vo.p3pr2a32.g00t17vo.p3pr3149/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Filemon%2Fmja1046%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Filemon%2Fi%2F10000165%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 308,
+     "reviewAverage": 4.29,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ilemon/cabinet/top/mja1046.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-18_s2_reel2_01.jpg",
+    "docs/media/2026-12-18_s2_reel2_02.jpg",
+    "docs/media/2026-12-18_s2_reel2_03.jpg"
+   ],
+   "video": "docs/media/2026-12-18_s2_reel2.mp4"
   }
  ],
  "stories": [
@@ -17176,6 +17399,16 @@
    "slot": "2",
    "images": [
     "docs/media/2026-12-17_story_s2.jpg"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "title": "ポチる前に！加湿器の確認リスト",
+   "head": "加湿方式を確認",
+   "status": "ready",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-18_story_s2.jpg"
    ]
   }
  ]
