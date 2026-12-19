@@ -17000,6 +17000,261 @@
     "docs/media/2026-12-19_s2_reel2_04.jpg"
    ],
    "video": "docs/media/2026-12-19_s2_reel2.mp4"
+  },
+  {
+   "date": "2026-12-20",
+   "genre": "humid",
+   "title": "加湿器を買う前の3チェック",
+   "caption": "【PR】加湿器、買う前にここだけは確認👇\n\n加湿器を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　加湿方式を確認\n気化式・スチーム式・超音波式・ハイブリッド式などの方式を商品ページの仕様欄で確認する。\n\n✔ CHECK2　適用畳数を確認\n木造とプレハブ（鉄骨）で適用畳数が違うことが多い。使う部屋の広さと比べる。\n\n✔ CHECK3　給水とお手入れ\n上から給水か、タンクを外すか。フィルター交換の有無も見る。\n\n■ 例として、2026/12/20に楽天市場でレビューの多かった商品\n・加湿器 卓上 超音波 七色LED 次亜塩素酸水対応 350ml（mili cute アクア）1,879円、★4.43／625件\n・加湿器 卓上 オフィス おしゃれ 小型 お手入れ簡単 スチーム式（グッドカーズスタイル）4,080円、★4.41／612件\n・超音波加湿器 次亜塩素酸水 対応 空間噴霧推奨 加湿器 除菌（ジアニスト）5,100円、★4.60／586件\n\n※2026/12/20に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 加湿器を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#加湿器 #加湿器 #乾燥対策 #季節家電 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "加湿器｜買う前メモ",
+     "title": "加湿器を買う前の\n3チェック",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "humid",
+     "topic": "加湿器",
+     "pre": "買う前の",
+     "num": "3",
+     "post": "チェック",
+     "month": "2026.12月",
+     "seed": "2026-12-20129"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "加湿器 卓上 超音波 七色LED 次亜塩素酸水対応 350ml",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/milicute-himawari/cabinet/10076005/xzt-2.jpg?_ex=700x700",
+     "price": "1,879円",
+     "review": "★4.43",
+     "count": "625件",
+     "postage": "送料込み",
+     "shop": "mili cute アクア",
+     "check": "加湿方式を確認",
+     "body": [
+      "気化式・スチーム式・超音波式・",
+      "ハイブリッド式などの方式を",
+      "商品ページの仕様欄で確認する。"
+     ],
+     "date": "2026/12/20"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "加湿器 卓上 オフィス おしゃれ 小型 お手入れ簡単 スチーム式",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/goodcarsstyle/cabinet/hom/hom_001/hom-0010_00.jpg?_ex=700x700",
+     "price": "4,080円",
+     "review": "★4.41",
+     "count": "612件",
+     "postage": "送料込み",
+     "shop": "グッドカーズスタイル",
+     "check": "適用畳数を確認",
+     "body": [
+      "木造とプレハブ（鉄骨）で",
+      "適用畳数が違うことが多い。",
+      "使う部屋の広さと比べる。"
+     ],
+     "date": "2026/12/20"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "超音波加湿器 次亜塩素酸水 対応 空間噴霧推奨 加湿器 除菌",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/vlab/cabinet/cmp/rakuten_sale/zia_sale-cpn_08.jpg?_ex=700x700",
+     "price": "5,100円",
+     "review": "★4.60",
+     "count": "586件",
+     "postage": "送料別",
+     "shop": "ジアニスト",
+     "check": "給水とお手入れ",
+     "body": [
+      "上から給水か、タンクを外すか。",
+      "フィルター交換の有無も見る。"
+     ],
+     "date": "2026/12/20"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "milicute-himawari:10000025",
+     "rawName": "加湿器 卓上 超音波 七色LED 次亜塩素酸水対応 350ml 大容量 2種類加湿モード 空焚き防止 水漏れ防止 静音 保湿 車載 USB給電式 ミニ加湿器 乾燥/花粉症 車用 寝室 家庭 子供部屋 お手入れ簡単 持ち運び便利 オフィス 2026",
+     "name": "加湿器 卓上 超音波 七色LED 次亜塩素酸水対応 350ml",
+     "price": 1879,
+     "shop": "mili cute アクア",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00uhmwo.p3pr29f7.g00uhmwo.p3pr3448/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmilicute-himawari%2Fx06-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmilicute-himawari%2Fi%2F10000025%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00uhmwo.p3pr29f7.g00uhmwo.p3pr3448/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmilicute-himawari%2Fx06-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmilicute-himawari%2Fi%2F10000025%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 625,
+     "reviewAverage": 4.43,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/milicute-himawari/cabinet/10076005/xzt-2.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "goodcarsstyle:10000948",
+     "rawName": "【最大34%クーポン♪超目玉】 【SNSで話題・楽天1位】 加湿器 卓上 オフィス おしゃれ 小型 お手入れ簡単 スチーム式 次亜塩素酸水 簡単 除菌 USB 静音 お手入れ不要 海外対応 充電式 卓上加湿器 旅行 小型 持ち運び 黒 かわいい 給電 大容量 電源不要 音波",
+     "name": "加湿器 卓上 オフィス おしゃれ 小型 お手入れ簡単 スチーム式",
+     "price": 4080,
+     "shop": "グッドカーズスタイル",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u3yjo.p3pr29b7.g00u3yjo.p3pr3a5f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgoodcarsstyle%2Fts-hom-0010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgoodcarsstyle%2Fi%2F10000948%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u3yjo.p3pr29b7.g00u3yjo.p3pr3a5f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgoodcarsstyle%2Fts-hom-0010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgoodcarsstyle%2Fi%2F10000948%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 612,
+     "reviewAverage": 4.41,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/goodcarsstyle/cabinet/hom/hom_001/hom-0010_00.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "vlab:10002251",
+     "rawName": "超音波加湿器 次亜塩素酸水 対応 空間噴霧推奨 加湿器 除菌 手軽に付着菌除菌 卓上 上部給水方式 ジアニスト 500mL付 空間噴霧 ウイルス対策 壁や床の付着菌対策 次亜塩素酸 加湿器 アロマ アロマディフューザー 利用可",
+     "name": "超音波加湿器 次亜塩素酸水 対応 空間噴霧推奨 加湿器 除菌",
+     "price": 5100,
+     "shop": "ジアニスト",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rvaeo.p3pr2921.g00rvaeo.p3pr370f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvlab%2F116-007-cp%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvlab%2Fi%2F10002251%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rvaeo.p3pr2921.g00rvaeo.p3pr370f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvlab%2F116-007-cp%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvlab%2Fi%2F10002251%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 586,
+     "reviewAverage": 4.6,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/vlab/cabinet/cmp/rakuten_sale/zia_sale-cpn_08.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-20_s2_reel1_01.jpg",
+    "docs/media/2026-12-20_s2_reel1_02.jpg",
+    "docs/media/2026-12-20_s2_reel1_03.jpg",
+    "docs/media/2026-12-20_s2_reel1_04.jpg"
+   ],
+   "video": "docs/media/2026-12-20_s2_reel1.mp4"
+  },
+  {
+   "date": "2026-12-20",
+   "genre": "storage",
+   "title": "ポチる前に！収納家具の確認リスト",
+   "caption": "【PR】収納家具、買う前にここだけは確認👇\n\n収納家具を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　置き場所の3か所を測る\n幅・奥行・高さを測る。扉や引き出しが開く範囲も忘れずに。\n\n✔ CHECK2　内寸と外寸を分けて見る\n入れたい物は「内寸」、置き場所は「外寸」と比べる。\n\n✔ CHECK3　耐荷重を確認\n上に物を置く・重い物を入れるなら耐荷重の表記を確認する。書かれていなければ問い合わせる。\n\n■ 例として、2026/12/20に楽天市場でレビューの多かった商品\n・激アツ カラーボックス 3段 収納 アイリスオーヤマ 幅41.5（収納・家具・寝具の収納宅配館）1,980円、★4.44／9,043件\n・コロ脚 中が透けない ホコリが入りにくい 壁付き チェスト（くらしのeショップ）4,999円、★4.42／7,331件\n・横型 シューズボックス クリア スニーカー 収納 ケース（ENDLESS TRIP 楽天市場店）9,980円、★4.80／7,212件\n\n※2026/12/20に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 収納家具を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#収納 #収納アイデア #整理整頓 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "収納家具｜買う前メモ",
+     "title": "ポチる前に！\n収納家具の\n確認リスト",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "storage",
+     "topic": "収納家具",
+     "pre": "ポチる前に！",
+     "num": "3",
+     "post": "つの確認",
+     "month": "2026.12月",
+     "seed": "2026-12-20130"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "激アツ カラーボックス 3段 収納 アイリスオーヤマ 幅41.5",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/rack-kan/cabinet/samune01/imgrc0114756181.jpg?_ex=700x700",
+     "price": "1,980円",
+     "review": "★4.44",
+     "count": "9,043件",
+     "postage": "送料込み",
+     "shop": "収納・家具・寝具の収納宅配館",
+     "check": "置き場所の3か所を測る",
+     "body": [
+      "幅・奥行・高さを測る。",
+      "扉や引き出しが開く範囲も忘れずに。"
+     ],
+     "date": "2026/12/20"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "コロ脚 中が透けない ホコリが入りにくい 壁付き チェスト",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/rank-img/021/main-xaedt-01.jpg?_ex=700x700",
+     "price": "4,999円",
+     "review": "★4.42",
+     "count": "7,331件",
+     "postage": "送料込み",
+     "shop": "くらしのeショップ",
+     "check": "内寸と外寸を分けて見る",
+     "body": [
+      "入れたい物は「内寸」、",
+      "置き場所は「外寸」と比べる。"
+     ],
+     "date": "2026/12/20"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "横型 シューズボックス クリア スニーカー 収納 ケース",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/endless-trip/cabinet/shoes_box/leylscsideopen6-4-01.jpg?_ex=700x700",
+     "price": "9,980円",
+     "review": "★4.80",
+     "count": "7,212件",
+     "postage": "送料込み",
+     "shop": "ENDLESS TRIP 楽天市場店",
+     "check": "耐荷重を確認",
+     "body": [
+      "上に物を置く・重い物を入れるなら",
+      "耐荷重の表記を確認する。",
+      "書かれていなければ問い合わせる。"
+     ],
+     "date": "2026/12/20"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "rack-kan:10004496",
+     "rawName": "★激アツ★カラーボックス 3段 収納 アイリスオーヤマ 幅41.5 奥行29 高さ88 収納ボックス 棚 収納棚 本 漫画 CD リビング 子供部屋 おもちゃ ラック 縦置き 横置き ランドリー収納 シンプル 新生活 三段 3段ボックス CX-3 *",
+     "name": "激アツ カラーボックス 3段 収納 アイリスオーヤマ 幅41.5",
+     "price": 1980,
+     "shop": "収納・家具・寝具の収納宅配館",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pr3yo.p3pr2481.g00pr3yo.p3pr3132/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frack-kan%2F431704%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frack-kan%2Fi%2F10004496%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pr3yo.p3pr2481.g00pr3yo.p3pr3132/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frack-kan%2F431704%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frack-kan%2Fi%2F10004496%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 9043,
+     "reviewAverage": 4.44,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rack-kan/cabinet/samune01/imgrc0114756181.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "e-kurashi:10048736",
+     "rawName": "コロ脚 中が透けない ホコリが入りにくい 壁付き チェスト スリム/ワイド 幅34/54 奥行41.5/41.7 高さ66.1/86.1/106.1cm 衣装ケース 収納ケース プラスチック 引き出し 洗面所 収納 子供部屋 クローゼット ランドリーチェスト 壁付きチェスト 日本製 【送料無料】",
+     "name": "コロ脚 中が透けない ホコリが入りにくい 壁付き チェスト",
+     "price": 4999,
+     "shop": "くらしのeショップ",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pui9o.p3pr24f7.g00pui9o.p3pr3e49/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2Fs1u57%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kurashi%2Fi%2F10048736%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pui9o.p3pr24f7.g00pui9o.p3pr3e49/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2Fs1u57%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kurashi%2Fi%2F10048736%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 7331,
+     "reviewAverage": 4.42,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/rank-img/021/main-xaedt-01.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "endless-trip:10016822",
+     "rawName": "【エントリーでポイント10倍！】【レビュー特典あり】【6個セット】 横型 シューズボックス クリア スニーカー 収納 ケース コレクション 靴 クリアシューズケース 靴収納ボックス 靴収納ケース 透明 下駄箱 靴箱 シューズ 積み重ね 組み立て式 LEYL SHOES CASE SHOES BOX",
+     "name": "横型 シューズボックス クリア スニーカー 収納 ケース",
+     "price": 9980,
+     "shop": "ENDLESS TRIP 楽天市場店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rxq5o.p3pr2d94.g00rxq5o.p3pr3e80/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fendless-trip%2Fleylscsideopen6p%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fendless-trip%2Fi%2F10016822%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rxq5o.p3pr2d94.g00rxq5o.p3pr3e80/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fendless-trip%2Fleylscsideopen6p%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fendless-trip%2Fi%2F10016822%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 7212,
+     "reviewAverage": 4.8,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/endless-trip/cabinet/shoes_box/leylscsideopen6-4-01.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-20_s2_reel2_01.jpg",
+    "docs/media/2026-12-20_s2_reel2_02.jpg",
+    "docs/media/2026-12-20_s2_reel2_03.jpg",
+    "docs/media/2026-12-20_s2_reel2_04.jpg"
+   ],
+   "video": "docs/media/2026-12-20_s2_reel2.mp4"
   }
  ],
  "stories": [
@@ -17671,6 +17926,16 @@
    "slot": "2",
    "images": [
     "docs/media/2026-12-19_story_s2.jpg"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "title": "ポチる前に！収納家具の確認リスト",
+   "head": "耐荷重を確認",
+   "status": "ready",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-20_story_s2.jpg"
    ]
   }
  ]
