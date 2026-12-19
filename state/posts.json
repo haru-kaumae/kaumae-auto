@@ -16748,6 +16748,258 @@
     "docs/media/2026-12-18_s2_reel2_03.jpg"
    ],
    "video": "docs/media/2026-12-18_s2_reel2.mp4"
+  },
+  {
+   "date": "2026-12-19",
+   "genre": "sweets",
+   "title": "おやつ・お取り寄せ選びで見落としやすい3つのこと",
+   "caption": "【PR】おやつ・お取り寄せ、買う前にここだけは確認👇\n\nおやつ・お取り寄せを選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　内容量と賞味期限\n量と、届いてからの賞味期限の目安を確認する。\n\n✔ CHECK2　保存方法\n常温・冷蔵・冷凍のどれか。冷凍なら冷凍庫の空きを先に見る。\n\n✔ CHECK3　アレルギー表示\n原材料とアレルギー表示を商品ページとパッケージで確認する。\n\n■ 例として、2026/12/19に楽天市場でレビューの多かった商品\n・芋國屋 干し芋 訳あり 500g 国産 無添加 干しいも 切り落とし（芋國屋）1,580円、★4.61／8,373件\n・KASUMIYA 干し芋 訳あり 800g シロタ 紅はるか（KASUMIYA）1,970円、★4.60／7,260件\n・誕生日 お祝い スイーツ 和菓子 お菓子 詰め合わせ 冷凍（おいもや）3,998円、★4.55／7,156件\n\n※2026/12/19に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 おやつ・お取り寄せを選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#お取り寄せ #おやつ #楽天グルメ #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "おやつ・お取り寄せ｜買う前メモ",
+     "title": "おやつ・お取り寄せ選びで\n見落としやすい\n3つのこと",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "sweets",
+     "topic": "おやつ・お取り寄せ",
+     "pre": "見落としやすい",
+     "num": "3",
+     "post": "つのこと",
+     "month": "2026.12月",
+     "seed": "2026-12-19127"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "芋國屋 干し芋 訳あり 500g 国産 無添加 干しいも 切り落とし",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/imokuniya/cabinet/event/tb1219/tb1219_34.jpg?_ex=700x700",
+     "price": "1,580円",
+     "review": "★4.61",
+     "count": "8,373件",
+     "postage": "送料込み",
+     "shop": "芋國屋",
+     "check": "内容量と賞味期限",
+     "body": [
+      "量と、届いてからの",
+      "賞味期限の目安を確認する。"
+     ],
+     "date": "2026/12/19"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "KASUMIYA 干し芋 訳あり 800g シロタ 紅はるか",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/kasumiya-0141/cabinet/09899496/flick/1.jpg?_ex=700x700",
+     "price": "1,970円",
+     "review": "★4.60",
+     "count": "7,260件",
+     "postage": "送料込み",
+     "shop": "KASUMIYA",
+     "check": "保存方法",
+     "body": [
+      "常温・冷蔵・冷凍のどれか。",
+      "冷凍なら冷凍庫の空きを先に見る。"
+     ],
+     "date": "2026/12/19"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "誕生日 お祝い スイーツ 和菓子 お菓子 詰め合わせ 冷凍",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/oimoya/cabinet/kago3/furoshiki_multi_kg01.jpg?_ex=700x700",
+     "price": "3,998円",
+     "review": "★4.55",
+     "count": "7,156件",
+     "postage": "送料込み",
+     "shop": "おいもや",
+     "check": "アレルギー表示",
+     "body": [
+      "原材料とアレルギー表示を",
+      "商品ページとパッケージで確認する。"
+     ],
+     "date": "2026/12/19"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "imokuniya:10000037",
+     "rawName": "【2h限定 半額クーポン 12/19 20時から】芋國屋 干し芋 訳あり 500g 国産 無添加 干しいも 切り落とし 紅はるか ほしいも ねっとり 平干し お菓子 和菓子 さつまいも 送料無料 ギフト スイーツ 芋 ドライフルーツ セット ドライみかん りんご なつめ キウイ N500",
+     "name": "芋國屋 干し芋 訳あり 500g 国産 無添加 干しいも 切り落とし",
+     "price": 1580,
+     "shop": "芋國屋",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tzq1o.p3pr2f47.g00tzq1o.p3pr3709/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimokuniya%2F10000035%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fimokuniya%2Fi%2F10000037%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tzq1o.p3pr2f47.g00tzq1o.p3pr3709/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimokuniya%2F10000035%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fimokuniya%2Fi%2F10000037%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 8373,
+     "reviewAverage": 4.61,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/imokuniya/cabinet/event/tb1219/tb1219_34.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "kasumiya-0141:10000000",
+     "rawName": "KASUMIYA 干し芋 訳あり 800g シロタ 紅はるか 干しいも ダイエット おやつ お菓子 スイーツ 訳あり 茨城県産 無添加 ほしいも 規格外品 大容量 茨城県産 国産 添加物不使用 自然食品 食物繊維 和菓子 さつまいも 赤ちゃん 非常食",
+     "name": "KASUMIYA 干し芋 訳あり 800g シロタ 紅はるか",
+     "price": 1970,
+     "shop": "KASUMIYA",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ugv2o.p3pr2db0.g00ugv2o.p3pr3247/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkasumiya-0141%2Fkasumiyac-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkasumiya-0141%2Fi%2F10000000%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ugv2o.p3pr2db0.g00ugv2o.p3pr3247/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkasumiya-0141%2Fkasumiyac-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkasumiya-0141%2Fi%2F10000000%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 7260,
+     "reviewAverage": 4.6,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kasumiya-0141/cabinet/09899496/flick/1.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "oimoya:10000065",
+     "rawName": "＼最強翌日配送！／ 誕生日 プレゼント お祝い スイーツ プレゼント 和菓子 お菓子 詰め合わせ 冷凍 スイーツと花 ブーケ お菓子ギフト セット ギフト 送料無料 洋菓子 食べ物 国産さつまいも使用 食物繊維 ヘルシー志向 ブラックフライデー おいもや",
+     "name": "誕生日 お祝い スイーツ 和菓子 お菓子 詰め合わせ 冷凍",
+     "price": 3998,
+     "shop": "おいもや",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pt40o.p3pr271c.g00pt40o.p3pr3e6b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foimoya%2F50022%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Foimoya%2Fi%2F10000065%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pt40o.p3pr271c.g00pt40o.p3pr3e6b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foimoya%2F50022%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Foimoya%2Fi%2F10000065%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 7156,
+     "reviewAverage": 4.55,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/oimoya/cabinet/kago3/furoshiki_multi_kg01.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-19_s2_reel1_01.jpg",
+    "docs/media/2026-12-19_s2_reel1_02.jpg",
+    "docs/media/2026-12-19_s2_reel1_03.jpg",
+    "docs/media/2026-12-19_s2_reel1_04.jpg"
+   ],
+   "video": "docs/media/2026-12-19_s2_reel1.mp4"
+  },
+  {
+   "date": "2026-12-19",
+   "genre": "gift",
+   "title": "カタログギフト、買う前にここ見て",
+   "caption": "【PR】カタログギフト、買う前にここだけは確認👇\n\nカタログギフトを選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　予算とコース\n贈る相手と場面に合う価格のコースを選ぶ。\n\n✔ CHECK2　のし・包装・カード\nのし・包装・メッセージカードに対応しているか確認する。\n\n✔ CHECK3　届け日と有効期限\n届け日の指定ができるか、カタログの申込期限も見る。\n\n■ 例として、2026/12/19に楽天市場でレビューの多かった商品\n・カタログギフト 2900円 2000円 3000円 コース（ソムリエ@ギフト）2,660円、★4.72／6,139件\n・カタログギフト 内祝い 出産祝い 4900円コース 結婚内祝い（愛dealギフト-内祝い・引き出物）4,514円、★4.72／1,394件\n・カタログギフト 選べる全15コース アズユーライク カタログ 内祝い（ギフトのお店 シャディ 楽天市場店）3,190円、★4.35／1,168件\n\n※2026/12/19に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 カタログギフトを選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#カタログギフト #ギフト #カタログギフト #贈り物 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "カタログギフト｜買う前メモ",
+     "title": "カタログギフト、\n買う前に\nここ見て",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "gift",
+     "topic": "カタログギフト",
+     "pre": "買う前にここ見て",
+     "num": "3",
+     "post": "チェック",
+     "month": "2026.12月",
+     "seed": "2026-12-19128"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "カタログギフト 2900円 2000円 3000円 コース",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/1219/gift/catalog2800_bs.jpg?_ex=700x700",
+     "price": "2,660円",
+     "review": "★4.72",
+     "count": "6,139件",
+     "postage": "送料別",
+     "shop": "ソムリエ@ギフト",
+     "check": "予算とコース",
+     "body": [
+      "贈る相手と場面に合う",
+      "価格のコースを選ぶ。"
+     ],
+     "date": "2026/12/19"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "カタログギフト 内祝い 出産祝い 4900円コース 結婚内祝い",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/jyoei/cabinet/e-choice_kouga/4725-3.jpg?_ex=700x700",
+     "price": "4,514円",
+     "review": "★4.72",
+     "count": "1,394件",
+     "postage": "送料別",
+     "shop": "愛dealギフト-内祝い・引き出物",
+     "check": "のし・包装・カード",
+     "body": [
+      "のし・包装・メッセージカードに",
+      "対応しているか確認する。"
+     ],
+     "date": "2026/12/19"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "カタログギフト 選べる全15コース アズユーライク カタログ 内祝い",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/shaddy/cabinet/ayl/asyoulike/you/asyoulike-bn.jpg?_ex=700x700",
+     "price": "3,190円",
+     "review": "★4.35",
+     "count": "1,168件",
+     "postage": "送料込み",
+     "shop": "ギフトのお店 シャディ 楽天市場店",
+     "check": "届け日と有効期限",
+     "body": [
+      "届け日の指定ができるか、",
+      "カタログの申込期限も見る。"
+     ],
+     "date": "2026/12/19"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "bellevie-harima:10013191",
+     "rawName": "カタログギフト 楽天1位ギフト大賞 [ソムリエアットギフト 最高級 ザ プレミアムカタログギフト ブラック シルバー ゴールド] 2900円(S-BO) 2000円 3000円 コース ギフトカタログ 出産内祝い 結婚祝い 内祝い お返し (グルメ/ブランド/スイーツ）gws お歳暮 冬ギフト お年賀",
+     "name": "カタログギフト 2900円 2000円 3000円 コース",
+     "price": 2660,
+     "shop": "ソムリエ@ギフト",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9o.p3pr2fa6.g00q1q9o.p3pr34c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2F10013191%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10013191%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9o.p3pr2fa6.g00q1q9o.p3pr34c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2F10013191%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10013191%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 6139,
+     "reviewAverage": 4.72,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/1219/gift/catalog2800_bs.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "jyoei:10000606",
+     "rawName": "カタログギフト 内祝い 出産祝い 4900円コース 結婚内祝い お返し カタログ E-DO-X 選べる ギフトカタログ グルメ 出産内祝い 結婚祝い 快気祝い 退職祝い おしゃれ 引き出物 引出物 法人 企業 記念品 お歳暮 お年賀 お年始 astk",
+     "name": "カタログギフト 内祝い 出産祝い 4900円コース 結婚内祝い",
+     "price": 4514,
+     "shop": "愛dealギフト-内祝い・引き出物",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pzibo.p3pr2386.g00pzibo.p3pr333f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjyoei%2F4725%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjyoei%2Fi%2F10000606%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pzibo.p3pr2386.g00pzibo.p3pr333f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjyoei%2F4725%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjyoei%2Fi%2F10000606%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1394,
+     "reviewAverage": 4.72,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/jyoei/cabinet/e-choice_kouga/4725-3.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "shaddy:10047003",
+     "rawName": "カタログギフト 選べる全15コース アズユーライク カタログ 内祝い 香典返し グルメ スイーツ お菓子 選べるギフト 洋風表紙 おしゃれ 内祝い お返し 出産内祝い 結婚祝い 快気祝い 新築 お祝い 引き出物 七五三 景品 粗品 贈り物 誕生日 メッセージ 楽天 お歳暮 冬ギフト",
+     "name": "カタログギフト 選べる全15コース アズユーライク カタログ 内祝い",
+     "price": 3190,
+     "shop": "ギフトのお店 シャディ 楽天市場店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q4h8o.p3pr2a4f.g00q4h8o.p3pr3fce/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshaddy%2Fcatalog_gift_4500%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshaddy%2Fi%2F10047003%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q4h8o.p3pr2a4f.g00q4h8o.p3pr3fce/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshaddy%2Fcatalog_gift_4500%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshaddy%2Fi%2F10047003%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1168,
+     "reviewAverage": 4.35,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/shaddy/cabinet/ayl/asyoulike/you/asyoulike-bn.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-19_s2_reel2_01.jpg",
+    "docs/media/2026-12-19_s2_reel2_02.jpg",
+    "docs/media/2026-12-19_s2_reel2_03.jpg",
+    "docs/media/2026-12-19_s2_reel2_04.jpg"
+   ],
+   "video": "docs/media/2026-12-19_s2_reel2.mp4"
   }
  ],
  "stories": [
@@ -17409,6 +17661,16 @@
    "slot": "2",
    "images": [
     "docs/media/2026-12-18_story_s2.jpg"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "title": "カタログギフト、買う前にここ見て",
+   "head": "のし・包装・カード",
+   "status": "ready",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-19_story_s2.jpg"
    ]
   }
  ]
