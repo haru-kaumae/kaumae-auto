@@ -13600,7 +13600,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/eunicedress/cabinet/item2/euni-48r.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "failed",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -13726,7 +13726,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/marry-gift/cabinet/ringbell/rgr-ciao_1.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -13735,7 +13735,8 @@
     "docs/media/2026-12-05_s2_reel2_03.jpg",
     "docs/media/2026-12-05_s2_reel2_04.jpg"
    ],
-   "video": "docs/media/2026-12-05_s2_reel2.mp4"
+   "video": "docs/media/2026-12-05_s2_reel2.mp4",
+   "media_id": "18151276672582858"
   },
   {
    "date": "2026-12-06",
@@ -13852,7 +13853,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rabbitrun/cabinet/nuts/4972151075168/5mixnuts700_01.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -13861,7 +13862,8 @@
     "docs/media/2026-12-06_s2_reel1_03.jpg",
     "docs/media/2026-12-06_s2_reel1_04.jpg"
    ],
-   "video": "docs/media/2026-12-06_s2_reel1.mp4"
+   "video": "docs/media/2026-12-06_s2_reel1.mp4",
+   "media_id": "18109390298378590"
   },
   {
    "date": "2026-12-06",
@@ -13979,7 +13981,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/model-bon/cabinet/other3/z081114s1401.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "failed",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -14107,7 +14109,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/u-denki/cabinet/ranking/imgrc0107552945.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "failed",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -14234,7 +14236,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/snailax-shop/cabinet/2024-09-23/23817-1.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -14243,7 +14245,8 @@
     "docs/media/2026-12-07_s2_reel2_03.jpg",
     "docs/media/2026-12-07_s2_reel2_04.jpg"
    ],
-   "video": "docs/media/2026-12-07_s2_reel2.mp4"
+   "video": "docs/media/2026-12-07_s2_reel2.mp4",
+   "media_id": "18113189882569649"
   },
   {
    "date": "2026-12-08",
@@ -14360,7 +14363,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/oiwaiya/cabinet/04044218/v-choice-n/vchoice_2025_2900.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -14369,7 +14372,8 @@
     "docs/media/2026-12-08_s2_reel1_03.jpg",
     "docs/media/2026-12-08_s2_reel1_04.jpg"
    ],
-   "video": "docs/media/2026-12-08_s2_reel1.mp4"
+   "video": "docs/media/2026-12-08_s2_reel1.mp4",
+   "media_id": "18107650409381740"
   },
   {
    "date": "2026-12-08",
@@ -14487,7 +14491,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/pia-konodai/cabinet/newmono/blacksp/bk_sam_2604.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -14496,7 +14500,8 @@
     "docs/media/2026-12-08_s2_reel2_03.jpg",
     "docs/media/2026-12-08_s2_reel2_04.jpg"
    ],
-   "video": "docs/media/2026-12-08_s2_reel2.mp4"
+   "video": "docs/media/2026-12-08_s2_reel2.mp4",
+   "media_id": "18141868189636803"
   },
   {
    "date": "2026-12-09",
@@ -14615,7 +14620,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/visionshop/cabinet/11147435/hap-js002-0203.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "failed",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -14742,7 +14747,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/cranely/cabinet/compass1796382121.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "failed",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -14868,7 +14873,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/marry-gift/cabinet/event_catalog_3/ayl/sdr-ayl_1.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -14877,7 +14882,8 @@
     "docs/media/2026-12-10_s2_reel1_03.jpg",
     "docs/media/2026-12-10_s2_reel1_04.jpg"
    ],
-   "video": "docs/media/2026-12-10_s2_reel1.mp4"
+   "video": "docs/media/2026-12-10_s2_reel1.mp4",
+   "media_id": "17999621652110914"
   },
   {
    "date": "2026-12-10",
@@ -14994,7 +15000,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bundara/cabinet/kyanpe/oseibo/anpo_8_26o_t_chc.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -15003,7 +15009,8 @@
     "docs/media/2026-12-10_s2_reel2_03.jpg",
     "docs/media/2026-12-10_s2_reel2_04.jpg"
    ],
-   "video": "docs/media/2026-12-10_s2_reel2.mp4"
+   "video": "docs/media/2026-12-10_s2_reel2.mp4",
+   "media_id": "18031156271704213"
   },
   {
    "date": "2026-12-11",
@@ -15121,7 +15128,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-rack/cabinet/rack/m1560305bk/13235937/m156030-aaa.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -15130,7 +15137,8 @@
     "docs/media/2026-12-11_s2_reel1_03.jpg",
     "docs/media/2026-12-11_s2_reel1_04.jpg"
    ],
-   "video": "docs/media/2026-12-11_s2_reel1.mp4"
+   "video": "docs/media/2026-12-11_s2_reel1.mp4",
+   "media_id": "18106854956376791"
   },
   {
    "date": "2026-12-11",
@@ -15247,7 +15255,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/1211/gift/catalog8800_m.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -15256,7 +15264,8 @@
     "docs/media/2026-12-11_s2_reel2_03.jpg",
     "docs/media/2026-12-11_s2_reel2_04.jpg"
    ],
-   "video": "docs/media/2026-12-11_s2_reel2.mp4"
+   "video": "docs/media/2026-12-11_s2_reel2.mp4",
+   "media_id": "18131928760904570"
   },
   {
    "date": "2026-12-12",
@@ -15375,7 +15384,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/znewmark/cabinet/urjsq03aw/imgrc0125572717.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -15384,7 +15393,8 @@
     "docs/media/2026-12-12_s2_reel1_03.jpg",
     "docs/media/2026-12-12_s2_reel1_04.jpg"
    ],
-   "video": "docs/media/2026-12-12_s2_reel1.mp4"
+   "video": "docs/media/2026-12-12_s2_reel1.mp4",
+   "media_id": "18251503114314890"
   },
   {
    "date": "2026-12-12",
@@ -15502,7 +15512,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/alamode/cabinet/actworks/0155-0050.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -15511,7 +15521,8 @@
     "docs/media/2026-12-12_s2_reel2_03.jpg",
     "docs/media/2026-12-12_s2_reel2_04.jpg"
    ],
-   "video": "docs/media/2026-12-12_s2_reel2.mp4"
+   "video": "docs/media/2026-12-12_s2_reel2.mp4",
+   "media_id": "18138076934307263"
   },
   {
    "date": "2026-12-13",
@@ -15628,7 +15639,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/giftnagomiya/cabinet/img/premium_25/na-162.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -15637,7 +15648,8 @@
     "docs/media/2026-12-13_s2_reel1_03.jpg",
     "docs/media/2026-12-13_s2_reel1_04.jpg"
    ],
-   "video": "docs/media/2026-12-13_s2_reel1.mp4"
+   "video": "docs/media/2026-12-13_s2_reel1.mp4",
+   "media_id": "18005262732013716"
   },
   {
    "date": "2026-12-13",
@@ -15755,7 +15767,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-infuc/cabinet/sinku-/imgrc0073240319.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -15764,7 +15776,8 @@
     "docs/media/2026-12-13_s2_reel2_03.jpg",
     "docs/media/2026-12-13_s2_reel2_04.jpg"
    ],
-   "video": "docs/media/2026-12-13_s2_reel2.mp4"
+   "video": "docs/media/2026-12-13_s2_reel2.mp4",
+   "media_id": "17967782106240102"
   },
   {
    "date": "2026-12-14",
@@ -15881,7 +15894,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bokunotamatebakoya/cabinet/lp/cl/4c-amn/4amn26-img01-300.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -15890,7 +15903,8 @@
     "docs/media/2026-12-14_s2_reel1_03.jpg",
     "docs/media/2026-12-14_s2_reel1_04.jpg"
    ],
-   "video": "docs/media/2026-12-14_s2_reel1.mp4"
+   "video": "docs/media/2026-12-14_s2_reel1.mp4",
+   "media_id": "18002027868023906"
   },
   {
    "date": "2026-12-14",
@@ -16007,7 +16021,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/oiwaiya/cabinet/04044218/v-choice-n/vchoice_2025_5900.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -16016,7 +16030,8 @@
     "docs/media/2026-12-14_s2_reel2_03.jpg",
     "docs/media/2026-12-14_s2_reel2_04.jpg"
    ],
-   "video": "docs/media/2026-12-14_s2_reel2.mp4"
+   "video": "docs/media/2026-12-14_s2_reel2.mp4",
+   "media_id": "18230045155337403"
   },
   {
    "date": "2026-12-16",
@@ -16134,7 +16149,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/rank-img/021/main-s6z70-03.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -16143,7 +16158,8 @@
     "docs/media/2026-12-16_s2_reel1_03.jpg",
     "docs/media/2026-12-16_s2_reel1_04.jpg"
    ],
-   "video": "docs/media/2026-12-16_s2_reel1.mp4"
+   "video": "docs/media/2026-12-16_s2_reel1.mp4",
+   "media_id": "17918000178481610"
   },
   {
    "date": "2026-12-16",
@@ -16262,7 +16278,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/r1-shop/cabinet/10018776/10044679/6.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -16271,7 +16287,8 @@
     "docs/media/2026-12-16_s2_reel2_03.jpg",
     "docs/media/2026-12-16_s2_reel2_04.jpg"
    ],
-   "video": "docs/media/2026-12-16_s2_reel2.mp4"
+   "video": "docs/media/2026-12-16_s2_reel2.mp4",
+   "media_id": "18079949075784390"
   },
   {
    "date": "2026-12-17",
@@ -16388,7 +16405,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/jyoei/cabinet/e-choice_kouga/4200.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -16397,7 +16414,8 @@
     "docs/media/2026-12-17_s2_reel1_03.jpg",
     "docs/media/2026-12-17_s2_reel1_04.jpg"
    ],
-   "video": "docs/media/2026-12-17_s2_reel1.mp4"
+   "video": "docs/media/2026-12-17_s2_reel1.mp4",
+   "media_id": "18150434893504421"
   },
   {
    "date": "2026-12-17",
@@ -16515,7 +16533,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rcmd/cabinet/dd01/dd-zj-ma17-wh.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -16524,7 +16542,8 @@
     "docs/media/2026-12-17_s2_reel2_03.jpg",
     "docs/media/2026-12-17_s2_reel2_04.jpg"
    ],
-   "video": "docs/media/2026-12-17_s2_reel2.mp4"
+   "video": "docs/media/2026-12-17_s2_reel2.mp4",
+   "media_id": "18143500861641421"
   },
   {
    "date": "2026-12-18",
@@ -16642,7 +16661,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/roomy/cabinet/500cart_all/500cart_11g/p5-4/ymz5505-np023-0_gt01.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -16651,7 +16670,8 @@
     "docs/media/2026-12-18_s2_reel1_03.jpg",
     "docs/media/2026-12-18_s2_reel1_04.jpg"
    ],
-   "video": "docs/media/2026-12-18_s2_reel1.mp4"
+   "video": "docs/media/2026-12-18_s2_reel1.mp4",
+   "media_id": "18511765228111347"
   },
   {
    "date": "2026-12-18",
@@ -16739,7 +16759,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ilemon/cabinet/top/mja1046.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -16747,7 +16767,8 @@
     "docs/media/2026-12-18_s2_reel2_02.jpg",
     "docs/media/2026-12-18_s2_reel2_03.jpg"
    ],
-   "video": "docs/media/2026-12-18_s2_reel2.mp4"
+   "video": "docs/media/2026-12-18_s2_reel2.mp4",
+   "media_id": "18092466437295337"
   },
   {
    "date": "2026-12-19",
@@ -16864,7 +16885,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/oimoya/cabinet/kago3/furoshiki_multi_kg01.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -16873,7 +16894,8 @@
     "docs/media/2026-12-19_s2_reel1_03.jpg",
     "docs/media/2026-12-19_s2_reel1_04.jpg"
    ],
-   "video": "docs/media/2026-12-19_s2_reel1.mp4"
+   "video": "docs/media/2026-12-19_s2_reel1.mp4",
+   "media_id": "18136081429696247"
   },
   {
    "date": "2026-12-19",
@@ -16990,7 +17012,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/shaddy/cabinet/ayl/asyoulike/you/asyoulike-bn.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -16999,7 +17021,8 @@
     "docs/media/2026-12-19_s2_reel2_03.jpg",
     "docs/media/2026-12-19_s2_reel2_04.jpg"
    ],
-   "video": "docs/media/2026-12-19_s2_reel2.mp4"
+   "video": "docs/media/2026-12-19_s2_reel2.mp4",
+   "media_id": "18142674412653187"
   },
   {
    "date": "2026-12-20",
@@ -17118,7 +17141,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/vlab/cabinet/cmp/rakuten_sale/zia_sale-cpn_08.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -17127,7 +17150,8 @@
     "docs/media/2026-12-20_s2_reel1_03.jpg",
     "docs/media/2026-12-20_s2_reel1_04.jpg"
    ],
-   "video": "docs/media/2026-12-20_s2_reel1.mp4"
+   "video": "docs/media/2026-12-20_s2_reel1.mp4",
+   "media_id": "18474846634136355"
   },
   {
    "date": "2026-12-20",
@@ -17245,7 +17269,7 @@
      "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/endless-trip/cabinet/shoes_box/leylscsideopen6-4-01.jpg?_ex=700x700"
     }
    ],
-   "status": "ready",
+   "status": "posted",
    "format": "reel",
    "slot": "2",
    "images": [
@@ -17254,7 +17278,8 @@
     "docs/media/2026-12-20_s2_reel2_03.jpg",
     "docs/media/2026-12-20_s2_reel2_04.jpg"
    ],
-   "video": "docs/media/2026-12-20_s2_reel2.mp4"
+   "video": "docs/media/2026-12-20_s2_reel2.mp4",
+   "media_id": "17922608784491310"
   }
  ],
  "stories": [
@@ -17792,151 +17817,166 @@
    "date": "2026-12-05",
    "title": "ポチる前に！カタログギフトの確認リスト",
    "head": "届け日と有効期限",
-   "status": "ready",
+   "status": "posted",
    "slot": "2",
    "images": [
     "docs/media/2026-12-05_story_s2.jpg"
-   ]
+   ],
+   "media_id": "18226894855342092"
   },
   {
    "date": "2026-12-06",
    "title": "ラック、買う前にここ見て",
    "head": "置き場所の3か所を測る",
-   "status": "ready",
+   "status": "posted",
    "slot": "2",
    "images": [
     "docs/media/2026-12-06_story_s2.jpg"
-   ]
+   ],
+   "media_id": "18125251355091433"
   },
   {
    "date": "2026-12-07",
    "title": "ポチる前に！電気毛布の確認リスト",
    "head": "消費電力と電気代の目安",
-   "status": "ready",
+   "status": "posted",
    "slot": "2",
    "images": [
     "docs/media/2026-12-07_story_s2.jpg"
-   ]
+   ],
+   "media_id": "18129701911915341"
   },
   {
    "date": "2026-12-08",
    "title": "掃除用品、買う前にここ見て",
    "head": "セット数と替えを確認",
-   "status": "ready",
+   "status": "posted",
    "slot": "2",
    "images": [
     "docs/media/2026-12-08_story_s2.jpg"
-   ]
+   ],
+   "media_id": "18072136088716447"
   },
   {
    "date": "2026-12-09",
    "title": "ポチる前に！キッチン用品の確認リスト",
    "head": "置き場所を測る",
-   "status": "ready",
+   "status": "posted",
    "slot": "2",
    "images": [
     "docs/media/2026-12-09_story_s2.jpg"
-   ]
+   ],
+   "media_id": "18098934665661200"
   },
   {
    "date": "2026-12-10",
    "title": "おやつ・お取り寄せ、買う前にここ見て",
    "head": "保存方法",
-   "status": "ready",
+   "status": "posted",
    "slot": "2",
    "images": [
     "docs/media/2026-12-10_story_s2.jpg"
-   ]
+   ],
+   "media_id": "18102425078399375"
   },
   {
    "date": "2026-12-11",
    "title": "ポチる前に！カタログギフトの確認リスト",
    "head": "届け日と有効期限",
-   "status": "ready",
+   "status": "posted",
    "slot": "2",
    "images": [
     "docs/media/2026-12-11_story_s2.jpg"
-   ]
+   ],
+   "media_id": "18069478235638054"
   },
   {
    "date": "2026-12-12",
    "title": "スポンジ、買う前にここ見て",
    "head": "使う場所の素材を確かめる",
-   "status": "ready",
+   "status": "posted",
    "slot": "2",
    "images": [
     "docs/media/2026-12-12_story_s2.jpg"
-   ]
+   ],
+   "media_id": "18667121359006090"
   },
   {
    "date": "2026-12-13",
    "title": "ポチる前に！キッチン用品の確認リスト",
    "head": "対応の表記を見る",
-   "status": "ready",
+   "status": "posted",
    "slot": "2",
    "images": [
     "docs/media/2026-12-13_story_s2.jpg"
-   ]
+   ],
+   "media_id": "18094651877523838"
   },
   {
    "date": "2026-12-14",
    "title": "カタログギフト、買う前にここ見て",
    "head": "届け日と有効期限",
-   "status": "ready",
+   "status": "posted",
    "slot": "2",
    "images": [
     "docs/media/2026-12-14_story_s2.jpg"
-   ]
+   ],
+   "media_id": "17895540273460661"
   },
   {
    "date": "2026-12-16",
    "title": "ポチる前に！加湿器の確認リスト",
    "head": "適用畳数を確認",
-   "status": "ready",
+   "status": "posted",
    "slot": "2",
    "images": [
     "docs/media/2026-12-16_story_s2.jpg"
-   ]
+   ],
+   "media_id": "17883181200634394"
   },
   {
    "date": "2026-12-17",
    "title": "モップ、買う前にここ見て",
    "head": "セット数と替えを確認",
-   "status": "ready",
+   "status": "posted",
    "slot": "2",
    "images": [
     "docs/media/2026-12-17_story_s2.jpg"
-   ]
+   ],
+   "media_id": "18119626874149858"
   },
   {
    "date": "2026-12-18",
    "title": "ポチる前に！加湿器の確認リスト",
    "head": "加湿方式を確認",
-   "status": "ready",
+   "status": "posted",
    "slot": "2",
    "images": [
     "docs/media/2026-12-18_story_s2.jpg"
-   ]
+   ],
+   "media_id": "17913231597598646"
   },
   {
    "date": "2026-12-19",
    "title": "カタログギフト、買う前にここ見て",
    "head": "のし・包装・カード",
-   "status": "ready",
+   "status": "posted",
    "slot": "2",
    "images": [
     "docs/media/2026-12-19_story_s2.jpg"
-   ]
+   ],
+   "media_id": "18161297152480841"
   },
   {
    "date": "2026-12-20",
    "title": "ポチる前に！収納家具の確認リスト",
    "head": "耐荷重を確認",
-   "status": "ready",
+   "status": "posted",
    "slot": "2",
    "images": [
     "docs/media/2026-12-20_story_s2.jpg"
-   ]
+   ],
+   "media_id": "18093080729299401"
   }
  ]
 }
