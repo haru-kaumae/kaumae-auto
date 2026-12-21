@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 15:03",
- "followers": 38,
+ "updated": "2026-12-22 00:57",
+ "followers": 39,
  "media": 107,
  "posts": [
   {
@@ -1694,27 +1694,12 @@
    "likes": 0,
    "comments": 0,
    "permalink": "https://www.instagram.com/reel/DhJlDz2TEUR/",
-   "reach": 114,
+   "reach": 116,
    "saved": 0,
    "shares": 0,
-   "views": 116,
+   "views": 118,
    "total_interactions": 0,
-   "avg_watch": 0.9
-  },
-  {
-   "date": "2026-12-20",
-   "slot": "2",
-   "kind": "story",
-   "title": "ポチる前に！収納家具の確認リスト",
-   "genre": "",
-   "likes": null,
-   "comments": null,
-   "permalink": "",
-   "reach": null,
-   "saved": null,
-   "shares": null,
-   "views": null,
-   "total_interactions": null
+   "avg_watch": 1.0
   }
  ],
  "problems": [
