@@ -17607,6 +17607,261 @@
     "docs/media/2026-12-21_s2_reel2_04.jpg"
    ],
    "video": "docs/media/2026-12-21_s2_reel2.mp4"
+  },
+  {
+   "date": "2026-12-22",
+   "genre": "kitchen",
+   "title": "キッチン用品を買う前の3チェック",
+   "caption": "【PR】キッチン用品、買う前にここだけは確認👇\n\nキッチン用品を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　置き場所を測る\n置きたい場所の幅・奥行・高さを測り、商品ページの外寸と比べる。\n\n✔ CHECK2　対応の表記を見る\n食洗機・電子レンジ・IHなど使いたい機器に対応しているか、商品ページの表記で確認する。\n\n✔ CHECK3　素材とお手入れを見る\n素材の名前と、お手入れ方法・使用上の注意の欄を読む。\n\n■ 例として、2026/12/22に楽天市場でレビューの多かった商品\n・富士ホーロー 角型天ぷら鍋 IH対応 温度計付き 揚げ網 バット付き（クッキングクロッカ 楽天市場店）4,950円、★4.61／4,836件\n・公式ショップ 正規品 水切りラック スリム ステンレス 燕三条（燕三条水切り直販店）3,999円、★4.73／4,834件\n・お箸 食洗機対応 すべらない箸 10膳入 セット 黒 or 赤（八代目 箸匠 はりま屋）1,250円、★4.57／4,777件\n\n※2026/12/22に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 キッチン用品を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#キッチングッズ #キッチン用品 #キッチン収納 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "キッチン用品｜買う前メモ",
+     "title": "キッチン用品を買う前の\n3チェック",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "kitchen",
+     "topic": "キッチン用品",
+     "pre": "買う前の",
+     "num": "3",
+     "post": "チェック",
+     "month": "2026.12月",
+     "seed": "2026-12-22133"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "富士ホーロー 角型天ぷら鍋 IH対応 温度計付き 揚げ網 バット付き",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/cooking-clocca/cabinet/03069247/03181597/2024fujihoro/tp-20k-1w.jpg?_ex=700x700",
+     "price": "4,950円",
+     "review": "★4.61",
+     "count": "4,836件",
+     "postage": "送料込み",
+     "shop": "クッキングクロッカ 楽天市場店",
+     "check": "置き場所を測る",
+     "body": [
+      "置きたい場所の幅・奥行・高さを測り、",
+      "商品ページの外寸と比べる。"
+     ],
+     "date": "2026/12/22"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "公式ショップ 正規品 水切りラック スリム ステンレス 燕三条",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/sweet-sanjo/cabinet/07293681/50013_top_tubasan1.jpg?_ex=700x700",
+     "price": "3,999円",
+     "review": "★4.73",
+     "count": "4,834件",
+     "postage": "送料込み",
+     "shop": "燕三条水切り直販店",
+     "check": "対応の表記を見る",
+     "body": [
+      "食洗機・電子レンジ・IHなど",
+      "使いたい機器に対応しているか、",
+      "商品ページの表記で確認する。"
+     ],
+     "date": "2026/12/22"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "お箸 食洗機対応 すべらない箸 10膳入 セット 黒 or 赤",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/dohichushop/cabinet/ikkatsu_as/rank/10000234-7-00-rank02.jpg?_ex=700x700",
+     "price": "1,250円",
+     "review": "★4.57",
+     "count": "4,777件",
+     "postage": "送料込み",
+     "shop": "八代目 箸匠 はりま屋",
+     "check": "素材とお手入れを見る",
+     "body": [
+      "素材の名前と、",
+      "お手入れ方法・使用上の注意の欄を読む。"
+     ],
+     "date": "2026/12/22"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "cooking-clocca:10006747",
+     "rawName": "富士ホーロー 角型天ぷら鍋 IH対応 温度計付き 揚げ網 バット付き TP-20K.W 【 天ぷら鍋 ホーロー ミニ 角 スクエア 少ない油 四角 揚げ鍋 四角い 琺瑯 ほうろう 送料無料 】",
+     "name": "富士ホーロー 角型天ぷら鍋 IH対応 温度計付き 揚げ網 バット付き",
+     "price": 4950,
+     "shop": "クッキングクロッカ 楽天市場店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rhi5o.p3pr2eb3.g00rhi5o.p3pr3a41/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcooking-clocca%2Ffuji-tp-20k%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcooking-clocca%2Fi%2F10006747%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rhi5o.p3pr2eb3.g00rhi5o.p3pr3a41/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcooking-clocca%2Ffuji-tp-20k%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcooking-clocca%2Fi%2F10006747%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 4836,
+     "reviewAverage": 4.61,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/cooking-clocca/cabinet/03069247/03181597/2024fujihoro/tp-20k-1w.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "sweet-sanjo:10000014",
+     "rawName": "公式ショップ 正規品 水切りラック スリム ステンレス 燕三条 水切りかご シンク渡し シンク横 一人暮らし 狭い キッチン おすすめ シンク内 おしゃれ コンパクト グラス 収納 伸縮 シンク上 横置き 日本製 水切り かご ラック 燕 ステンレス 新生活 水切りカゴ 省スペース",
+     "name": "公式ショップ 正規品 水切りラック スリム ステンレス 燕三条",
+     "price": 3999,
+     "shop": "燕三条水切り直販店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00t9ico.p3pr2acd.g00t9ico.p3pr300d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsweet-sanjo%2F50013%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsweet-sanjo%2Fi%2F10000014%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00t9ico.p3pr2acd.g00t9ico.p3pr300d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsweet-sanjo%2F50013%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsweet-sanjo%2Fi%2F10000014%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 4834,
+     "reviewAverage": 4.73,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sweet-sanjo/cabinet/07293681/50013_top_tubasan1.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "dohichushop:10000343",
+     "rawName": "【大感謝祭・50円OFFクーポン 】　お箸 食洗機対応 すべらない箸 10膳入 セット 黒 or 赤 高評価 1位 ランキング 日本製 22.5cm おしゃれ 買い回り キャンプ アウトドア 滑らない箸 業務用箸 業務用 エコ箸 リターナブル箸 お箸 来客用 六角 先四角 プラスチック",
+     "name": "お箸 食洗機対応 すべらない箸 10膳入 セット 黒 or 赤",
+     "price": 1250,
+     "shop": "八代目 箸匠 はりま屋",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qw5ao.p3pr22ea.g00qw5ao.p3pr3d45/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdohichushop%2F10000234-7%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdohichushop%2Fi%2F10000343%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qw5ao.p3pr22ea.g00qw5ao.p3pr3d45/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdohichushop%2F10000234-7%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdohichushop%2Fi%2F10000343%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 4777,
+     "reviewAverage": 4.57,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/dohichushop/cabinet/ikkatsu_as/rank/10000234-7-00-rank02.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-22_s2_reel1_01.jpg",
+    "docs/media/2026-12-22_s2_reel1_02.jpg",
+    "docs/media/2026-12-22_s2_reel1_03.jpg",
+    "docs/media/2026-12-22_s2_reel1_04.jpg"
+   ],
+   "video": "docs/media/2026-12-22_s2_reel1.mp4"
+  },
+  {
+   "date": "2026-12-22",
+   "genre": "humid",
+   "title": "ポチる前に！加湿器の確認リスト",
+   "caption": "【PR】加湿器、買う前にここだけは確認👇\n\n加湿器を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　加湿方式を確認\n気化式・スチーム式・超音波式・ハイブリッド式などの方式を商品ページの仕様欄で確認する。\n\n✔ CHECK2　適用畳数を確認\n木造とプレハブ（鉄骨）で適用畳数が違うことが多い。使う部屋の広さと比べる。\n\n✔ CHECK3　給水とお手入れ\n上から給水か、タンクを外すか。フィルター交換の有無も見る。\n\n■ 例として、2026/12/22に楽天市場でレビューの多かった商品\n・加湿器 cado カドー STEM 700iH オートクリーン（セレクトショップ・AQUA(アクア)）69,300円、★4.52／578件\n・超音波加湿器 次亜塩素酸水 対応 空間噴霧推奨 加湿器 除菌（ジアニスト）4,999円、★4.53／570件\n・加湿器 卓上 3.5L 大容量 一体化デザイン 超音波 加湿器（Joyhouse）6,980円、★4.24／517件\n\n※2026/12/22に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 加湿器を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#加湿器 #加湿器 #乾燥対策 #季節家電 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "加湿器｜買う前メモ",
+     "title": "ポチる前に！\n加湿器の\n確認リスト",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "humid",
+     "topic": "加湿器",
+     "pre": "ポチる前に！",
+     "num": "3",
+     "post": "つの確認",
+     "month": "2026.12月",
+     "seed": "2026-12-22134"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "加湿器 cado カドー STEM 700iH オートクリーン",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/importshopaqua/cabinet/zoom_c/omk1/10/cado-hmd.jpg?_ex=700x700",
+     "price": "69,300円",
+     "review": "★4.52",
+     "count": "578件",
+     "postage": "送料込み",
+     "shop": "セレクトショップ・AQUA(アクア)",
+     "check": "加湿方式を確認",
+     "body": [
+      "気化式・スチーム式・超音波式・",
+      "ハイブリッド式などの方式を",
+      "商品ページの仕様欄で確認する。"
+     ],
+     "date": "2026/12/22"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "超音波加湿器 次亜塩素酸水 対応 空間噴霧推奨 加湿器 除菌",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/vlab/cabinet/cmp/rakuten_sale/zia_sale-cpn_12.jpg?_ex=700x700",
+     "price": "4,999円",
+     "review": "★4.53",
+     "count": "570件",
+     "postage": "送料別",
+     "shop": "ジアニスト",
+     "check": "適用畳数を確認",
+     "body": [
+      "木造とプレハブ（鉄骨）で",
+      "適用畳数が違うことが多い。",
+      "使う部屋の広さと比べる。"
+     ],
+     "date": "2026/12/22"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "加湿器 卓上 3.5L 大容量 一体化デザイン 超音波 加湿器",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/daiwasangyou/cabinet/09252944/14239099/humidifier-3421.jpg?_ex=700x700",
+     "price": "6,980円",
+     "review": "★4.24",
+     "count": "517件",
+     "postage": "送料込み",
+     "shop": "Joyhouse",
+     "check": "給水とお手入れ",
+     "body": [
+      "上から給水か、タンクを外すか。",
+      "フィルター交換の有無も見る。"
+     ],
+     "date": "2026/12/22"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "importshopaqua:10004144",
+     "rawName": "【選べる豪華特典】加湿器 cado カドー STEM 700iH オートクリーン 加熱除菌 お手入れ不要 超音波 ハイブリッド 大容量 抗菌 カビ抑制 節電 省エネ 静音 おしゃれ 上部給水 デザイン家電 リビング 寝室 HM-C700iH",
+     "name": "加湿器 cado カドー STEM 700iH オートクリーン",
+     "price": 69300,
+     "shop": "セレクトショップ・AQUA(アクア)",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pz5qo.p3pr2f2d.g00pz5qo.p3pr30ec/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimportshopaqua%2Fcado-hmd%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fimportshopaqua%2Fi%2F10004144%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pz5qo.p3pr2f2d.g00pz5qo.p3pr30ec/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimportshopaqua%2Fcado-hmd%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fimportshopaqua%2Fi%2F10004144%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 578,
+     "reviewAverage": 4.52,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/importshopaqua/cabinet/zoom_c/omk1/10/cado-hmd.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "vlab:10002403",
+     "rawName": "超音波加湿器 次亜塩素酸水 対応 空間噴霧推奨 加湿器 除菌 手軽に付着菌除菌 卓上 上部給水方式 2個購入でジアニスト 2.5L付 空間噴霧 ウイルス対策 壁や床の付着菌対策 次亜塩素酸 加湿器 アロマ アロマディフューザー 利用可 [アロマ超音波式加湿器 アイリス]",
+     "name": "超音波加湿器 次亜塩素酸水 対応 空間噴霧推奨 加湿器 除菌",
+     "price": 4999,
+     "shop": "ジアニスト",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rvaeo.p3pr2921.g00rvaeo.p3pr370f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvlab%2F116-013%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvlab%2Fi%2F10002403%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rvaeo.p3pr2921.g00rvaeo.p3pr370f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvlab%2F116-013%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvlab%2Fi%2F10002403%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 570,
+     "reviewAverage": 4.53,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/vlab/cabinet/cmp/rakuten_sale/zia_sale-cpn_12.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "daiwasangyou:10000304",
+     "rawName": "【クーポンで3421円】 【楽天1位】 加湿器 卓上 3.5L 大容量 一体化デザイン 超音波 加湿器 おしゃれ UV 除菌 超微細ミスト アロマ対応 静音 省エネ 空焚き防止 加湿器 大容量 上部給水 新型 オフィス リビング プレゼント ギフト",
+     "name": "加湿器 卓上 3.5L 大容量 一体化デザイン 超音波 加湿器",
+     "price": 6980,
+     "shop": "Joyhouse",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00t5vzo.p3pr2175.g00t5vzo.p3pr3a42/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdaiwasangyou%2Fb1h3ljsb%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdaiwasangyou%2Fi%2F10000304%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00t5vzo.p3pr2175.g00t5vzo.p3pr3a42/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdaiwasangyou%2Fb1h3ljsb%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdaiwasangyou%2Fi%2F10000304%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 517,
+     "reviewAverage": 4.24,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/daiwasangyou/cabinet/09252944/14239099/humidifier-3421.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-22_s2_reel2_01.jpg",
+    "docs/media/2026-12-22_s2_reel2_02.jpg",
+    "docs/media/2026-12-22_s2_reel2_03.jpg",
+    "docs/media/2026-12-22_s2_reel2_04.jpg"
+   ],
+   "video": "docs/media/2026-12-22_s2_reel2.mp4"
   }
  ],
  "stories": [
@@ -18313,6 +18568,16 @@
    "slot": "2",
    "images": [
     "docs/media/2026-12-21_story_s2.jpg"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "title": "ポチる前に！加湿器の確認リスト",
+   "head": "適用畳数を確認",
+   "status": "ready",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-22_story_s2.jpg"
    ]
   }
  ]
