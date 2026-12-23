@@ -17862,6 +17862,258 @@
     "docs/media/2026-12-22_s2_reel2_04.jpg"
    ],
    "video": "docs/media/2026-12-22_s2_reel2.mp4"
+  },
+  {
+   "date": "2026-12-23",
+   "genre": "gift",
+   "title": "カタログギフト選びで見落としやすい3つのこと",
+   "caption": "【PR】カタログギフト、買う前にここだけは確認👇\n\nカタログギフトを選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　予算とコース\n贈る相手と場面に合う価格のコースを選ぶ。\n\n✔ CHECK2　のし・包装・カード\nのし・包装・メッセージカードに対応しているか確認する。\n\n✔ CHECK3　届け日と有効期限\n届け日の指定ができるか、カタログの申込期限も見る。\n\n■ 例として、2026/12/23に楽天市場でレビューの多かった商品\n・カタログギフト 3400円 2500円 3000円 コース（ソムリエ@ギフト）3,060円、★4.72／4,940件\n・人気 カタログ ギフト 出産内祝い 11990円コース ネコポス配送（ギフト工房 愛来-内祝・引出物通販）9,800円、★4.85／1,587件\n・カタログギフト 内祝い 8900円コース 結婚内祝い 出産内祝い（愛dealギフト-内祝い・引き出物）7,132円、★4.71／1,218件\n\n※2026/12/23に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 カタログギフトを選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#ギフト #カタログギフト #贈り物 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "カタログギフト｜買う前メモ",
+     "title": "カタログギフト選びで\n見落としやすい\n3つのこと",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "gift",
+     "topic": "カタログギフト",
+     "pre": "見落としやすい",
+     "num": "3",
+     "post": "つのこと",
+     "month": "2026.12月",
+     "seed": "2026-12-23135"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "カタログギフト 3400円 2500円 3000円 コース",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/1219/gift/catalog3300_bs.jpg?_ex=700x700",
+     "price": "3,060円",
+     "review": "★4.72",
+     "count": "4,940件",
+     "postage": "送料別",
+     "shop": "ソムリエ@ギフト",
+     "check": "予算とコース",
+     "body": [
+      "贈る相手と場面に合う",
+      "価格のコースを選ぶ。"
+     ],
+     "date": "2026/12/23"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "人気 カタログ ギフト 出産内祝い 11990円コース ネコポス配送",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/aikuru/cabinet/catalog-hyoushi/osu_10900.jpg?_ex=700x700",
+     "price": "9,800円",
+     "review": "★4.85",
+     "count": "1,587件",
+     "postage": "送料込み",
+     "shop": "ギフト工房 愛来-内祝・引出物通販",
+     "check": "のし・包装・カード",
+     "body": [
+      "のし・包装・メッセージカードに",
+      "対応しているか確認する。"
+     ],
+     "date": "2026/12/23"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "カタログギフト 内祝い 8900円コース 結婚内祝い 出産内祝い",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/jyoei/cabinet/e-choice_kouga/8925-3.jpg?_ex=700x700",
+     "price": "7,132円",
+     "review": "★4.71",
+     "count": "1,218件",
+     "postage": "送料込み",
+     "shop": "愛dealギフト-内祝い・引き出物",
+     "check": "届け日と有効期限",
+     "body": [
+      "届け日の指定ができるか、",
+      "カタログの申込期限も見る。"
+     ],
+     "date": "2026/12/23"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "bellevie-harima:10013192",
+     "rawName": "カタログギフト 楽天ランキング1位 [ソムリエアットギフト 最高級 ザ プレミアムカタログギフト ブラック シルバー ゴールド] 3400円(S-BE) 2500円 3000円 コース 出産内祝い 結婚祝い 新築祝い 内祝い お返し (グルメ/ブランド/スイーツ）gws お歳暮 冬ギフト お年賀",
+     "name": "カタログギフト 3400円 2500円 3000円 コース",
+     "price": 3060,
+     "shop": "ソムリエ@ギフト",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9o.p3pr2fa6.g00q1q9o.p3pr34c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2F10013192%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10013192%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9o.p3pr2fa6.g00q1q9o.p3pr34c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2F10013192%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10013192%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 4940,
+     "reviewAverage": 4.72,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/1219/gift/catalog3300_bs.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "aikuru:10036320",
+     "rawName": "人気 カタログ ギフト 出産内祝い 11990円コース 送料無料 ネコポス配送 内祝い お返し ギフトセット 入学祝い お返し 内祝い 名入れ 写真入り グルメ ＜愛来オリジナル＞",
+     "name": "人気 カタログ ギフト 出産内祝い 11990円コース ネコポス配送",
+     "price": 9800,
+     "shop": "ギフト工房 愛来-内祝・引出物通販",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pye9o.p3pr24ad.g00pye9o.p3pr35b7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faikuru%2F10036320%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Faikuru%2Fi%2F10036320%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pye9o.p3pr24ad.g00pye9o.p3pr35b7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faikuru%2F10036320%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Faikuru%2Fi%2F10036320%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1587,
+     "reviewAverage": 4.85,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/aikuru/cabinet/catalog-hyoushi/osu_10900.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "jyoei:10000608",
+     "rawName": "カタログギフト 内祝い 8900円コース 結婚内祝い 出産内祝い お返し カタログ E-HO-X 選べる ギフトカタログ グルメ 出産祝い 結婚祝い 快気祝い 退職祝い おしゃれ 引き出物 引出物 法人 企業 記念品 お歳暮 お年賀 お年始 astk",
+     "name": "カタログギフト 内祝い 8900円コース 結婚内祝い 出産内祝い",
+     "price": 7132,
+     "shop": "愛dealギフト-内祝い・引き出物",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pzibo.p3pr2386.g00pzibo.p3pr333f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjyoei%2F8925%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjyoei%2Fi%2F10000608%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pzibo.p3pr2386.g00pzibo.p3pr333f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjyoei%2F8925%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjyoei%2Fi%2F10000608%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1218,
+     "reviewAverage": 4.71,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/jyoei/cabinet/e-choice_kouga/8925-3.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-23_s2_reel1_01.jpg",
+    "docs/media/2026-12-23_s2_reel1_02.jpg",
+    "docs/media/2026-12-23_s2_reel1_03.jpg",
+    "docs/media/2026-12-23_s2_reel1_04.jpg"
+   ],
+   "video": "docs/media/2026-12-23_s2_reel1.mp4"
+  },
+  {
+   "date": "2026-12-23",
+   "genre": "sweets",
+   "title": "ミックスナッツ、買う前にここ見て",
+   "caption": "【PR】ミックスナッツ、買う前にここだけは確認👇\n\nミックスナッツを選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　内容量と賞味期限\n量と、届いてからの賞味期限の目安を確認する。\n\n✔ CHECK2　保存方法\n常温・冷蔵・冷凍のどれか。冷凍なら冷凍庫の空きを先に見る。\n\n✔ CHECK3　アレルギー表示\n原材料とアレルギー表示を商品ページとパッケージで確認する。\n\n■ 例として、2026/12/23に楽天市場でレビューの多かった商品\n・ナッツ ミックスナッツ エコパッケージ 無塩/有塩 無添加（美味しさは元気の源 【自然の館】）1,759円、★4.59／34,188件\n・ななつのしあわせミックスナッツ 250g無添加 選べる 無塩 or（タマチャンショップ）1,490円、★4.46／26,282件\n・4種ミックスナッツ 850g 産地直輸入 無塩 添加物不使用（calinuts）1,690円、★4.59／18,665件\n\n※2026/12/23に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 ミックスナッツを選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#ミックスナッツ #お取り寄せ #おやつ #楽天グルメ #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "おやつ・お取り寄せ｜買う前メモ",
+     "title": "ミックスナッツ、\n買う前に\nここ見て",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "sweets",
+     "topic": "ミックスナッツ",
+     "pre": "買う前にここ見て",
+     "num": "3",
+     "post": "チェック",
+     "month": "2026.12月",
+     "seed": "2026-12-23136"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "ナッツ ミックスナッツ エコパッケージ 無塩/有塩 無添加",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/shizennoyakata/cabinet/item_img/saleitem/1759_lucky_sg1r.jpg?_ex=700x700",
+     "price": "1,759円",
+     "review": "★4.59",
+     "count": "34,188件",
+     "postage": "送料込み",
+     "shop": "美味しさは元気の源 【自然の館】",
+     "check": "内容量と賞味期限",
+     "body": [
+      "量と、届いてからの",
+      "賞味期限の目安を確認する。"
+     ],
+     "date": "2026/12/23"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "ななつのしあわせミックスナッツ 250g無添加 選べる 無塩 or",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/kyunan/cabinet/nats/mixnuts/mixnats_tm.jpg?_ex=700x700",
+     "price": "1,490円",
+     "review": "★4.46",
+     "count": "26,282件",
+     "postage": "送料込み",
+     "shop": "タマチャンショップ",
+     "check": "保存方法",
+     "body": [
+      "常温・冷蔵・冷凍のどれか。",
+      "冷凍なら冷凍庫の空きを先に見る。"
+     ],
+     "date": "2026/12/23"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "4種ミックスナッツ 850g 産地直輸入 無塩 添加物不使用",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/calinuts/cabinet/item/4mx850g/20260529-4mx-850-r.jpg?_ex=700x700",
+     "price": "1,690円",
+     "review": "★4.59",
+     "count": "18,665件",
+     "postage": "送料込み",
+     "shop": "calinuts",
+     "check": "アレルギー表示",
+     "body": [
+      "原材料とアレルギー表示を",
+      "商品ページとパッケージで確認する。"
+     ],
+     "date": "2026/12/23"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "shizennoyakata:10007292",
+     "rawName": "≪先着クーポンは特集でチェック！12/19夜20時〜≫ナッツ ミックスナッツ エコパッケージ 無塩/有塩 無添加 ラッキーミックスナッツ アーモンド 素焼き 4種 3種 600g 送料無料 くるみ カシューナッツ マカダミアナッツ",
+     "name": "ナッツ ミックスナッツ エコパッケージ 無塩/有塩 無添加",
+     "price": 1759,
+     "shop": "美味しさは元気の源 【自然の館】",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pvlao.p3pr2458.g00pvlao.p3pr3f68/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshizennoyakata%2Fmixnutsofaphantom-spsale%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshizennoyakata%2Fi%2F10007292%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pvlao.p3pr2458.g00pvlao.p3pr3f68/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshizennoyakata%2Fmixnutsofaphantom-spsale%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshizennoyakata%2Fi%2F10007292%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 34188,
+     "reviewAverage": 4.59,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/shizennoyakata/cabinet/item_img/saleitem/1759_lucky_sg1r.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "kyunan:10020227",
+     "rawName": "ななつのしあわせミックスナッツ 250g無添加 選べる 無塩 or 有塩 送料無料アーモンド ・クルミ・カシューナッツ・マカデミア・ピスタチオ・ピーカンナッツなど7種類が楽しめる贅沢ナッツ。お買い物マラソン",
+     "name": "ななつのしあわせミックスナッツ 250g無添加 選べる 無塩 or",
+     "price": 1490,
+     "shop": "タマチャンショップ",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pwf8o.p3pr299d.g00pwf8o.p3pr341a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyunan%2Fseven-nuts%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkyunan%2Fi%2F10020227%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pwf8o.p3pr299d.g00pwf8o.p3pr341a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyunan%2Fseven-nuts%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkyunan%2Fi%2F10020227%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 26282,
+     "reviewAverage": 4.46,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kyunan/cabinet/nats/mixnuts/mixnats_tm.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "calinuts:10000152",
+     "rawName": "4種ミックスナッツ 850g 産地直輸入 無塩 添加物不使用 植物油不使用 素焼き (アーモンド等級：US Extra No.1) 常備食 アーモンド くるみ カシューナッツ マカダミア",
+     "name": "4種ミックスナッツ 850g 産地直輸入 無塩 添加物不使用",
+     "price": 1690,
+     "shop": "calinuts",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s4zro.p3pr28d1.g00s4zro.p3pr36cf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcalinuts%2F4mx_850g%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcalinuts%2Fi%2F10000152%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s4zro.p3pr28d1.g00s4zro.p3pr36cf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcalinuts%2F4mx_850g%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcalinuts%2Fi%2F10000152%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 18665,
+     "reviewAverage": 4.59,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/calinuts/cabinet/item/4mx850g/20260529-4mx-850-r.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-23_s2_reel2_01.jpg",
+    "docs/media/2026-12-23_s2_reel2_02.jpg",
+    "docs/media/2026-12-23_s2_reel2_03.jpg",
+    "docs/media/2026-12-23_s2_reel2_04.jpg"
+   ],
+   "video": "docs/media/2026-12-23_s2_reel2.mp4"
   }
  ],
  "stories": [
@@ -18578,6 +18830,16 @@
    "slot": "2",
    "images": [
     "docs/media/2026-12-22_story_s2.jpg"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "title": "ミックスナッツ、買う前にここ見て",
+   "head": "アレルギー表示",
+   "status": "ready",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-23_story_s2.jpg"
    ]
   }
  ]
