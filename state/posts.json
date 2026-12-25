@@ -18367,6 +18367,259 @@
     "docs/media/2026-12-24_s2_reel2_04.jpg"
    ],
    "video": "docs/media/2026-12-24_s2_reel2.mp4"
+  },
+  {
+   "date": "2026-12-25",
+   "genre": "clean",
+   "title": "掃除用品選びで見落としやすい3つのこと",
+   "caption": "【PR】掃除用品、買う前にここだけは確認👇\n\n掃除用品を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　使う場所の素材を確かめる\n塗装・コーティング・木材など傷つきやすい素材に使えるか、注意書きを確認する。\n\n✔ CHECK2　サイズと対応の表記を見る\n対応口径・対応サイズ・対応機種が書かれていれば、先に自宅で測る。\n\n✔ CHECK3　セット数と替えを確認\n何個入りか、替えやフィルターを別に買う必要があるかを見る。\n\n■ 例として、2026/12/25に楽天市場でレビューの多かった商品\n・激落ちくん ホコリ取り 時短 ケース付き トレループ 激落ち 階段用（XPRICE楽天市場店）1,036円、★4.50／547件\n・プラスマイナスゼロ プラマイゼロ 電動ブラシ コードレス電動ブラシ（セレクトショップ・AQUA(アクア)）11,000円、★4.44／526件\n・tidy ほうきちりとりセット ホーキ 箒 室内用 屋外用（Kitchen room キッチンルーム）4,400円、★4.65／522件\n\n※2026/12/25に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 掃除用品を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#掃除グッズ #掃除 #大掃除 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "掃除用品｜買う前メモ",
+     "title": "掃除用品選びで\n見落としやすい\n3つのこと",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "clean",
+     "topic": "掃除用品",
+     "pre": "見落としやすい",
+     "num": "3",
+     "post": "つのこと",
+     "month": "2026.12月",
+     "seed": "2026-12-25139"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "激落ちくん ホコリ取り 時短 ケース付き トレループ 激落ち 階段用",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/a-price/cabinet/pics/vari01/4903320166158_v.jpg?_ex=700x700",
+     "price": "1,036円",
+     "review": "★4.50",
+     "count": "547件",
+     "postage": "送料込み",
+     "shop": "XPRICE楽天市場店",
+     "check": "使う場所の素材を確かめる",
+     "body": [
+      "塗装・コーティング・木材など",
+      "傷つきやすい素材に使えるか、",
+      "注意書きを確認する。"
+     ],
+     "date": "2026/12/25"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "プラスマイナスゼロ プラマイゼロ 電動ブラシ コードレス電動ブラシ",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/importshopaqua/cabinet/zoom_c/omk1/10/50000311.jpg?_ex=700x700",
+     "price": "11,000円",
+     "review": "★4.44",
+     "count": "526件",
+     "postage": "送料込み",
+     "shop": "セレクトショップ・AQUA(アクア)",
+     "check": "サイズと対応の表記を見る",
+     "body": [
+      "対応口径・対応サイズ・対応機種が",
+      "書かれていれば、先に自宅で測る。"
+     ],
+     "date": "2026/12/25"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "tidy ほうきちりとりセット ホーキ 箒 室内用 屋外用",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/kaguzaku/cabinet/01023319k/02707641k/09494228/ti-cl-665-530_sam01k.jpg?_ex=700x700",
+     "price": "4,400円",
+     "review": "★4.65",
+     "count": "522件",
+     "postage": "送料別",
+     "shop": "Kitchen room キッチンルーム",
+     "check": "セット数と替えを確認",
+     "body": [
+      "何個入りか、替えやフィルターを",
+      "別に買う必要があるかを見る。"
+     ],
+     "date": "2026/12/25"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "a-price:11196396",
+     "rawName": "激落ちくん ホコリ取り 時短 ケース付き トレループ 激落ち 階段用 フローリング ハンディ 伸縮 ケース付きホコリ取り 高密度 クリーナー 掃除アイテム リビング 寝室 洗面所 階段 隙間 楽ちん 掃除 モップ レック LEC",
+     "name": "激落ちくん ホコリ取り 時短 ケース付き トレループ 激落ち 階段用",
+     "price": 1036,
+     "shop": "XPRICE楽天市場店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qn68o.p3pr26b5.g00qn68o.p3pr3668/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4903320166158%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fa-price%2Fi%2F11196396%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qn68o.p3pr26b5.g00qn68o.p3pr3668/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4903320166158%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fa-price%2Fi%2F11196396%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 547,
+     "reviewAverage": 4.5,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/a-price/cabinet/pics/vari01/4903320166158_v.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "importshopaqua:10012747",
+     "rawName": "【沸騰ワード10で紹介】【楽天1位】【選べる専用パッドの特典付】プラスマイナスゼロ プラマイゼロ 電動ブラシ 【激落ちくん】コードレス電動ブラシ セット 大掃除 XJR-J010 ブラシ 風呂掃除 防水 コードレス 充電式 コンパクト 軽量 キッチン 洗車 窓 床 焦げ 油 水垢 ±0",
+     "name": "プラスマイナスゼロ プラマイゼロ 電動ブラシ コードレス電動ブラシ",
+     "price": 11000,
+     "shop": "セレクトショップ・AQUA(アクア)",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pz5qo.p3pr2f2d.g00pz5qo.p3pr30ec/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimportshopaqua%2F50000311%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fimportshopaqua%2Fi%2F10012747%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pz5qo.p3pr2f2d.g00pz5qo.p3pr30ec/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimportshopaqua%2F50000311%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fimportshopaqua%2Fi%2F10012747%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 526,
+     "reviewAverage": 4.44,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/importshopaqua/cabinet/zoom_c/omk1/10/50000311.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "kaguzaku:10005200",
+     "rawName": "特典付！『 ティディ Sweep スウィープ 』tidy ほうきちりとりセット ホーキ 箒 室内用 屋外用 ベランダ用 長柄 自立 軽い 掃除道具 コンパクト お掃除グッズ シンプル おしゃれ 白 グレー レモン ブラウン ベージュ ブルー カフェ 飲食店 オフィス スイープ",
+     "name": "tidy ほうきちりとりセット ホーキ 箒 室内用 屋外用",
+     "price": 4400,
+     "shop": "Kitchen room キッチンルーム",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rrqlo.p3pr2504.g00rrqlo.p3pr3ede/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaguzaku%2Fti-cl-665-530%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkaguzaku%2Fi%2F10005200%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rrqlo.p3pr2504.g00rrqlo.p3pr3ede/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaguzaku%2Fti-cl-665-530%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkaguzaku%2Fi%2F10005200%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 522,
+     "reviewAverage": 4.65,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kaguzaku/cabinet/01023319k/02707641k/09494228/ti-cl-665-530_sam01k.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-25_s2_reel1_01.jpg",
+    "docs/media/2026-12-25_s2_reel1_02.jpg",
+    "docs/media/2026-12-25_s2_reel1_03.jpg",
+    "docs/media/2026-12-25_s2_reel1_04.jpg"
+   ],
+   "video": "docs/media/2026-12-25_s2_reel1.mp4"
+  },
+  {
+   "date": "2026-12-25",
+   "genre": "gift",
+   "title": "カタログギフト、買う前にここ見て",
+   "caption": "【PR】カタログギフト、買う前にここだけは確認👇\n\nカタログギフトを選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　予算とコース\n贈る相手と場面に合う価格のコースを選ぶ。\n\n✔ CHECK2　のし・包装・カード\nのし・包装・メッセージカードに対応しているか確認する。\n\n✔ CHECK3　届け日と有効期限\n届け日の指定ができるか、カタログの申込期限も見る。\n\n■ 例として、2026/12/25に楽天市場でレビューの多かった商品\n・ザ プレミアムカタログギフト ブラック シルバー ゴールド（ソムリエ@ギフト）3,780円、★4.64／593件\n・高評価 4.70 最高級カタログギフトSCENE 出産 結婚 内祝い（【公式】ギフトフィールドマリー）15,980円、★4.70／591件\n・内祝い カタログギフト｜Vチョイス 7900円コース｜引き出物（本舗 Online Store）7,370円、★4.68／584件\n\n※2026/12/25に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 カタログギフトを選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#カタログギフト #ギフト #カタログギフト #贈り物 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "カタログギフト｜買う前メモ",
+     "title": "カタログギフト、\n買う前に\nここ見て",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "gift",
+     "topic": "カタログギフト",
+     "pre": "買う前にここ見て",
+     "num": "3",
+     "post": "チェック",
+     "month": "2026.12月",
+     "seed": "2026-12-25140"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "ザ プレミアムカタログギフト ブラック シルバー ゴールド",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/1225/gift/catalog3800_m.jpg?_ex=700x700",
+     "price": "3,780円",
+     "review": "★4.64",
+     "count": "593件",
+     "postage": "送料込み",
+     "shop": "ソムリエ@ギフト",
+     "check": "予算とコース",
+     "body": [
+      "贈る相手と場面に合う",
+      "価格のコースを選ぶ。"
+     ],
+     "date": "2026/12/25"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "高評価 4.70 最高級カタログギフトSCENE 出産 結婚 内祝い",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/marry-gift/cabinet/event_scene/tsuujou/precious_nboo1-11.jpg?_ex=700x700",
+     "price": "15,980円",
+     "review": "★4.70",
+     "count": "591件",
+     "postage": "送料別",
+     "shop": "【公式】ギフトフィールドマリー",
+     "check": "のし・包装・カード",
+     "body": [
+      "のし・包装・メッセージカードに",
+      "対応しているか確認する。"
+     ],
+     "date": "2026/12/25"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "内祝い カタログギフト｜Vチョイス 7900円コース｜引き出物",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/oiwaiya/cabinet/04044218/v-choice-n/vchoice_2025_7900.jpg?_ex=700x700",
+     "price": "7,370円",
+     "review": "★4.68",
+     "count": "584件",
+     "postage": "送料別",
+     "shop": "本舗 Online Store",
+     "check": "届け日と有効期限",
+     "body": [
+      "届け日の指定ができるか、",
+      "カタログの申込期限も見る。"
+     ],
+     "date": "2026/12/25"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "bellevie-harima:10046943",
+     "rawName": "【最高級 プレミアム カタログギフト】 ザ プレミアムカタログギフト ブラック シルバー ゴールド 3900円コース ギフトカタログ （S-CO）（メール便）（手提げ袋不可) 引き出物 結婚内祝い お返し 大量 ポスト投函 (フルールコース) gws 送料無料 お歳暮 冬ギフト お年賀",
+     "name": "ザ プレミアムカタログギフト ブラック シルバー ゴールド",
+     "price": 3780,
+     "shop": "ソムリエ@ギフト",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9o.p3pr2fa6.g00q1q9o.p3pr34c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fcatalog-selection-mail_3500%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10046943%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9o.p3pr2fa6.g00q1q9o.p3pr34c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fcatalog-selection-mail_3500%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10046943%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 593,
+     "reviewAverage": 4.64,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/1225/gift/catalog3800_m.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "marry-gift:10055929",
+     "rawName": "【本日 P8倍】高評価★4.70 最高級カタログギフトSCENE 出産 結婚 内祝い 祝い お返し カタログギフト 香典返し グルメ 肉 お肉 お祝い 【20900円コース(BOO)】ギフトカード",
+     "name": "高評価 4.70 最高級カタログギフトSCENE 出産 結婚 内祝い",
+     "price": 15980,
+     "shop": "【公式】ギフトフィールドマリー",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qa7ro.p3pr2564.g00qa7ro.p3pr3a1d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmarry-gift%2Fprecious_boo%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmarry-gift%2Fi%2F10055929%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qa7ro.p3pr2564.g00qa7ro.p3pr3a1d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmarry-gift%2Fprecious_boo%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmarry-gift%2Fi%2F10055929%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 591,
+     "reviewAverage": 4.7,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/marry-gift/cabinet/event_scene/tsuujou/precious_nboo1-11.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "oiwaiya:10001422",
+     "rawName": "【月間優良ショップ】内祝い カタログギフト｜Vチョイス 7900円コース｜引き出物 出産内祝い 香典返し 快気祝い お祝い 内祝 ギフトカタログ グルメ CATALOG GIFT ギフトカタログ 誕生日 体験 温泉 食事",
+     "name": "内祝い カタログギフト｜Vチョイス 7900円コース｜引き出物",
+     "price": 7370,
+     "shop": "本舗 Online Store",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pyvqo.p3pr261c.g00pyvqo.p3pr3d26/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foiwaiya%2F715832%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Foiwaiya%2Fi%2F10001422%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pyvqo.p3pr261c.g00pyvqo.p3pr3d26/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foiwaiya%2F715832%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Foiwaiya%2Fi%2F10001422%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 584,
+     "reviewAverage": 4.68,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/oiwaiya/cabinet/04044218/v-choice-n/vchoice_2025_7900.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-25_s2_reel2_01.jpg",
+    "docs/media/2026-12-25_s2_reel2_02.jpg",
+    "docs/media/2026-12-25_s2_reel2_03.jpg",
+    "docs/media/2026-12-25_s2_reel2_04.jpg"
+   ],
+   "video": "docs/media/2026-12-25_s2_reel2.mp4"
   }
  ],
  "stories": [
@@ -19103,6 +19356,16 @@
    "slot": "2",
    "images": [
     "docs/media/2026-12-24_story_s2.jpg"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "title": "カタログギフト、買う前にここ見て",
+   "head": "のし・包装・カード",
+   "status": "ready",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-25_story_s2.jpg"
    ]
   }
  ]
