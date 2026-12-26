@@ -18620,6 +18620,259 @@
     "docs/media/2026-12-25_s2_reel2_04.jpg"
    ],
    "video": "docs/media/2026-12-25_s2_reel2.mp4"
+  },
+  {
+   "date": "2026-12-26",
+   "genre": "kitchen",
+   "title": "キッチン用品を買う前の3チェック",
+   "caption": "【PR】キッチン用品、買う前にここだけは確認👇\n\nキッチン用品を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　置き場所を測る\n置きたい場所の幅・奥行・高さを測り、商品ページの外寸と比べる。\n\n✔ CHECK2　対応の表記を見る\n食洗機・電子レンジ・IHなど使いたい機器に対応しているか、商品ページの表記で確認する。\n\n✔ CHECK3　素材とお手入れを見る\n素材の名前と、お手入れ方法・使用上の注意の欄を読む。\n\n■ 例として、2026/12/26に楽天市場でレビューの多かった商品\n・山崎実業 tower タオルハンガー タオル掛け タオル干し（インテリアショップ roomy）1,980円、★4.63／2,660件\n・エプロン おしゃれ レディース カフェ 美容師 保育士 前結び（cofuri(コフリ)）2,530円、★4.38／2,652件\n・正規品 STTOKE ストーク こぼれない タンブラー 保温 保冷（JuntakuShop）5,500円、★4.58／2,644件\n\n※2026/12/26に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 キッチン用品を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#キッチングッズ #キッチン用品 #キッチン収納 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "キッチン用品｜買う前メモ",
+     "title": "キッチン用品を買う前の\n3チェック",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "kitchen",
+     "topic": "キッチン用品",
+     "pre": "買う前の",
+     "num": "3",
+     "post": "チェック",
+     "month": "2026.12月",
+     "seed": "2026-12-26141"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "山崎実業 tower タオルハンガー タオル掛け タオル干し",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/roomy/cabinet/500cart_all/500cart_11g/p5-5/ymz5505-kp04d-0_gt01.jpg?_ex=700x700",
+     "price": "1,980円",
+     "review": "★4.63",
+     "count": "2,660件",
+     "postage": "送料込み",
+     "shop": "インテリアショップ roomy",
+     "check": "置き場所を測る",
+     "body": [
+      "置きたい場所の幅・奥行・高さを測り、",
+      "商品ページの外寸と比べる。"
+     ],
+     "date": "2026/12/26"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "エプロン おしゃれ レディース カフェ 美容師 保育士 前結び",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/pierrotstore/cabinet/apron/06076813/ono-apron-64_0.jpg?_ex=700x700",
+     "price": "2,530円",
+     "review": "★4.38",
+     "count": "2,652件",
+     "postage": "送料込み",
+     "shop": "cofuri(コフリ)",
+     "check": "対応の表記を見る",
+     "body": [
+      "食洗機・電子レンジ・IHなど",
+      "使いたい機器に対応しているか、",
+      "商品ページの表記で確認する。"
+     ],
+     "date": "2026/12/26"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "正規品 STTOKE ストーク こぼれない タンブラー 保温 保冷",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/juntakushop/cabinet/living/livinggoods/sttoke/st_new_mv_v15.jpg?_ex=700x700",
+     "price": "5,500円",
+     "review": "★4.58",
+     "count": "2,644件",
+     "postage": "送料込み",
+     "shop": "JuntakuShop",
+     "check": "素材とお手入れを見る",
+     "body": [
+      "素材の名前と、",
+      "お手入れ方法・使用上の注意の欄を読む。"
+     ],
+     "date": "2026/12/26"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "roomy:10015690",
+     "rawName": "［ キッチンタオルハンガーバー タワー ］山崎実業 tower タオルハンガー タオル掛け タオル干し ふきん掛け 台拭き キッチン 収納 シンク下 タオルバー 布巾ハンガー 洗面 シンプル おしゃれ モノトーン yamazaki ブラック ホワイト 2853 2854 タワーシリーズ 公式",
+     "name": "山崎実業 tower タオルハンガー タオル掛け タオル干し",
+     "price": 1980,
+     "shop": "インテリアショップ roomy",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qb0lo.p3pr216f.g00qb0lo.p3pr329c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Froomy%2Fymz17feb24h74%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Froomy%2Fi%2F10015690%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qb0lo.p3pr216f.g00qb0lo.p3pr329c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Froomy%2Fymz17feb24h74%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Froomy%2Fi%2F10015690%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 2660,
+     "reviewAverage": 4.63,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/roomy/cabinet/500cart_all/500cart_11g/p5-5/ymz5505-kp04d-0_gt01.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "pierrotstore:10002835",
+     "rawName": "エプロン おしゃれ レディース カフェ 美容師 保育士 前結び ワンピース 大人 撥水 ショート丈 ショートエプロン 黒 ブラック フォーマル 2段 フリル かわいい 可愛い ティアード 無地 クロス 胸当て ノーアイロン サロン オリジナル プレゼント ギフト クリスマス bap _ke",
+     "name": "エプロン おしゃれ レディース カフェ 美容師 保育士 前結び",
+     "price": 2530,
+     "shop": "cofuri(コフリ)",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qf62o.p3pr2984.g00qf62o.p3pr3498/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpierrotstore%2Fono-apron-64%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpierrotstore%2Fi%2F10002835%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qf62o.p3pr2984.g00qf62o.p3pr3498/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpierrotstore%2Fono-apron-64%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpierrotstore%2Fi%2F10002835%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 2652,
+     "reviewAverage": 4.38,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/pierrotstore/cabinet/apron/06076813/ono-apron-64_0.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "juntakushop:10000045",
+     "rawName": "[楽天1位/本日10倍の超お得デー♪]正規品 STTOKE ストーク こぼれない タンブラー 保温 保冷 蓋付き おしゃれ 溢れない 真空断熱 水筒 コーヒー 持ち運び 在宅ワーク スタバ ストロー付き サーモス 女性 男性 誕生日 プレゼント ギフト ストークタンブラー 送料無料",
+     "name": "正規品 STTOKE ストーク こぼれない タンブラー 保温 保冷",
+     "price": 5500,
+     "shop": "JuntakuShop",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u082o.p3pr2d0b.g00u082o.p3pr38a0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjuntakushop%2F10000040%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjuntakushop%2Fi%2F10000045%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u082o.p3pr2d0b.g00u082o.p3pr38a0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjuntakushop%2F10000040%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjuntakushop%2Fi%2F10000045%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 2644,
+     "reviewAverage": 4.58,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/juntakushop/cabinet/living/livinggoods/sttoke/st_new_mv_v15.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-26_s2_reel1_01.jpg",
+    "docs/media/2026-12-26_s2_reel1_02.jpg",
+    "docs/media/2026-12-26_s2_reel1_03.jpg",
+    "docs/media/2026-12-26_s2_reel1_04.jpg"
+   ],
+   "video": "docs/media/2026-12-26_s2_reel1.mp4"
+  },
+  {
+   "date": "2026-12-26",
+   "genre": "gift",
+   "title": "ポチる前に！カタログギフトの確認リスト",
+   "caption": "【PR】カタログギフト、買う前にここだけは確認👇\n\nカタログギフトを選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　予算とコース\n贈る相手と場面に合う価格のコースを選ぶ。\n\n✔ CHECK2　のし・包装・カード\nのし・包装・メッセージカードに対応しているか確認する。\n\n✔ CHECK3　届け日と有効期限\n届け日の指定ができるか、カタログの申込期限も見る。\n\n■ 例として、2026/12/26に楽天市場でレビューの多かった商品\n・高評価 4.7以上 北海道＆九州七つ星ギフト カタログギフト ギフト（ギフトを贈るならリンベル<公式>）4,400円、★4.73／322件\n・グルメカタログギフト 内祝い カタログギフト グルメ 食べ物 彩璃（ソムリエ@ギフト）4,290円、★4.55／301件\n・結婚内祝い カタログギフト マリアージュ 5900円コース｜引き出物（本舗 Online Store）5,830円、★4.67／301件\n\n※2026/12/26に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 カタログギフトを選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#カタログギフト #ギフト #カタログギフト #贈り物 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "カタログギフト｜買う前メモ",
+     "title": "ポチる前に！\nカタログギフトの\n確認リスト",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "gift",
+     "topic": "カタログギフト",
+     "pre": "ポチる前に！",
+     "num": "3",
+     "post": "つの確認",
+     "month": "2026.12月",
+     "seed": "2026-12-26142"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "高評価 4.7以上 北海道＆九州七つ星ギフト カタログギフト ギフト",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/ringbellshop/cabinet/catalog/7hoshi/cgnanatsuboshi_2.jpg?_ex=700x700",
+     "price": "4,400円",
+     "review": "★4.73",
+     "count": "322件",
+     "postage": "送料込み",
+     "shop": "ギフトを贈るならリンベル<公式>",
+     "check": "予算とコース",
+     "body": [
+      "贈る相手と場面に合う",
+      "価格のコースを選ぶ。"
+     ],
+     "date": "2026/12/26"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "グルメカタログギフト 内祝い カタログギフト グルメ 食べ物 彩璃",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/1227/gift/irori48_s1a.jpg?_ex=700x700",
+     "price": "4,290円",
+     "review": "★4.55",
+     "count": "301件",
+     "postage": "送料込み",
+     "shop": "ソムリエ@ギフト",
+     "check": "のし・包装・カード",
+     "body": [
+      "のし・包装・メッセージカードに",
+      "対応しているか確認する。"
+     ],
+     "date": "2026/12/26"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "結婚内祝い カタログギフト マリアージュ 5900円コース｜引き出物",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/oiwaiya/cabinet/04044218/04051295/mariage2025_59_1.jpg?_ex=700x700",
+     "price": "5,830円",
+     "review": "★4.67",
+     "count": "301件",
+     "postage": "送料別",
+     "shop": "本舗 Online Store",
+     "check": "届け日と有効期限",
+     "body": [
+      "届け日の指定ができるか、",
+      "カタログの申込期限も見る。"
+     ],
+     "date": "2026/12/26"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "ringbellshop:10002122",
+     "rawName": "高評価☆4.7以上【楽天1位受賞】北海道＆九州七つ星ギフト カタログギフト 送料無料 ギフト 贈答 内祝い お礼 お祝い 御祝い 母の日 父の日 お中元 敬老の日 お歳暮 グルメ 北海道 物産 九州 物産 高級 お取り寄せ",
+     "name": "高評価 4.7以上 北海道＆九州七つ星ギフト カタログギフト ギフト",
+     "price": 4400,
+     "shop": "ギフトを贈るならリンベル<公式>",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qtf7o.p3pr2631.g00qtf7o.p3pr3461/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fringbellshop%2Ff829-132%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fringbellshop%2Fi%2F10002122%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qtf7o.p3pr2631.g00qtf7o.p3pr3461/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fringbellshop%2Ff829-132%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fringbellshop%2Fi%2F10002122%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 322,
+     "reviewAverage": 4.73,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ringbellshop/cabinet/catalog/7hoshi/cgnanatsuboshi_2.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "bellevie-harima:10000178",
+     "rawName": "グルメカタログギフト ＼楽天ギフト大賞／ 内祝い カタログギフト グルメ 食べ物 彩璃 いろり 【選べる価格帯7コース 5000円 10000円 20000円】 出産内祝い 結婚内祝い 結婚祝い 出産祝い お返し 新築祝い 香典返し gws 送料無料 お歳暮 冬ギフト お年賀 クリスマス",
+     "name": "グルメカタログギフト 内祝い カタログギフト グルメ 食べ物 彩璃",
+     "price": 4290,
+     "shop": "ソムリエ@ギフト",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9o.p3pr2fa6.g00q1q9o.p3pr34c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2F10000178%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10000178%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9o.p3pr2fa6.g00q1q9o.p3pr34c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2F10000178%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10000178%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 301,
+     "reviewAverage": 4.55,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/1227/gift/irori48_s1a.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "oiwaiya:10001350",
+     "rawName": "【月間優良ショップ】結婚内祝い カタログギフト マリアージュ 5900円コース｜引き出物 カタログギフト 結婚内祝い お祝い ギフトカタログ 内祝い CATALOG GIFT 寿 結婚祝い 定番 体験 温泉 食事 お返し",
+     "name": "結婚内祝い カタログギフト マリアージュ 5900円コース｜引き出物",
+     "price": 5830,
+     "shop": "本舗 Online Store",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pyvqo.p3pr261c.g00pyvqo.p3pr3d26/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foiwaiya%2F659541%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Foiwaiya%2Fi%2F10001350%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pyvqo.p3pr261c.g00pyvqo.p3pr3d26/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foiwaiya%2F659541%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Foiwaiya%2Fi%2F10001350%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 301,
+     "reviewAverage": 4.67,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/oiwaiya/cabinet/04044218/04051295/mariage2025_59_1.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-26_s2_reel2_01.jpg",
+    "docs/media/2026-12-26_s2_reel2_02.jpg",
+    "docs/media/2026-12-26_s2_reel2_03.jpg",
+    "docs/media/2026-12-26_s2_reel2_04.jpg"
+   ],
+   "video": "docs/media/2026-12-26_s2_reel2.mp4"
   }
  ],
  "stories": [
@@ -19366,6 +19619,16 @@
    "slot": "2",
    "images": [
     "docs/media/2026-12-25_story_s2.jpg"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "title": "ポチる前に！カタログギフトの確認リスト",
+   "head": "届け日と有効期限",
+   "status": "ready",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-26_story_s2.jpg"
    ]
   }
  ]
