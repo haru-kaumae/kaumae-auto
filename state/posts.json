@@ -18873,6 +18873,258 @@
     "docs/media/2026-12-26_s2_reel2_04.jpg"
    ],
    "video": "docs/media/2026-12-26_s2_reel2.mp4"
+  },
+  {
+   "date": "2026-12-27",
+   "genre": "sweets",
+   "title": "おやつ・お取り寄せ選びで見落としやすい3つのこと",
+   "caption": "【PR】おやつ・お取り寄せ、買う前にここだけは確認👇\n\nおやつ・お取り寄せを選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　内容量と賞味期限\n量と、届いてからの賞味期限の目安を確認する。\n\n✔ CHECK2　保存方法\n常温・冷蔵・冷凍のどれか。冷凍なら冷凍庫の空きを先に見る。\n\n✔ CHECK3　アレルギー表示\n原材料とアレルギー表示を商品ページとパッケージで確認する。\n\n■ 例として、2026/12/27に楽天市場でレビューの多かった商品\n・素焼きアーモンド 700g 無添加 無塩 カリフォルニア産（アーバンナッツ）2,268円、★4.31／4,960件\n・粉寒天 業務用 大容量 国産 無添加 食物繊維 ゼリー（寒天本舗 楽天市場店）6,300円、★4.75／4,939件\n・完熟ドライいちじく160g イチジク 無花果（祖の食庵）1,000円、★4.57／4,874件\n\n※2026/12/27に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 おやつ・お取り寄せを選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#お取り寄せ #おやつ #楽天グルメ #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "おやつ・お取り寄せ｜買う前メモ",
+     "title": "おやつ・お取り寄せ選びで\n見落としやすい\n3つのこと",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "sweets",
+     "topic": "おやつ・お取り寄せ",
+     "pre": "見落としやすい",
+     "num": "3",
+     "post": "つのこと",
+     "month": "2026.12月",
+     "seed": "2026-12-27143"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "素焼きアーモンド 700g 無添加 無塩 カリフォルニア産",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-honesty/cabinet/11705512/almond1.jpg?_ex=700x700",
+     "price": "2,268円",
+     "review": "★4.31",
+     "count": "4,960件",
+     "postage": "送料込み",
+     "shop": "アーバンナッツ",
+     "check": "内容量と賞味期限",
+     "body": [
+      "量と、届いてからの",
+      "賞味期限の目安を確認する。"
+     ],
+     "date": "2026/12/27"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "粉寒天 業務用 大容量 国産 無添加 食物繊維 ゼリー",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/kantenhonpo/cabinet/501/konakanten501.jpg?_ex=700x700",
+     "price": "6,300円",
+     "review": "★4.75",
+     "count": "4,939件",
+     "postage": "送料別",
+     "shop": "寒天本舗 楽天市場店",
+     "check": "保存方法",
+     "body": [
+      "常温・冷蔵・冷凍のどれか。",
+      "冷凍なら冷凍庫の空きを先に見る。"
+     ],
+     "date": "2026/12/27"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "完熟ドライいちじく160g イチジク 無花果",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/sonoshokuan/cabinet/item/dried-fruit/900072_top_160g.jpg?_ex=700x700",
+     "price": "1,000円",
+     "review": "★4.57",
+     "count": "4,874件",
+     "postage": "送料別",
+     "shop": "祖の食庵",
+     "check": "アレルギー表示",
+     "body": [
+      "原材料とアレルギー表示を",
+      "商品ページとパッケージで確認する。"
+     ],
+     "date": "2026/12/27"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "e-honesty:10000010",
+     "rawName": "素焼きアーモンド 700g 無添加 無塩 カリフォルニア産 送料無料 チャック付き 350g×2袋 ナッツ おつまみ お菓子作り 毎日美容ナッツ ロースト 無塩 素材 アーモンド 健康 ビタミン 食物繊維 栄養 たっぷり ダイエット 食感 スナック ケトジェニック",
+     "name": "素焼きアーモンド 700g 無添加 無塩 カリフォルニア産",
+     "price": 2268,
+     "shop": "アーバンナッツ",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rkago.p3pr2b90.g00rkago.p3pr34fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-honesty%2Falmond1-yaki%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-honesty%2Fi%2F10000010%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rkago.p3pr2b90.g00rkago.p3pr34fb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-honesty%2Falmond1-yaki%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-honesty%2Fi%2F10000010%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 4960,
+     "reviewAverage": 4.31,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-honesty/cabinet/11705512/almond1.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "kantenhonpo:10000351",
+     "rawName": "粉寒天（1kg）業務用 大容量 国産 無添加 食物繊維 ゼリー",
+     "name": "粉寒天 業務用 大容量 国産 無添加 食物繊維 ゼリー",
+     "price": 6300,
+     "shop": "寒天本舗 楽天市場店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pli8o.p3pr2386.g00pli8o.p3pr3ae6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkantenhonpo%2F582476%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkantenhonpo%2Fi%2F10000351%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pli8o.p3pr2386.g00pli8o.p3pr3ae6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkantenhonpo%2F582476%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkantenhonpo%2Fi%2F10000351%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 4939,
+     "reviewAverage": 4.75,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kantenhonpo/cabinet/501/konakanten501.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "sonoshokuan:10000012",
+     "rawName": "【無添加/砂糖不使用】完熟ドライいちじく160g イチジク 無花果 よりどりまとめ買いクーポン対象ドライフルーツ",
+     "name": "完熟ドライいちじく160g イチジク 無花果",
+     "price": 1000,
+     "shop": "祖の食庵",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u0eto.p3pr2548.g00u0eto.p3pr3d12/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsonoshokuan%2F900072%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsonoshokuan%2Fi%2F10000012%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00u0eto.p3pr2548.g00u0eto.p3pr3d12/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsonoshokuan%2F900072%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsonoshokuan%2Fi%2F10000012%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 4874,
+     "reviewAverage": 4.57,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sonoshokuan/cabinet/item/dried-fruit/900072_top_160g.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-27_s2_reel1_01.jpg",
+    "docs/media/2026-12-27_s2_reel1_02.jpg",
+    "docs/media/2026-12-27_s2_reel1_03.jpg",
+    "docs/media/2026-12-27_s2_reel1_04.jpg"
+   ],
+   "video": "docs/media/2026-12-27_s2_reel1.mp4"
+  },
+  {
+   "date": "2026-12-27",
+   "genre": "gift",
+   "title": "カタログギフト、買う前にここ見て",
+   "caption": "【PR】カタログギフト、買う前にここだけは確認👇\n\nカタログギフトを選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　予算とコース\n贈る相手と場面に合う価格のコースを選ぶ。\n\n✔ CHECK2　のし・包装・カード\nのし・包装・メッセージカードに対応しているか確認する。\n\n✔ CHECK3　届け日と有効期限\n届け日の指定ができるか、カタログの申込期限も見る。\n\n■ 例として、2026/12/27に楽天市場でレビューの多かった商品\n・高評価 4.7以上 リンべル グルメカタログギフト ギフト 贈答（ギフトを贈るならリンベル<公式>）4,400円、★4.71／305件\n・カタログギフト ブルーノ パステルラベンダー 5千円 コース（BRUNOブルーノ公式楽天市場店）6,380円、★4.73／302件\n・カタログギフト 高評価レビュー多数 お祝い返し お中元 お歳暮（ギフトなごみや楽天市場店）2,800円、★4.62／300件\n\n※2026/12/27に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 カタログギフトを選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#カタログギフト #ギフト #カタログギフト #贈り物 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "カタログギフト｜買う前メモ",
+     "title": "カタログギフト、\n買う前に\nここ見て",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "gift",
+     "topic": "カタログギフト",
+     "pre": "買う前にここ見て",
+     "num": "3",
+     "post": "チェック",
+     "month": "2026.12月",
+     "seed": "2026-12-27144"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "高評価 4.7以上 リンべル グルメカタログギフト ギフト 贈答",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/ringbellshop/cabinet/catalog/gourmet/cggourmet_2.jpg?_ex=700x700",
+     "price": "4,400円",
+     "review": "★4.71",
+     "count": "305件",
+     "postage": "送料込み",
+     "shop": "ギフトを贈るならリンベル<公式>",
+     "check": "予算とコース",
+     "body": [
+      "贈る相手と場面に合う",
+      "価格のコースを選ぶ。"
+     ],
+     "date": "2026/12/27"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "カタログギフト ブルーノ パステルラベンダー 5千円 コース",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/bruno-official/cabinet/item/2025_2/9996788_main2.jpg?_ex=700x700",
+     "price": "6,380円",
+     "review": "★4.73",
+     "count": "302件",
+     "postage": "送料込み",
+     "shop": "BRUNOブルーノ公式楽天市場店",
+     "check": "のし・包装・カード",
+     "body": [
+      "のし・包装・メッセージカードに",
+      "対応しているか確認する。"
+     ],
+     "date": "2026/12/27"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "カタログギフト 高評価レビュー多数 お祝い返し お中元 お歳暮",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/giftnagomiya/cabinet/img/premium_25/na-26.jpg?_ex=700x700",
+     "price": "2,800円",
+     "review": "★4.62",
+     "count": "300件",
+     "postage": "送料込み",
+     "shop": "ギフトなごみや楽天市場店",
+     "check": "届け日と有効期限",
+     "body": [
+      "届け日の指定ができるか、",
+      "カタログの申込期限も見る。"
+     ],
+     "date": "2026/12/27"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "ringbellshop:10000040",
+     "rawName": "高評価☆4.7以上 リンべル グルメカタログギフト 送料無料 ギフト 贈答 内祝い お礼 お祝い 御祝い 母の日 父の日 お中元 敬老の日 お歳暮 出産内祝い グルメ 高級 お取り寄せ",
+     "name": "高評価 4.7以上 リンべル グルメカタログギフト ギフト 贈答",
+     "price": 4400,
+     "shop": "ギフトを贈るならリンベル<公式>",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qtf7o.p3pr2631.g00qtf7o.p3pr3461/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fringbellshop%2Fippan_gourmet080%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fringbellshop%2Fi%2F10000040%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qtf7o.p3pr2631.g00qtf7o.p3pr3461/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fringbellshop%2Fippan_gourmet080%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fringbellshop%2Fi%2F10000040%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 305,
+     "reviewAverage": 4.71,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ringbellshop/cabinet/catalog/gourmet/cggourmet_2.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "bruno-official:10001860",
+     "rawName": "【P5倍！〜12/27 23:59】 カタログギフト ブルーノ パステルラベンダー 5千円 コース 香典返し 結婚祝い カードタイプ 内祝い お中元 出産祝い 新築祝い 入学祝い 結婚式 引き出物 還暦祝い 誕生日祝い 女性向け bruno【BRUNO 公式】 引っ越し祝い",
+     "name": "カタログギフト ブルーノ パステルラベンダー 5千円 コース",
+     "price": 6380,
+     "shop": "BRUNOブルーノ公式楽天市場店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tf8to.p3pr29af.g00tf8to.p3pr30a1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbruno-official%2F9996786%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbruno-official%2Fi%2F10001860%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tf8to.p3pr29af.g00tf8to.p3pr30a1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbruno-official%2F9996786%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbruno-official%2Fi%2F10001860%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 302,
+     "reviewAverage": 4.73,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bruno-official/cabinet/item/2025_2/9996788_main2.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "giftnagomiya:10000774",
+     "rawName": "カタログギフト ≪12％OFF≫ 高評価レビュー多数 お祝い返し お中元 お歳暮 出産内祝い 引き出物 高級人気プレミアムカタログギフト 3190円コース 送料無料 【楽ギフ_包装選択】【楽ギフ_メッセ】【楽ギフ_のし宛書】※表紙画像・掲載商品画像はイメージ画像となります。",
+     "name": "カタログギフト 高評価レビュー多数 お祝い返し お中元 お歳暮",
+     "price": 2800,
+     "shop": "ギフトなごみや楽天市場店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qikjo.p3pr2589.g00qikjo.p3pr3742/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgiftnagomiya%2Fna-26%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgiftnagomiya%2Fi%2F10000774%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qikjo.p3pr2589.g00qikjo.p3pr3742/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgiftnagomiya%2Fna-26%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgiftnagomiya%2Fi%2F10000774%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 300,
+     "reviewAverage": 4.62,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/giftnagomiya/cabinet/img/premium_25/na-26.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-27_s2_reel2_01.jpg",
+    "docs/media/2026-12-27_s2_reel2_02.jpg",
+    "docs/media/2026-12-27_s2_reel2_03.jpg",
+    "docs/media/2026-12-27_s2_reel2_04.jpg"
+   ],
+   "video": "docs/media/2026-12-27_s2_reel2.mp4"
   }
  ],
  "stories": [
@@ -19629,6 +19881,16 @@
    "slot": "2",
    "images": [
     "docs/media/2026-12-26_story_s2.jpg"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "title": "カタログギフト、買う前にここ見て",
+   "head": "予算とコース",
+   "status": "ready",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-27_story_s2.jpg"
    ]
   }
  ]
