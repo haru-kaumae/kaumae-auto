@@ -19125,6 +19125,227 @@
     "docs/media/2026-12-27_s2_reel2_04.jpg"
    ],
    "video": "docs/media/2026-12-27_s2_reel2.mp4"
+  },
+  {
+   "date": "2026-12-28",
+   "genre": "storage",
+   "title": "収納ボックスを買う前の3チェック",
+   "caption": "【PR】収納ボックス、買う前にここだけは確認👇\n\n収納ボックスを選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　置き場所の3か所を測る\n幅・奥行・高さを測る。扉や引き出しが開く範囲も忘れずに。\n\n✔ CHECK2　内寸と外寸を分けて見る\n入れたい物は「内寸」、置き場所は「外寸」と比べる。\n\n✔ CHECK3　耐荷重を確認\n上に物を置く・重い物を入れるなら耐荷重の表記を確認する。書かれていなければ問い合わせる。\n\n■ 例として、2026/12/28に楽天市場でレビューの多かった商品\n・収納ボックス 押入れ収納 キャスター付き 衣裳ケース キャスター（便利生活 マイルーム）4,680円、★4.22／1,524件\n・収納ケース 収納ボックス トランクカーゴ コンテナボックス（Living雑貨 リスonlineshop）5,980円、★4.71／1,498件\n・チェスト 収納ボックス 収納ケース 引き出し7段 幅56cm（収納・家具・寝具の収納宅配館）18,800円、★4.44／1,431件\n\n※2026/12/28に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 収納ボックスを選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#収納ボックス #収納 #収納アイデア #整理整頓 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "収納家具｜買う前メモ",
+     "title": "収納ボックスを買う前の\n3チェック",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "storage",
+     "topic": "収納ボックス",
+     "pre": "買う前の",
+     "num": "3",
+     "post": "チェック",
+     "month": "2026.12月",
+     "seed": "2026-12-28145"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "収納ボックス 押入れ収納 キャスター付き 衣裳ケース キャスター",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/enetroom/cabinet/ranking/231003p.jpg?_ex=700x700",
+     "price": "4,680円",
+     "review": "★4.22",
+     "count": "1,524件",
+     "postage": "送料込み",
+     "shop": "便利生活 マイルーム",
+     "check": "置き場所の3か所を測る",
+     "body": [
+      "幅・奥行・高さを測る。",
+      "扉や引き出しが開く範囲も忘れずに。"
+     ],
+     "date": "2026/12/28"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "収納ケース 収納ボックス トランクカーゴ コンテナボックス",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/risu-onlineshop/cabinet/images/risu/risutc70_i_01c.jpg?_ex=700x700",
+     "price": "5,980円",
+     "review": "★4.71",
+     "count": "1,498件",
+     "postage": "送料込み",
+     "shop": "Living雑貨 リスonlineshop",
+     "check": "内寸と外寸を分けて見る",
+     "body": [
+      "入れたい物は「内寸」、",
+      "置き場所は「外寸」と比べる。"
+     ],
+     "date": "2026/12/28"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "チェスト 収納ボックス 収納ケース 引き出し7段 幅56cm",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/rack-kan/cabinet/eigyou01/11601399/577015rank.jpg?_ex=700x700",
+     "price": "18,800円",
+     "review": "★4.44",
+     "count": "1,431件",
+     "postage": "送料込み",
+     "shop": "収納・家具・寝具の収納宅配館",
+     "check": "耐荷重を確認",
+     "body": [
+      "上に物を置く・重い物を入れるなら",
+      "耐荷重の表記を確認する。",
+      "書かれていなければ問い合わせる。"
+     ],
+     "date": "2026/12/28"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "enetroom:10009032",
+     "rawName": "【4個セット】 収納ボックス 押入れ収納 キャスター付き 衣裳ケース キャスター キャリーストッカー 押入れ 収納ケース クリアケース 衣装ボックス 収納 引き出し クリア収納 アイリスオーヤマ AA-740E",
+     "name": "収納ボックス 押入れ収納 キャスター付き 衣裳ケース キャスター",
+     "price": 4680,
+     "shop": "便利生活 マイルーム",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00prkeo.p3pr29b6.g00prkeo.p3pr3eaa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fenetroom%2F231003%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fenetroom%2Fi%2F10009032%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00prkeo.p3pr29b6.g00prkeo.p3pr3eaa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fenetroom%2F231003%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fenetroom%2Fi%2F10009032%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1524,
+     "reviewAverage": 4.22,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/enetroom/cabinet/ranking/231003p.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "risu-onlineshop:10002285",
+     "rawName": "【メーカー公式店】収納ケース 収納ボックス トランクカーゴ コンテナボックス RISUトランクカーゴ TC-70 送料無料 おしゃれ 座れる 頑丈 丈夫 アウトドア キャンプ 収納BOX フタ付き プラスチック ナチュラル ガーデニング 屋外 チェア 収納 車載 リス",
+     "name": "収納ケース 収納ボックス トランクカーゴ コンテナボックス",
+     "price": 5980,
+     "shop": "Living雑貨 リスonlineshop",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rbwuo.p3pr28dd.g00rbwuo.p3pr3597/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frisu-onlineshop%2F16338-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frisu-onlineshop%2Fi%2F10002285%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rbwuo.p3pr28dd.g00rbwuo.p3pr3597/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frisu-onlineshop%2F16338-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frisu-onlineshop%2Fi%2F10002285%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1498,
+     "reviewAverage": 4.71,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/risu-onlineshop/cabinet/images/risu/risutc70_i_01c.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "rack-kan:10006203",
+     "rawName": "＼中が透けない／チェスト 収納ボックス 収納ケース 引き出し7段 幅56cm HG-557R アイリスオーヤマ 押し入れ 完成品 七段 収納 収納用品 押入れ収納 衣類収納 衣装ケース キッチン収納 リビング収納 北欧 クローゼット プラスチック おしゃれ",
+     "name": "チェスト 収納ボックス 収納ケース 引き出し7段 幅56cm",
+     "price": 18800,
+     "shop": "収納・家具・寝具の収納宅配館",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pr3yo.p3pr2481.g00pr3yo.p3pr3132/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frack-kan%2F577015%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frack-kan%2Fi%2F10006203%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pr3yo.p3pr2481.g00pr3yo.p3pr3132/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frack-kan%2F577015%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frack-kan%2Fi%2F10006203%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1431,
+     "reviewAverage": 4.44,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/rack-kan/cabinet/eigyou01/11601399/577015rank.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-28_s2_reel1_01.jpg",
+    "docs/media/2026-12-28_s2_reel1_02.jpg",
+    "docs/media/2026-12-28_s2_reel1_03.jpg",
+    "docs/media/2026-12-28_s2_reel1_04.jpg"
+   ],
+   "video": "docs/media/2026-12-28_s2_reel1.mp4"
+  },
+  {
+   "date": "2026-12-28",
+   "genre": "gift",
+   "title": "ポチる前に！カタログギフトの確認リスト",
+   "caption": "【PR】カタログギフト、買う前にここだけは確認👇\n\nカタログギフトを選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　予算とコース\n贈る相手と場面に合う価格のコースを選ぶ。\n\n✔ CHECK2　のし・包装・カード\nのし・包装・メッセージカードに対応しているか確認する。\n\n✔ CHECK3　届け日と有効期限\n届け日の指定ができるか、カタログの申込期限も見る。\n\n■ 例として、2026/12/28に楽天市場でレビューの多かった商品\n・カタログギフト 20900円 2万円コース 出産内祝い 結婚祝い（ソムリエ@ギフト）16,200円、★4.70／4,217件\n・愛来オリジナル カタログギフト 3,190円コース（ギフト工房 愛来-内祝・引出物通販）2,880円、★4.85／1,574件\n\n※2026/12/28に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 カタログギフトを選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#カタログギフト #ギフト #カタログギフト #贈り物 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "カタログギフト｜買う前メモ",
+     "title": "ポチる前に！\nカタログギフトの\n確認リスト",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "gift",
+     "topic": "カタログギフト",
+     "pre": "ポチる前に！",
+     "num": "3",
+     "post": "つの確認",
+     "month": "2026.12月",
+     "seed": "2026-12-28146"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "カタログギフト 20900円 2万円コース 出産内祝い 結婚祝い",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/1230/gift/catalog20800_bs.jpg?_ex=700x700",
+     "price": "16,200円",
+     "review": "★4.70",
+     "count": "4,217件",
+     "postage": "送料込み",
+     "shop": "ソムリエ@ギフト",
+     "check": "予算とコース",
+     "body": [
+      "贈る相手と場面に合う",
+      "価格のコースを選ぶ。"
+     ],
+     "date": "2026/12/28"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "愛来オリジナル カタログギフト 3,190円コース",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/aikuru/cabinet/catalog-hyoushi/osu_2900.jpg?_ex=700x700",
+     "price": "2,880円",
+     "review": "★4.85",
+     "count": "1,574件",
+     "postage": "送料込み",
+     "shop": "ギフト工房 愛来-内祝・引出物通販",
+     "check": "のし・包装・カード",
+     "body": [
+      "のし・包装・メッセージカードに",
+      "対応しているか確認する。"
+     ],
+     "date": "2026/12/28"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "bellevie-harima:10013199",
+     "rawName": "【年内出荷可】カタログギフト 楽天ランキング1位 [ソムリエ@ギフト 最高級 ザ プレミアムカタログギフト ブラック シルバー ゴールド] 20900円(S-BOO) 2万円コース 出産内祝い 結婚祝い 新築祝い 内祝い お返し (グルメ/ブランド/スイーツ）gws 送料無料 お年賀 お歳暮",
+     "name": "カタログギフト 20900円 2万円コース 出産内祝い 結婚祝い",
+     "price": 16200,
+     "shop": "ソムリエ@ギフト",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9o.p3pr2fa6.g00q1q9o.p3pr34c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2F10013199%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10013199%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9o.p3pr2fa6.g00q1q9o.p3pr34c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2F10013199%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10013199%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 4217,
+     "reviewAverage": 4.7,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/1230/gift/catalog20800_bs.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "aikuru:10036313",
+     "rawName": "愛来オリジナル カタログギフト 3,190円コース 写真入り・名入れBOX対応（選択式）",
+     "name": "愛来オリジナル カタログギフト 3,190円コース",
+     "price": 2880,
+     "shop": "ギフト工房 愛来-内祝・引出物通販",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pye9o.p3pr24ad.g00pye9o.p3pr35b7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faikuru%2F10036313%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Faikuru%2Fi%2F10036313%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pye9o.p3pr24ad.g00pye9o.p3pr35b7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faikuru%2F10036313%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Faikuru%2Fi%2F10036313%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1574,
+     "reviewAverage": 4.85,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/aikuru/cabinet/catalog-hyoushi/osu_2900.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-28_s2_reel2_01.jpg",
+    "docs/media/2026-12-28_s2_reel2_02.jpg",
+    "docs/media/2026-12-28_s2_reel2_03.jpg"
+   ],
+   "video": "docs/media/2026-12-28_s2_reel2.mp4"
   }
  ],
  "stories": [
@@ -19891,6 +20112,16 @@
    "slot": "2",
    "images": [
     "docs/media/2026-12-27_story_s2.jpg"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "title": "ポチる前に！カタログギフトの確認リスト",
+   "head": "予算とコース",
+   "status": "ready",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-28_story_s2.jpg"
    ]
   }
  ]
