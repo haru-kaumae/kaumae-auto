@@ -19346,6 +19346,259 @@
     "docs/media/2026-12-28_s2_reel2_03.jpg"
    ],
    "video": "docs/media/2026-12-28_s2_reel2.mp4"
+  },
+  {
+   "date": "2026-12-29",
+   "genre": "clean",
+   "title": "掃除用品選びで見落としやすい3つのこと",
+   "caption": "【PR】掃除用品、買う前にここだけは確認👇\n\n掃除用品を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　使う場所の素材を確かめる\n塗装・コーティング・木材など傷つきやすい素材に使えるか、注意書きを確認する。\n\n✔ CHECK2　サイズと対応の表記を見る\n対応口径・対応サイズ・対応機種が書かれていれば、先に自宅で測る。\n\n✔ CHECK3　セット数と替えを確認\n何個入りか、替えやフィルターを別に買う必要があるかを見る。\n\n■ 例として、2026/12/29に楽天市場でレビューの多かった商品\n・石鹸カス 落とし ヘラ スクレーパー 掃除道具 浴室 湯垢 ヌメリ（お掃除の錫村商店）780円、★4.57／1,197件\n・NISHIZARC ダンプダスター ほこり取り スポンジ（atOne アットワン）1,280円、★4.32／1,168件\n・山崎実業 tower 粘着クリーナー 粘着ローラー（インテリアショップ roomy）3,960円、★4.73／1,148件\n\n※2026/12/29に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 掃除用品を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#掃除グッズ #掃除 #大掃除 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "掃除用品｜買う前メモ",
+     "title": "掃除用品選びで\n見落としやすい\n3つのこと",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "clean",
+     "topic": "掃除用品",
+     "pre": "見落としやすい",
+     "num": "3",
+     "post": "つのこと",
+     "month": "2026.12月",
+     "seed": "2026-12-29147"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "石鹸カス 落とし ヘラ スクレーパー 掃除道具 浴室 湯垢 ヌメリ",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/suzumura-shoten/cabinet/11197530/imgrc0114386857.jpg?_ex=700x700",
+     "price": "780円",
+     "review": "★4.57",
+     "count": "1,197件",
+     "postage": "送料込み",
+     "shop": "お掃除の錫村商店",
+     "check": "使う場所の素材を確かめる",
+     "body": [
+      "塗装・コーティング・木材など",
+      "傷つきやすい素材に使えるか、",
+      "注意書きを確認する。"
+     ],
+     "date": "2026/12/29"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "NISHIZARC ダンプダスター ほこり取り スポンジ",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/decori/cabinet/13645461/imgrc0123896363.jpg?_ex=700x700",
+     "price": "1,280円",
+     "review": "★4.32",
+     "count": "1,168件",
+     "postage": "送料込み",
+     "shop": "atOne アットワン",
+     "check": "サイズと対応の表記を見る",
+     "body": [
+      "対応口径・対応サイズ・対応機種が",
+      "書かれていれば、先に自宅で測る。"
+     ],
+     "date": "2026/12/29"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "山崎実業 tower 粘着クリーナー 粘着ローラー",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/roomy/cabinet/500cart_all/500cart_11g/p5-5/ymz1202-ow034-0_gt01.jpg?_ex=700x700",
+     "price": "3,960円",
+     "review": "★4.73",
+     "count": "1,148件",
+     "postage": "送料込み",
+     "shop": "インテリアショップ roomy",
+     "check": "セット数と替えを確認",
+     "body": [
+      "何個入りか、替えやフィルターを",
+      "別に買う必要があるかを見る。"
+     ],
+     "date": "2026/12/29"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "suzumura-shoten:10000014",
+     "rawName": "【錫村商店公式】石鹸カス 落とし ヘラ スクレーパー 掃除道具 浴室 湯垢 ヌメリ【落ちない石鹸カスに】根岸棒｜削って除去 プロ仕様 業務用",
+     "name": "石鹸カス 落とし ヘラ スクレーパー 掃除道具 浴室 湯垢 ヌメリ",
+     "price": 780,
+     "shop": "お掃除の錫村商店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ua0xo.p3pr2cc5.g00ua0xo.p3pr30ee/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsuzumura-shoten%2F10000012%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsuzumura-shoten%2Fi%2F10000014%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ua0xo.p3pr2cc5.g00ua0xo.p3pr30ee/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsuzumura-shoten%2F10000012%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsuzumura-shoten%2Fi%2F10000014%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1197,
+     "reviewAverage": 4.57,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/suzumura-shoten/cabinet/11197530/imgrc0114386857.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "decori:10000569",
+     "rawName": "【最大75%OFFクーポン配布中！】【楽天ランキング1位！】 NISHIZARC ダンプダスター ほこり取り スポンジ ダスタースポンジ 掃除スポンジ ホコリ取り 埃取り 水だけ キッチン 巾木 サッシ 窓 溝 掃除用品 ホコリ取りスポンジ",
+     "name": "NISHIZARC ダンプダスター ほこり取り スポンジ",
+     "price": 1280,
+     "shop": "atOne アットワン",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00uocjo.p3pr2bc1.g00uocjo.p3pr391e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdecori%2Fy-584%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdecori%2Fi%2F10000569%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00uocjo.p3pr2bc1.g00uocjo.p3pr391e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdecori%2Fy-584%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdecori%2Fi%2F10000569%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1168,
+     "reviewAverage": 4.32,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/decori/cabinet/13645461/imgrc0123896363.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "roomy:10015446",
+     "rawName": "［ クリーナーツールオーガナイザー タワー ］山崎実業 tower 粘着クリーナー 粘着ローラー フローリングワイパー ハンディワイパー 収納 フローリングワイパースタンド 掃除用具入れ 掃除用具収納 コロコロ収納 クイックルワイパースタンド 5516 5517 公式",
+     "name": "山崎実業 tower 粘着クリーナー 粘着ローラー",
+     "price": 3960,
+     "shop": "インテリアショップ roomy",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qb0lo.p3pr216f.g00qb0lo.p3pr329c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Froomy%2Fymz21oct08h06%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Froomy%2Fi%2F10015446%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qb0lo.p3pr216f.g00qb0lo.p3pr329c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Froomy%2Fymz21oct08h06%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Froomy%2Fi%2F10015446%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1148,
+     "reviewAverage": 4.73,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/roomy/cabinet/500cart_all/500cart_11g/p5-5/ymz1202-ow034-0_gt01.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-29_s2_reel1_01.jpg",
+    "docs/media/2026-12-29_s2_reel1_02.jpg",
+    "docs/media/2026-12-29_s2_reel1_03.jpg",
+    "docs/media/2026-12-29_s2_reel1_04.jpg"
+   ],
+   "video": "docs/media/2026-12-29_s2_reel1.mp4"
+  },
+  {
+   "date": "2026-12-29",
+   "genre": "gift",
+   "title": "カタログギフト、買う前にここ見て",
+   "caption": "【PR】カタログギフト、買う前にここだけは確認👇\n\nカタログギフトを選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　予算とコース\n贈る相手と場面に合う価格のコースを選ぶ。\n\n✔ CHECK2　のし・包装・カード\nのし・包装・メッセージカードに対応しているか確認する。\n\n✔ CHECK3　届け日と有効期限\n届け日の指定ができるか、カタログの申込期限も見る。\n\n■ 例として、2026/12/29に楽天市場でレビューの多かった商品\n・4年連続ギフト大賞 カタログギフト ポスト投函 最高級 ザ（ソムリエ@ギフト）4,140円、★4.63／451件\n・出産内祝い カタログギフト 5900円コース ネコポス配送（ギフト工房 愛来-内祝・引出物通販）6,490円、★4.88／444件\n・体験ギフト 体験型ギフト カタログギフト 誕生日 母の日 クリスマス（ソウ・エクスペリエンスストア）4,455円、★4.58／430件\n\n※2026/12/29に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 カタログギフトを選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#カタログギフト #ギフト #カタログギフト #贈り物 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "カタログギフト｜買う前メモ",
+     "title": "カタログギフト、\n買う前に\nここ見て",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "gift",
+     "topic": "カタログギフト",
+     "pre": "買う前にここ見て",
+     "num": "3",
+     "post": "チェック",
+     "month": "2026.12月",
+     "seed": "2026-12-29148"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "4年連続ギフト大賞 カタログギフト ポスト投函 最高級 ザ",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/1230/gift/catalog4300_m.jpg?_ex=700x700",
+     "price": "4,140円",
+     "review": "★4.63",
+     "count": "451件",
+     "postage": "送料込み",
+     "shop": "ソムリエ@ギフト",
+     "check": "予算とコース",
+     "body": [
+      "贈る相手と場面に合う",
+      "価格のコースを選ぶ。"
+     ],
+     "date": "2026/12/29"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "出産内祝い カタログギフト 5900円コース ネコポス配送",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/aikuru/cabinet/catalog-hyoushi/ntr_5900.jpg?_ex=700x700",
+     "price": "6,490円",
+     "review": "★4.88",
+     "count": "444件",
+     "postage": "送料込み",
+     "shop": "ギフト工房 愛来-内祝・引出物通販",
+     "check": "のし・包装・カード",
+     "body": [
+      "のし・包装・メッセージカードに",
+      "対応しているか確認する。"
+     ],
+     "date": "2026/12/29"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "体験ギフト 体験型ギフト カタログギフト 誕生日 母の日 クリスマス",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/sowxp/cabinet/thumb/imgrc0139830598.jpg?_ex=700x700",
+     "price": "4,455円",
+     "review": "★4.58",
+     "count": "430件",
+     "postage": "送料込み",
+     "shop": "ソウ・エクスペリエンスストア",
+     "check": "届け日と有効期限",
+     "body": [
+      "届け日の指定ができるか、",
+      "カタログの申込期限も見る。"
+     ],
+     "date": "2026/12/29"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "bellevie-harima:10046944",
+     "rawName": "4年連続ギフト大賞 カタログギフト ポスト投函 最高級 ザ プレミアムカタログギフト ブラック シルバー ゴールド 4400円コース ギフトカタログ （S-CE）（メール便）(手提げ袋不可) 引き出物 結婚 内祝い ポスト投函 (プリュイコース) gws 送料無料 お年賀 冬ギフト",
+     "name": "4年連続ギフト大賞 カタログギフト ポスト投函 最高級 ザ",
+     "price": 4140,
+     "shop": "ソムリエ@ギフト",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9o.p3pr2fa6.g00q1q9o.p3pr34c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fcatalog-selection-mail_4200%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10046944%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9o.p3pr2fa6.g00q1q9o.p3pr34c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fcatalog-selection-mail_4200%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10046944%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 451,
+     "reviewAverage": 4.63,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/1230/gift/catalog4300_m.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "aikuru:10032701",
+     "rawName": "出産内祝い カタログギフト 5900円コース 送料無料 ネコポス配送 Nature ナチュール 内祝い お返し 命名札 写真入り 名入れ対応 オリジナル化粧箱対応 お礼 のし包装 メッセージカード無料",
+     "name": "出産内祝い カタログギフト 5900円コース ネコポス配送",
+     "price": 6490,
+     "shop": "ギフト工房 愛来-内祝・引出物通販",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pye9o.p3pr24ad.g00pye9o.p3pr35b7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faikuru%2F725785%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Faikuru%2Fi%2F10032701%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pye9o.p3pr24ad.g00pye9o.p3pr35b7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faikuru%2F725785%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Faikuru%2Fi%2F10032701%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 444,
+     "reviewAverage": 4.88,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/aikuru/cabinet/catalog-hyoushi/ntr_5900.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "sowxp:10000018",
+     "rawName": "体験ギフト『カフェチケット TOKYO』 体験型ギフト プレゼント カタログギフト 誕生日 母の日 クリスマス 敬老の日 食事券 結婚祝い 手土産 引き出物 お返し 内祝い カップル 夫婦 友人 東京【ソウエクスペリエンス】【送料無料】",
+     "name": "体験ギフト 体験型ギフト カタログギフト 誕生日 母の日 クリスマス",
+     "price": 4455,
+     "shop": "ソウ・エクスペリエンスストア",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rt3eo.p3pr2c4d.g00rt3eo.p3pr3ee6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsowxp%2Fcafe_tokyo%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsowxp%2Fi%2F10000018%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rt3eo.p3pr2c4d.g00rt3eo.p3pr3ee6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsowxp%2Fcafe_tokyo%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsowxp%2Fi%2F10000018%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 430,
+     "reviewAverage": 4.58,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sowxp/cabinet/thumb/imgrc0139830598.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-29_s2_reel2_01.jpg",
+    "docs/media/2026-12-29_s2_reel2_02.jpg",
+    "docs/media/2026-12-29_s2_reel2_03.jpg",
+    "docs/media/2026-12-29_s2_reel2_04.jpg"
+   ],
+   "video": "docs/media/2026-12-29_s2_reel2.mp4"
   }
  ],
  "stories": [
@@ -20122,6 +20375,16 @@
    "slot": "2",
    "images": [
     "docs/media/2026-12-28_story_s2.jpg"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "title": "カタログギフト、買う前にここ見て",
+   "head": "届け日と有効期限",
+   "status": "ready",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-29_story_s2.jpg"
    ]
   }
  ]
