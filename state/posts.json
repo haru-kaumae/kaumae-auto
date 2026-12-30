@@ -19599,6 +19599,259 @@
     "docs/media/2026-12-29_s2_reel2_04.jpg"
    ],
    "video": "docs/media/2026-12-29_s2_reel2.mp4"
+  },
+  {
+   "date": "2026-12-30",
+   "genre": "kitchen",
+   "title": "キッチン用品を買う前の3チェック",
+   "caption": "【PR】キッチン用品、買う前にここだけは確認👇\n\nキッチン用品を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　置き場所を測る\n置きたい場所の幅・奥行・高さを測り、商品ページの外寸と比べる。\n\n✔ CHECK2　対応の表記を見る\n食洗機・電子レンジ・IHなど使いたい機器に対応しているか、商品ページの表記で確認する。\n\n✔ CHECK3　素材とお手入れを見る\n素材の名前と、お手入れ方法・使用上の注意の欄を読む。\n\n■ 例として、2026/12/30に楽天市場でレビューの多かった商品\n・水筒 730ml 1L 1.5L ステンレス 直飲み ワンタッチ（リビングート 楽天市場店）1,780円、★4.43／5,329件\n・スターフィルター 換気扇フィルター レンジフードフィルター（スターフィルター公式 楽天市場店）3,080円、★4.57／4,766件\n・ihマット ih マット ihクッキングヒーター カバー ih（e-kit(いーきっと)）1,590円、★4.51／4,690件\n\n※2026/12/30に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 キッチン用品を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#キッチングッズ #キッチン用品 #キッチン収納 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "キッチン用品｜買う前メモ",
+     "title": "キッチン用品を買う前の\n3チェック",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "kitchen",
+     "topic": "キッチン用品",
+     "pre": "買う前の",
+     "num": "3",
+     "post": "チェック",
+     "month": "2026.12月",
+     "seed": "2026-12-30149"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "水筒 730ml 1L 1.5L ステンレス 直飲み ワンタッチ",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/livingut/cabinet/maker_kuras4/uni276560sf.jpg?_ex=700x700",
+     "price": "1,780円",
+     "review": "★4.43",
+     "count": "5,329件",
+     "postage": "送料別",
+     "shop": "リビングート 楽天市場店",
+     "check": "置き場所を測る",
+     "body": [
+      "置きたい場所の幅・奥行・高さを測り、",
+      "商品ページの外寸と比べる。"
+     ],
+     "date": "2026/12/30"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "スターフィルター 換気扇フィルター レンジフードフィルター",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/starfilter/cabinet/item/main/imgrc0142015714.jpg?_ex=700x700",
+     "price": "3,080円",
+     "review": "★4.57",
+     "count": "4,766件",
+     "postage": "送料込み",
+     "shop": "スターフィルター公式 楽天市場店",
+     "check": "対応の表記を見る",
+     "body": [
+      "食洗機・電子レンジ・IHなど",
+      "使いたい機器に対応しているか、",
+      "商品ページの表記で確認する。"
+     ],
+     "date": "2026/12/30"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "ihマット ih マット ihクッキングヒーター カバー ih",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kit/cabinet/description/ek-ihm21cl/ek-ihm21cl_1.jpg?_ex=700x700",
+     "price": "1,590円",
+     "review": "★4.51",
+     "count": "4,690件",
+     "postage": "送料込み",
+     "shop": "e-kit(いーきっと)",
+     "check": "素材とお手入れを見る",
+     "body": [
+      "素材の名前と、",
+      "お手入れ方法・使用上の注意の欄を読む。"
+     ],
+     "date": "2026/12/30"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "livingut:10020902",
+     "rawName": "水筒 730ml 1L 1.5L ステンレス 直飲み ワンタッチ 保冷 NEWフォルティ カバー付 （ ダイレクトボトル ステンレスボトル スポーツボトル 小学生 入学 入園 保冷専用 直のみ ショルダーベルト ボトル シンプル 学用品 給食 ）",
+     "name": "水筒 730ml 1L 1.5L ステンレス 直飲み ワンタッチ",
+     "price": 1780,
+     "shop": "リビングート 楽天市場店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q728o.p3pr2e33.g00q728o.p3pr34c1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flivingut%2F4903779704932%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flivingut%2Fi%2F10020902%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q728o.p3pr2e33.g00q728o.p3pr34c1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flivingut%2F4903779704932%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flivingut%2Fi%2F10020902%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 5329,
+     "reviewAverage": 4.43,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/livingut/cabinet/maker_kuras4/uni276560sf.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "starfilter:10000112",
+     "rawName": "【年末特別5％OFFクーポン】スターフィルター 換気扇フィルター レンジフードフィルター スターターセット 強力マグネット+交換フィルター3枚 レンジフィルター ガラス繊維 不燃性 ガラスフィルター シロッコファン 換気扇カバー レンジフードカバー 新居 引っ越し 大掃除",
+     "name": "スターフィルター 換気扇フィルター レンジフードフィルター",
+     "price": 3080,
+     "shop": "スターフィルター公式 楽天市場店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s1l0o.p3pr2bfa.g00s1l0o.p3pr3414/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fstarfilter%2Fsfsetm03%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fstarfilter%2Fi%2F10000112%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s1l0o.p3pr2bfa.g00s1l0o.p3pr3414/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fstarfilter%2Fsfsetm03%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fstarfilter%2Fi%2F10000112%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 4766,
+     "reviewAverage": 4.57,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/starfilter/cabinet/item/main/imgrc0142015714.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "e-kit:10042735",
+     "rawName": "【1/1 0時解禁！限定福袋＆お年玉クーポン】 ihマット ih マット ihクッキングヒーター カバー ih カバー 汚れ防止 ガラス コンロ 焦げ防止 汚れ 保護 丸洗い 食洗機対応 滑り止め 掃除 半透明 シート 白 不透明 黒 ホワイト キッチン [直径21cm 1枚/2枚] [ゼロキーパー]",
+     "name": "ihマット ih マット ihクッキングヒーター カバー ih",
+     "price": 1590,
+     "shop": "e-kit(いーきっと)",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sw2co.p3pr220c.g00sw2co.p3pr3190/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kit%2Fek-ihm21cl%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kit%2Fi%2F10042735%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00sw2co.p3pr220c.g00sw2co.p3pr3190/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kit%2Fek-ihm21cl%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kit%2Fi%2F10042735%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 4690,
+     "reviewAverage": 4.51,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kit/cabinet/description/ek-ihm21cl/ek-ihm21cl_1.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-30_s2_reel1_01.jpg",
+    "docs/media/2026-12-30_s2_reel1_02.jpg",
+    "docs/media/2026-12-30_s2_reel1_03.jpg",
+    "docs/media/2026-12-30_s2_reel1_04.jpg"
+   ],
+   "video": "docs/media/2026-12-30_s2_reel1.mp4"
+  },
+  {
+   "date": "2026-12-30",
+   "genre": "gift",
+   "title": "ポチる前に！カタログギフトの確認リスト",
+   "caption": "【PR】カタログギフト、買う前にここだけは確認👇\n\nカタログギフトを選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　予算とコース\n贈る相手と場面に合う価格のコースを選ぶ。\n\n✔ CHECK2　のし・包装・カード\nのし・包装・メッセージカードに対応しているか確認する。\n\n✔ CHECK3　届け日と有効期限\n届け日の指定ができるか、カタログの申込期限も見る。\n\n■ 例として、2026/12/30に楽天市場でレビューの多かった商品\n・体験ギフト 体験型ギフト 結婚祝い 結婚記念日 母の日 クリスマス（ソウ・エクスペリエンスストア）10,175円、★4.50／385件\n・あとからセレクト 1万円から選べる金額 黒毛和牛 牛肉 豚肉 鶏肉（鹿児島県鹿児島市）10,000円、★4.57／306件\n・カタログギフト 新築祝い 結婚祝い プレミアムカタログギフト THE（ソムリエ@ギフト）6,490円、★4.80／303件\n\n※2026/12/30に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 カタログギフトを選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#ギフト #カタログギフト #贈り物 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "カタログギフト｜買う前メモ",
+     "title": "ポチる前に！\nカタログギフトの\n確認リスト",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "gift",
+     "topic": "カタログギフト",
+     "pre": "ポチる前に！",
+     "num": "3",
+     "post": "つの確認",
+     "month": "2026.12月",
+     "seed": "2026-12-30150"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "体験ギフト 体験型ギフト 結婚祝い 結婚記念日 母の日 クリスマス",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/sowxp/cabinet/for2/10560993/imgrc0194755244.jpg?_ex=700x700",
+     "price": "10,175円",
+     "review": "★4.50",
+     "count": "385件",
+     "postage": "送料込み",
+     "shop": "ソウ・エクスペリエンスストア",
+     "check": "予算とコース",
+     "body": [
+      "贈る相手と場面に合う",
+      "価格のコースを選ぶ。"
+     ],
+     "date": "2026/12/30"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "あとからセレクト 1万円から選べる金額 黒毛和牛 牛肉 豚肉 鶏肉",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/f462012-kagoshima/cabinet/dir-sample/item-page/k000-gf/k000-010_s00.jpg?_ex=700x700",
+     "price": "10,000円",
+     "review": "★4.57",
+     "count": "306件",
+     "postage": "送料込み",
+     "shop": "鹿児島県鹿児島市",
+     "check": "のし・包装・カード",
+     "body": [
+      "のし・包装・メッセージカードに",
+      "対応しているか確認する。"
+     ],
+     "date": "2026/12/30"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "カタログギフト 新築祝い 結婚祝い プレミアムカタログギフト THE",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/catalog001/red/cmp/cat-red-001_s1all_wh.jpg?_ex=700x700",
+     "price": "6,490円",
+     "review": "★4.80",
+     "count": "303件",
+     "postage": "送料別",
+     "shop": "ソムリエ@ギフト",
+     "check": "届け日と有効期限",
+     "body": [
+      "届け日の指定ができるか、",
+      "カタログの申込期限も見る。"
+     ],
+     "date": "2026/12/30"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "sowxp:10000007",
+     "rawName": "体験ギフト 『FOR2シリーズ』 体験型ギフト 結婚祝い 結婚記念日 母の日 クリスマス 誕生日 プレゼント カタログギフト 敬老の日 両親 夫婦 新婚 退職祝い 贈り物 内祝い お返し【ソウエクスペリエンス】【送料無料】",
+     "name": "体験ギフト 体験型ギフト 結婚祝い 結婚記念日 母の日 クリスマス",
+     "price": 10175,
+     "shop": "ソウ・エクスペリエンスストア",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rt3eo.p3pr2c4d.g00rt3eo.p3pr3ee6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsowxp%2Ffor2_green%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsowxp%2Fi%2F10000007%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rt3eo.p3pr2c4d.g00rt3eo.p3pr3ee6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsowxp%2Ffor2_green%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsowxp%2Fi%2F10000007%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 385,
+     "reviewAverage": 4.5,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sowxp/cabinet/for2/10560993/imgrc0194755244.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "f462012-kagoshima:10002034",
+     "rawName": "【ふるさと納税】 あとからセレクト 【 ふるさとギフト 】 1万円から選べる金額 黒毛和牛 牛肉 豚肉 鶏肉 惣菜 おかず 焼酎 切子 うなぎ 野菜 お茶 スイーツ あとから選べる 後から 選べる ゆっくり選ぶ カタログ ギフト 豊富な品揃え 【 鹿児島県 鹿児島市 】",
+     "name": "あとからセレクト 1万円から選べる金額 黒毛和牛 牛肉 豚肉 鶏肉",
+     "price": 10000,
+     "shop": "鹿児島県鹿児島市",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00spvno.p3pr2425.g00spvno.p3pr32bb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff462012-kagoshima%2Fk000-010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff462012-kagoshima%2Fi%2F10002034%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00spvno.p3pr2425.g00spvno.p3pr32bb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff462012-kagoshima%2Fk000-010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff462012-kagoshima%2Fi%2F10002034%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 306,
+     "reviewAverage": 4.57,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/f462012-kagoshima/cabinet/dir-sample/item-page/k000-gf/k000-010_s00.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "bellevie-harima:10175609",
+     "rawName": "カタログギフト 新築祝い 結婚祝い ＼注目ブランド満載／ プレミアムカタログギフト THE RED ザ レッド / カードタイプ webカタログギフト ブランド 高級 おしゃれ 出産祝い 引っ越し祝い 内祝い ギフトカード gws お年賀 冬ギフト",
+     "name": "カタログギフト 新築祝い 結婚祝い プレミアムカタログギフト THE",
+     "price": 6490,
+     "shop": "ソムリエ@ギフト",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9o.p3pr2fa6.g00q1q9o.p3pr34c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fcat-red-001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10175609%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9o.p3pr2fa6.g00q1q9o.p3pr34c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fcat-red-001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10175609%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 303,
+     "reviewAverage": 4.8,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/catalog001/red/cmp/cat-red-001_s1all_wh.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-30_s2_reel2_01.jpg",
+    "docs/media/2026-12-30_s2_reel2_02.jpg",
+    "docs/media/2026-12-30_s2_reel2_03.jpg",
+    "docs/media/2026-12-30_s2_reel2_04.jpg"
+   ],
+   "video": "docs/media/2026-12-30_s2_reel2.mp4"
   }
  ],
  "stories": [
@@ -20385,6 +20638,16 @@
    "slot": "2",
    "images": [
     "docs/media/2026-12-29_story_s2.jpg"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "title": "ポチる前に！カタログギフトの確認リスト",
+   "head": "予算とコース",
+   "status": "ready",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-30_story_s2.jpg"
    ]
   }
  ]
