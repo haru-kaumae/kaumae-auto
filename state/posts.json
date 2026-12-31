@@ -19852,6 +19852,258 @@
     "docs/media/2026-12-30_s2_reel2_04.jpg"
    ],
    "video": "docs/media/2026-12-30_s2_reel2.mp4"
+  },
+  {
+   "date": "2026-12-31",
+   "genre": "sweets",
+   "title": "おやつ・お取り寄せ選びで見落としやすい3つのこと",
+   "caption": "【PR】おやつ・お取り寄せ、買う前にここだけは確認👇\n\nおやつ・お取り寄せを選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　内容量と賞味期限\n量と、届いてからの賞味期限の目安を確認する。\n\n✔ CHECK2　保存方法\n常温・冷蔵・冷凍のどれか。冷凍なら冷凍庫の空きを先に見る。\n\n✔ CHECK3　アレルギー表示\n原材料とアレルギー表示を商品ページとパッケージで確認する。\n\n■ 例として、2026/12/31に楽天市場でレビューの多かった商品\n・アーモンド 無塩・有塩 選べるタイプ 素焼き 素焼きアーモンド（美味しさは元気の源 【自然の館】）1,110円、★4.40／30,271件\n・幸せの黄色いカステラ1号 SL T101（カステラ専門店【長崎 心泉堂】）3,560円、★4.52／25,778件\n・割れチョコ ミックス 12種 ミルクビターから選べる チョコレート（蒲屋忠兵衛商店）3,980円、★4.28／23,051件\n\n※2026/12/31に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 おやつ・お取り寄せを選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#お取り寄せ #おやつ #楽天グルメ #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "おやつ・お取り寄せ｜買う前メモ",
+     "title": "おやつ・お取り寄せ選びで\n見落としやすい\n3つのこと",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "sweets",
+     "topic": "おやつ・お取り寄せ",
+     "pre": "見落としやすい",
+     "num": "3",
+     "post": "つのこと",
+     "month": "2026.12月",
+     "seed": "2026-12-31151"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "アーモンド 無塩・有塩 選べるタイプ 素焼き 素焼きアーモンド",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/shizennoyakata/cabinet/item_img/r-almond800g.jpg?_ex=700x700",
+     "price": "1,110円",
+     "review": "★4.40",
+     "count": "30,271件",
+     "postage": "送料込み",
+     "shop": "美味しさは元気の源 【自然の館】",
+     "check": "内容量と賞味期限",
+     "body": [
+      "量と、届いてからの",
+      "賞味期限の目安を確認する。"
+     ],
+     "date": "2026/12/31"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "幸せの黄色いカステラ1号 SL T101",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/nagasaki-kasutera/cabinet/thumbnail1/10yel_cart.jpg?_ex=700x700",
+     "price": "3,560円",
+     "review": "★4.52",
+     "count": "25,778件",
+     "postage": "送料別",
+     "shop": "カステラ専門店【長崎 心泉堂】",
+     "check": "保存方法",
+     "body": [
+      "常温・冷蔵・冷凍のどれか。",
+      "冷凍なら冷凍庫の空きを先に見る。"
+     ],
+     "date": "2026/12/31"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "割れチョコ ミックス 12種 ミルクビターから選べる チョコレート",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/kamachu/cabinet/06488113/mix24750.jpg?_ex=700x700",
+     "price": "3,980円",
+     "review": "★4.28",
+     "count": "23,051件",
+     "postage": "送料込み",
+     "shop": "蒲屋忠兵衛商店",
+     "check": "アレルギー表示",
+     "body": [
+      "原材料とアレルギー表示を",
+      "商品ページとパッケージで確認する。"
+     ],
+     "date": "2026/12/31"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "shizennoyakata:10002851",
+     "rawName": "≪最大60%OFF★自然の館福袋が発売中≫【800g/350g】アーモンド 無塩・有塩 選べるタイプ 素焼き 素焼きアーモンド ナッツ ロースト 無添加 送料無料 家飲み 宅飲み 保存食 簡易包装 訳あり",
+     "name": "アーモンド 無塩・有塩 選べるタイプ 素焼き 素焼きアーモンド",
+     "price": 1110,
+     "shop": "美味しさは元気の源 【自然の館】",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pvlao.p3pr2458.g00pvlao.p3pr3f68/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshizennoyakata%2F10051%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshizennoyakata%2Fi%2F10002851%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pvlao.p3pr2458.g00pvlao.p3pr3f68/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshizennoyakata%2F10051%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshizennoyakata%2Fi%2F10002851%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 30271,
+     "reviewAverage": 4.4,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/shizennoyakata/cabinet/item_img/r-almond800g.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "nagasaki-kasutera:10000286",
+     "rawName": "幸せの黄色いカステラ1号 送料無料 [ スイーツ 和菓子 お菓子 長崎カステラ プレゼント 焼き菓子 しっとり おすすめ グルメ大賞 10切れ カット済み 高級 老舗 女性 男性 おやつ ] SL T101",
+     "name": "幸せの黄色いカステラ1号 SL T101",
+     "price": 3560,
+     "shop": "カステラ専門店【長崎 心泉堂】",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qaxzo.p3pr2f80.g00qaxzo.p3pr3406/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnagasaki-kasutera%2F1000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnagasaki-kasutera%2Fi%2F10000286%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qaxzo.p3pr2f80.g00qaxzo.p3pr3406/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnagasaki-kasutera%2F1000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnagasaki-kasutera%2Fi%2F10000286%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 25778,
+     "reviewAverage": 4.52,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/nagasaki-kasutera/cabinet/thumbnail1/10yel_cart.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "kamachu:10000209",
+     "rawName": "割れチョコ ミックス 12種　ミルクビターから選べる 　チョコレート　楽天スイーツランキング1位受賞！(12/4)　東京　自由が丘　チュベ・ド・ショコラ　クーベルチュール 記念日 パーティー 大容量",
+     "name": "割れチョコ ミックス 12種 ミルクビターから選べる チョコレート",
+     "price": 3980,
+     "shop": "蒲屋忠兵衛商店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pt2ho.p3pr225b.g00pt2ho.p3pr35bf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkamachu%2Fmix%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkamachu%2Fi%2F10000209%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pt2ho.p3pr225b.g00pt2ho.p3pr35bf/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkamachu%2Fmix%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkamachu%2Fi%2F10000209%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 23051,
+     "reviewAverage": 4.28,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/kamachu/cabinet/06488113/mix24750.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-31_s2_reel1_01.jpg",
+    "docs/media/2026-12-31_s2_reel1_02.jpg",
+    "docs/media/2026-12-31_s2_reel1_03.jpg",
+    "docs/media/2026-12-31_s2_reel1_04.jpg"
+   ],
+   "video": "docs/media/2026-12-31_s2_reel1.mp4"
+  },
+  {
+   "date": "2026-12-31",
+   "genre": "gift",
+   "title": "カタログギフト、買う前にここ見て",
+   "caption": "【PR】カタログギフト、買う前にここだけは確認👇\n\nカタログギフトを選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　予算とコース\n贈る相手と場面に合う価格のコースを選ぶ。\n\n✔ CHECK2　のし・包装・カード\nのし・包装・メッセージカードに対応しているか確認する。\n\n✔ CHECK3　届け日と有効期限\n届け日の指定ができるか、カタログの申込期限も見る。\n\n■ 例として、2026/12/31に楽天市場でレビューの多かった商品\n・二次会 景品 単品 選べる4カタログ 選べるペアチケット（タブタブ&景品太郎）25,200円、★4.79／567件\n・高評価 4.7以上 香典返し 商品券も選べる 香典返し専用（ギフトを贈るならリンベル<公式>）5,500円、★4.71／559件\n・お返し・内祝いに カタログギフト Dolce マローネ（PIARY(ピアリー)楽天市場店）8,270円、★4.40／422件\n\n※2026/12/31に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 カタログギフトを選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#ギフト #カタログギフト #贈り物 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "カタログギフト｜買う前メモ",
+     "title": "カタログギフト、\n買う前に\nここ見て",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "gift",
+     "topic": "カタログギフト",
+     "pre": "買う前にここ見て",
+     "num": "3",
+     "post": "チェック",
+     "month": "2026.12月",
+     "seed": "2026-12-31152"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "二次会 景品 単品 選べる4カタログ 選べるペアチケット",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/tabtab/cabinet/keihintarou/t10103k50001.jpg?_ex=700x700",
+     "price": "25,200円",
+     "review": "★4.79",
+     "count": "567件",
+     "postage": "送料別",
+     "shop": "タブタブ&景品太郎",
+     "check": "予算とコース",
+     "body": [
+      "贈る相手と場面に合う",
+      "価格のコースを選ぶ。"
+     ],
+     "date": "2026/12/31"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "高評価 4.7以上 香典返し 商品券も選べる 香典返し専用",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/ringbellshop/cabinet/catalog/valuechoice/cgvaluec_j_kouden.jpg?_ex=700x700",
+     "price": "5,500円",
+     "review": "★4.71",
+     "count": "559件",
+     "postage": "送料込み",
+     "shop": "ギフトを贈るならリンベル<公式>",
+     "check": "のし・包装・カード",
+     "body": [
+      "のし・包装・メッセージカードに",
+      "対応しているか確認する。"
+     ],
+     "date": "2026/12/31"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "お返し・内祝いに カタログギフト Dolce マローネ",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/piary/cabinet/shohin/cataloggift/cg08.jpg?_ex=700x700",
+     "price": "8,270円",
+     "review": "★4.40",
+     "count": "422件",
+     "postage": "送料込み",
+     "shop": "PIARY(ピアリー)楽天市場店",
+     "check": "届け日と有効期限",
+     "body": [
+      "届け日の指定ができるか、",
+      "カタログの申込期限も見る。"
+     ],
+     "date": "2026/12/31"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "tabtab:10004599",
+     "rawName": "【特典あり!】二次会 景品 単品 選べる4カタログ【日帰り温泉 ディズニーペアチケット ナガスパ 富士急】選べるペアチケット カタログギフト 目録 A3パネル付 新年会 景品 ビンゴ 景品 結婚式 景品 二次会 景品 ゴルフ 景品 コンペ 景品 イベント 景品",
+     "name": "二次会 景品 単品 選べる4カタログ 選べるペアチケット",
+     "price": 25200,
+     "shop": "タブタブ&景品太郎",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rw9ro.p3pr2393.g00rw9ro.p3pr3f9c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftabtab%2Ft10103k50001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftabtab%2Fi%2F10004599%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rw9ro.p3pr2393.g00rw9ro.p3pr3f9c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftabtab%2Ft10103k50001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftabtab%2Fi%2F10004599%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 567,
+     "reviewAverage": 4.79,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/tabtab/cabinet/keihintarou/t10103k50001.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "ringbellshop:10001515",
+     "rawName": "高評価☆4.7以上【楽天1位受賞】香典返し 商品券も選べる 香典返し専用 バリューチョイス カタログギフト 挨拶状無料 熨斗無料 法事 お返し 引き出物 法要 志 満中陰志 粗供養 忌明け 四十九日 (グルメ/グッズ/体験/商品券）送料無料",
+     "name": "高評価 4.7以上 香典返し 商品券も選べる 香典返し専用",
+     "price": 5500,
+     "shop": "ギフトを贈るならリンベル<公式>",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qtf7o.p3pr2631.g00qtf7o.p3pr3461/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fringbellshop%2Fy808-005%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fringbellshop%2Fi%2F10001515%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qtf7o.p3pr2631.g00qtf7o.p3pr3461/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fringbellshop%2Fy808-005%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fringbellshop%2Fi%2F10001515%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 559,
+     "reviewAverage": 4.71,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/ringbellshop/cabinet/catalog/valuechoice/cgvaluec_j_kouden.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "piary:10006933",
+     "rawName": "お返し・内祝いに！カタログギフト Dolce【10800円コース】マローネ(カタログギフト 出産祝い 出産内祝い 内祝い 結婚祝い 結婚内祝い 香典返し)",
+     "name": "お返し・内祝いに カタログギフト Dolce マローネ",
+     "price": 8270,
+     "shop": "PIARY(ピアリー)楽天市場店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ri1to.p3pr2777.g00ri1to.p3pr3f62/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpiary%2Fcg08%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpiary%2Fi%2F10006933%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ri1to.p3pr2777.g00ri1to.p3pr3f62/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpiary%2Fcg08%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpiary%2Fi%2F10006933%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 422,
+     "reviewAverage": 4.4,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/piary/cabinet/shohin/cataloggift/cg08.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-31_s2_reel2_01.jpg",
+    "docs/media/2026-12-31_s2_reel2_02.jpg",
+    "docs/media/2026-12-31_s2_reel2_03.jpg",
+    "docs/media/2026-12-31_s2_reel2_04.jpg"
+   ],
+   "video": "docs/media/2026-12-31_s2_reel2.mp4"
   }
  ],
  "stories": [
@@ -20648,6 +20900,16 @@
    "slot": "2",
    "images": [
     "docs/media/2026-12-30_story_s2.jpg"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "title": "カタログギフト、買う前にここ見て",
+   "head": "のし・包装・カード",
+   "status": "ready",
+   "slot": "2",
+   "images": [
+    "docs/media/2026-12-31_story_s2.jpg"
    ]
   }
  ]
