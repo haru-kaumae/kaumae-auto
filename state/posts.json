@@ -20104,6 +20104,259 @@
     "docs/media/2026-12-31_s2_reel2_04.jpg"
    ],
    "video": "docs/media/2026-12-31_s2_reel2.mp4"
+  },
+  {
+   "date": "2027-01-01",
+   "genre": "daily",
+   "title": "日用品を買う前の3チェック",
+   "caption": "【PR】日用品、買う前にここだけは確認👇\n\n日用品を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　内容量とセット数\n1個あたりの量と、何個セットかを商品名と商品ページで確認する。\n\n✔ CHECK2　1個あたりの価格\n合計の価格をセット数で割って、いつもの買い方と比べる。\n\n✔ CHECK3　置き場所を決めておく\nまとめ買いの量がストックの置き場所に入るか考える。\n\n■ 例として、2027/1/1に楽天市場でレビューの多かった商品\n・お風呂収納 オリジナル バーに吊るせる 吊るせる 掛ける 吊り下げ（BATH ROOM バスルーム）3,300円、★4.77／5,147件\n・珪藻土バスマット バスマット 珪藻土 soil soil バスマット（インテリアショップe-goods）11,000円、★4.64／5,137件\n・バスタオル 大判 シャイニー ホテル仕様 日本製 泉州タオル（タオルの森）2,060円、★4.44／5,112件\n\n※2027/1/1に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 日用品を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#日用品 #日用品ストック #まとめ買い #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "日用品｜買う前メモ",
+     "title": "日用品を買う前の\n3チェック",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "daily",
+     "topic": "日用品",
+     "pre": "買う前の",
+     "num": "3",
+     "post": "チェック",
+     "month": "2027.1月",
+     "seed": "2027-01-01153"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "お風呂収納 オリジナル バーに吊るせる 吊るせる 掛ける 吊り下げ",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/bathroom/cabinet/0001/020/bws-mm-bs_sam01b.jpg?_ex=700x700",
+     "price": "3,300円",
+     "review": "★4.77",
+     "count": "5,147件",
+     "postage": "送料別",
+     "shop": "BATH ROOM バスルーム",
+     "check": "内容量とセット数",
+     "body": [
+      "1個あたりの量と、何個セットかを",
+      "商品名と商品ページで確認する。"
+     ],
+     "date": "2027/1/1"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "珪藻土バスマット バスマット 珪藻土 soil soil バスマット",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-goods/cabinet/h_cart3/soil-bathmat-lt_th.jpg?_ex=700x700",
+     "price": "11,000円",
+     "review": "★4.64",
+     "count": "5,137件",
+     "postage": "送料込み",
+     "shop": "インテリアショップe-goods",
+     "check": "1個あたりの価格",
+     "body": [
+      "合計の価格をセット数で割って、",
+      "いつもの買い方と比べる。"
+     ],
+     "date": "2027/1/1"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "バスタオル 大判 シャイニー ホテル仕様 日本製 泉州タオル",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/taorunomori/cabinet/00544602/shiny_bt.jpg?_ex=700x700",
+     "price": "2,060円",
+     "review": "★4.44",
+     "count": "5,112件",
+     "postage": "送料別",
+     "shop": "タオルの森",
+     "check": "置き場所を決めておく",
+     "body": [
+      "まとめ買いの量が",
+      "ストックの置き場所に入るか考える。"
+     ],
+     "date": "2027/1/1"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "bathroom:10003712",
+     "rawName": "特典あり《 引っ掛けお風呂バスケット ステンレス レギュラー ワイド 》お風呂収納 オリジナル バーに吊るせる 吊るせる 掛ける 吊り下げ フックが長い おもちゃバスケット おもちゃかご ハンギングバスケット バスラック タオルバー 物干し お風呂場 日本製 シルバー",
+     "name": "お風呂収納 オリジナル バーに吊るせる 吊るせる 掛ける 吊り下げ",
+     "price": 3300,
+     "shop": "BATH ROOM バスルーム",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s670o.p3pr2f59.g00s670o.p3pr3144/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbathroom%2Fbws-mm-700105%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbathroom%2Fi%2F10003712%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00s670o.p3pr2f59.g00s670o.p3pr3144/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbathroom%2Fbws-mm-700105%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbathroom%2Fi%2F10003712%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 5147,
+     "reviewAverage": 4.77,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/bathroom/cabinet/0001/020/bws-mm-bs_sam01b.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "e-goods:10009860",
+     "rawName": "【楽天1位】 珪藻土バスマット バスマット 珪藻土 soil [ 日本製 安心 安全 ] [ アスベスト未使用 ] [ レビュー5100件超え ] soil バスマット ライト ノンアスベスト ソイル イスルギ 丈夫 速乾 足ふきマット 正規品",
+     "name": "珪藻土バスマット バスマット 珪藻土 soil soil バスマット",
+     "price": 11000,
+     "shop": "インテリアショップe-goods",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pmxdo.p3pr24ea.g00pmxdo.p3pr3cbd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-goods%2Fbath_soil-bathmat-lt%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-goods%2Fi%2F10009860%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pmxdo.p3pr24ea.g00pmxdo.p3pr3cbd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-goods%2Fbath_soil-bathmat-lt%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-goods%2Fi%2F10009860%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 5137,
+     "reviewAverage": 4.64,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-goods/cabinet/h_cart3/soil-bathmat-lt_th.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "taorunomori:10000330",
+     "rawName": "バスタオル 大判 シャイニー ホテル仕様 日本製 泉州タオル 大判バスタオル 1枚 70×140cm 綿100% 厚手 吸水 後晒し製法 ロングパイル 無地 丈夫 ホテルタオル ビッグバスタオル",
+     "name": "バスタオル 大判 シャイニー ホテル仕様 日本製 泉州タオル",
+     "price": 2060,
+     "shop": "タオルの森",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q7pfo.p3pr2cff.g00q7pfo.p3pr3502/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftaorunomori%2F1332179%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftaorunomori%2Fi%2F10000330%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q7pfo.p3pr2cff.g00q7pfo.p3pr3502/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftaorunomori%2F1332179%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftaorunomori%2Fi%2F10000330%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 5112,
+     "reviewAverage": 4.44,
+     "availability": 1,
+     "postageFlag": 1,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/taorunomori/cabinet/00544602/shiny_bt.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2027-01-01_s2_reel1_01.jpg",
+    "docs/media/2027-01-01_s2_reel1_02.jpg",
+    "docs/media/2027-01-01_s2_reel1_03.jpg",
+    "docs/media/2027-01-01_s2_reel1_04.jpg"
+   ],
+   "video": "docs/media/2027-01-01_s2_reel1.mp4"
+  },
+  {
+   "date": "2027-01-01",
+   "genre": "storage",
+   "title": "ポチる前に！収納家具の確認リスト",
+   "caption": "【PR】収納家具、買う前にここだけは確認👇\n\n収納家具を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　置き場所の3か所を測る\n幅・奥行・高さを測る。扉や引き出しが開く範囲も忘れずに。\n\n✔ CHECK2　内寸と外寸を分けて見る\n入れたい物は「内寸」、置き場所は「外寸」と比べる。\n\n✔ CHECK3　耐荷重を確認\n上に物を置く・重い物を入れるなら耐荷重の表記を確認する。書かれていなければ問い合わせる。\n\n■ 例として、2027/1/1に楽天市場でレビューの多かった商品\n・ランドリーワゴン 山崎実業 tower ランドリー収納 キャスター（インテリアショップ roomy）8,910円、★4.75／1,644件\n・キューブボックス 収納ボックス カラーボックス 幅35cm（タープ&テントのスマイルプライス）1,870円、★4.21／1,640件\n・コーナー テレビ台 シェルフ 棚 テレビボード 角置き 三角 tv台（インテリアのゲキカグ）15,980円、★4.21／1,634件\n\n※2027/1/1に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 収納家具を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#収納 #収納アイデア #整理整頓 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "収納家具｜買う前メモ",
+     "title": "ポチる前に！\n収納家具の\n確認リスト",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "storage",
+     "topic": "収納家具",
+     "pre": "ポチる前に！",
+     "num": "3",
+     "post": "つの確認",
+     "month": "2027.1月",
+     "seed": "2027-01-01154"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "ランドリーワゴン 山崎実業 tower ランドリー収納 キャスター",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/roomy/cabinet/500cart_all/500cart_11g/p5-6/ymz1200-mv015-0_gt01.jpg?_ex=700x700",
+     "price": "8,910円",
+     "review": "★4.75",
+     "count": "1,644件",
+     "postage": "送料込み",
+     "shop": "インテリアショップ roomy",
+     "check": "置き場所の3か所を測る",
+     "body": [
+      "幅・奥行・高さを測る。",
+      "扉や引き出しが開く範囲も忘れずに。"
+     ],
+     "date": "2027/1/1"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "キューブボックス 収納ボックス カラーボックス 幅35cm",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/smile88/cabinet/master/1st/a07640.jpg?_ex=700x700",
+     "price": "1,870円",
+     "review": "★4.21",
+     "count": "1,640件",
+     "postage": "送料込み",
+     "shop": "タープ&テントのスマイルプライス",
+     "check": "内寸と外寸を分けて見る",
+     "body": [
+      "入れたい物は「内寸」、",
+      "置き場所は「外寸」と比べる。"
+     ],
+     "date": "2027/1/1"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "コーナー テレビ台 シェルフ 棚 テレビボード 角置き 三角 tv台",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/gekiyasukaguya/cabinet/av/z090114m1401o.jpg?_ex=700x700",
+     "price": "15,980円",
+     "review": "★4.21",
+     "count": "1,634件",
+     "postage": "送料込み",
+     "shop": "インテリアのゲキカグ",
+     "check": "耐荷重を確認",
+     "body": [
+      "上に物を置く・重い物を入れるなら",
+      "耐荷重の表記を確認する。",
+      "書かれていなければ問い合わせる。"
+     ],
+     "date": "2027/1/1"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "roomy:10014681",
+     "rawName": "ランドリーワゴン ［ ランドリーバスケット キャスター付き タワー ］山崎実業 tower ランドリー収納 キャスター 洗濯カゴ 大容量 脱衣かご 洗濯物 収納 洗濯かご ワイヤーバスケット ランドリー収納 洗面所 脱衣所 シンプル おしゃれ 白 黒 4776 4777 公式",
+     "name": "ランドリーワゴン 山崎実業 tower ランドリー収納 キャスター",
+     "price": 8910,
+     "shop": "インテリアショップ roomy",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qb0lo.p3pr216f.g00qb0lo.p3pr329c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Froomy%2Fymz19aug12h21%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Froomy%2Fi%2F10014681%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qb0lo.p3pr216f.g00qb0lo.p3pr329c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Froomy%2Fymz19aug12h21%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Froomy%2Fi%2F10014681%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1644,
+     "reviewAverage": 4.75,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/roomy/cabinet/500cart_all/500cart_11g/p5-6/ymz1200-mv015-0_gt01.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "smile88:10052766",
+     "rawName": "【楽天1位】キューブボックス 収納ボックス カラーボックス 幅35cm スタッキング収納 2段 3段 オープン/引き出し/棚付き/扉付き/鍵付き/ダイヤル錠/ファイルラック/ロッカー/ガラス扉/アクリル扉/ CUBE BOX カラーボックス収納 A4 棚 本棚 収納棚 1年保証 ■[送料無料]",
+     "name": "キューブボックス 収納ボックス カラーボックス 幅35cm",
+     "price": 1870,
+     "shop": "タープ&テントのスマイルプライス",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q6peo.p3pr2fa4.g00q6peo.p3pr3029/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsmile88%2Fa07640%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsmile88%2Fi%2F10052766%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q6peo.p3pr2fa4.g00q6peo.p3pr3029/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsmile88%2Fa07640%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsmile88%2Fi%2F10052766%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1640,
+     "reviewAverage": 4.21,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/smile88/cabinet/master/1st/a07640.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "gekiyasukaguya:10000151",
+     "rawName": "コーナー テレビ台 シェルフ 棚 テレビボード 角置き 三角 tv台 ロータイプ おしゃれ 角 32インチ 32型 収納 引き出し 木製 ゲーム収納 ローボード コンパクト 一人暮らし 北欧 ワンルーム すみっこ 【組立品/完成品が選べる】 TVBHM0330",
+     "name": "コーナー テレビ台 シェルフ 棚 テレビボード 角置き 三角 tv台",
+     "price": 15980,
+     "shop": "インテリアのゲキカグ",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pxm3o.p3pr2495.g00pxm3o.p3pr31e4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgekiyasukaguya%2Fcorner3set%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgekiyasukaguya%2Fi%2F10000151%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00pxm3o.p3pr2495.g00pxm3o.p3pr31e4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgekiyasukaguya%2Fcorner3set%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgekiyasukaguya%2Fi%2F10000151%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1634,
+     "reviewAverage": 4.21,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/gekiyasukaguya/cabinet/av/z090114m1401o.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2027-01-01_s2_reel2_01.jpg",
+    "docs/media/2027-01-01_s2_reel2_02.jpg",
+    "docs/media/2027-01-01_s2_reel2_03.jpg",
+    "docs/media/2027-01-01_s2_reel2_04.jpg"
+   ],
+   "video": "docs/media/2027-01-01_s2_reel2.mp4"
   }
  ],
  "stories": [
@@ -20910,6 +21163,16 @@
    "slot": "2",
    "images": [
     "docs/media/2026-12-31_story_s2.jpg"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "title": "ポチる前に！収納家具の確認リスト",
+   "head": "耐荷重を確認",
+   "status": "ready",
+   "slot": "2",
+   "images": [
+    "docs/media/2027-01-01_story_s2.jpg"
    ]
   }
  ]
