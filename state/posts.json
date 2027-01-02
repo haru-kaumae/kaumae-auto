@@ -20357,6 +20357,260 @@
     "docs/media/2027-01-01_s2_reel2_04.jpg"
    ],
    "video": "docs/media/2027-01-01_s2_reel2.mp4"
+  },
+  {
+   "date": "2027-01-02",
+   "genre": "clean",
+   "title": "掃除用品選びで見落としやすい3つのこと",
+   "caption": "【PR】掃除用品、買う前にここだけは確認👇\n\n掃除用品を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　使う場所の素材を確かめる\n塗装・コーティング・木材など傷つきやすい素材に使えるか、注意書きを確認する。\n\n✔ CHECK2　サイズと対応の表記を見る\n対応口径・対応サイズ・対応機種が書かれていれば、先に自宅で測る。\n\n✔ CHECK3　セット数と替えを確認\n何個入りか、替えやフィルターを別に買う必要があるかを見る。\n\n■ 例として、2027/1/2に楽天市場でレビューの多かった商品\n・キッチンたわし ステンレスたわし ステンレスブラシ キッチンブラシ（Angeling(エンジェリング)）1,780円、★4.53／1,088件\n・ドイツのふきん ブリッツ スタイリッシュカラー（ドイツの雑貨屋さん）1,200円、★4.67／1,018件\n・羊毛 ハンディワイパー（インテリア雑貨Cute）1,760円、★4.67／931件\n\n※2027/1/2に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 掃除用品を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#掃除グッズ #掃除 #大掃除 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "掃除用品｜買う前メモ",
+     "title": "掃除用品選びで\n見落としやすい\n3つのこと",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "clean",
+     "topic": "掃除用品",
+     "pre": "見落としやすい",
+     "num": "3",
+     "post": "つのこと",
+     "month": "2027.1月",
+     "seed": "2027-01-02155"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "キッチンたわし ステンレスたわし ステンレスブラシ キッチンブラシ",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/angelingg/cabinet/ag-r-00190/ag-r-00190.jpg?_ex=700x700",
+     "price": "1,780円",
+     "review": "★4.53",
+     "count": "1,088件",
+     "postage": "送料込み",
+     "shop": "Angeling(エンジェリング)",
+     "check": "使う場所の素材を確かめる",
+     "body": [
+      "塗装・コーティング・木材など",
+      "傷つきやすい素材に使えるか、",
+      "注意書きを確認する。"
+     ],
+     "date": "2027/1/2"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "ドイツのふきん ブリッツ スタイリッシュカラー",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/fuji-inter/cabinet/merumaga/09316532/1111.jpg?_ex=700x700",
+     "price": "1,200円",
+     "review": "★4.67",
+     "count": "1,018件",
+     "postage": "送料込み",
+     "shop": "ドイツの雑貨屋さん",
+     "check": "サイズと対応の表記を見る",
+     "body": [
+      "対応口径・対応サイズ・対応機種が",
+      "書かれていれば、先に自宅で測る。"
+     ],
+     "date": "2027/1/2"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "羊毛 ハンディワイパー",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/jcom316-cute/cabinet/03219684/accessory3/wd-001-mein.jpg?_ex=700x700",
+     "price": "1,760円",
+     "review": "★4.67",
+     "count": "931件",
+     "postage": "送料込み",
+     "shop": "インテリア雑貨Cute",
+     "check": "セット数と替えを確認",
+     "body": [
+      "何個入りか、替えやフィルターを",
+      "別に買う必要があるかを見る。"
+     ],
+     "date": "2027/1/2"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "angelingg:10001044",
+     "rawName": "【最大50％オフクーポン★新春セール】キッチンたわし ステンレスたわし ステンレスブラシ キッチンブラシ ワイヤーブラシ チェーンたわし チェーンメール スクラバー 鍋 フライパン 焦げ落とし こびりつき 汚れ落とし 油汚れ 鍋底 水筒 タンブラー ボトル",
+     "name": "キッチンたわし ステンレスたわし ステンレスブラシ キッチンブラシ",
+     "price": 1780,
+     "shop": "Angeling(エンジェリング)",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ugxho.p3pr2633.g00ugxho.p3pr3802/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fangelingg%2Fag-r-00190%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fangelingg%2Fi%2F10001044%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00ugxho.p3pr2633.g00ugxho.p3pr3802/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fangelingg%2Fag-r-00190%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fangelingg%2Fi%2F10001044%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1088,
+     "reviewAverage": 4.53,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/angelingg/cabinet/ag-r-00190/ag-r-00190.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "fuji-inter:10000941",
+     "rawName": "ドイツのふきん ブリッツ スタイリッシュカラー 2枚セット｜レギュラー約20×30cm メール便送料無料",
+     "name": "ドイツのふきん ブリッツ スタイリッシュカラー",
+     "price": 1200,
+     "shop": "ドイツの雑貨屋さん",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q4f6o.p3pr2297.g00q4f6o.p3pr3134/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffuji-inter%2F10000941%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffuji-inter%2Fi%2F10000941%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q4f6o.p3pr2297.g00q4f6o.p3pr3134/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffuji-inter%2F10000941%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffuji-inter%2Fi%2F10000941%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 1018,
+     "reviewAverage": 4.67,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/fuji-inter/cabinet/merumaga/09316532/1111.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "jcom316-cute:10001326",
+     "rawName": "【ウールダスター S】羊毛 ハンディワイパー【ひつじ ほこり取り おしゃれ はたき 北欧 部屋掃除 埃 ブラシモップ ハンドモップ ハンディモップ 送料無料 藤栄 FUJIEI】",
+     "name": "羊毛 ハンディワイパー",
+     "price": 1760,
+     "shop": "インテリア雑貨Cute",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rcn4o.p3pr2b95.g00rcn4o.p3pr3927/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjcom316-cute%2Fwd-001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjcom316-cute%2Fi%2F10001326%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00rcn4o.p3pr2b95.g00rcn4o.p3pr3927/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjcom316-cute%2Fwd-001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjcom316-cute%2Fi%2F10001326%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 931,
+     "reviewAverage": 4.67,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/jcom316-cute/cabinet/03219684/accessory3/wd-001-mein.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2027-01-02_s2_reel1_01.jpg",
+    "docs/media/2027-01-02_s2_reel1_02.jpg",
+    "docs/media/2027-01-02_s2_reel1_03.jpg",
+    "docs/media/2027-01-02_s2_reel1_04.jpg"
+   ],
+   "video": "docs/media/2027-01-02_s2_reel1.mp4"
+  },
+  {
+   "date": "2027-01-02",
+   "genre": "kitchen",
+   "title": "キッチン用品、買う前にここ見て",
+   "caption": "【PR】キッチン用品、買う前にここだけは確認👇\n\nキッチン用品を選ぶ時に、商品ページで先に見ておきたい3つをまとめました。\n\n✔ CHECK1　置き場所を測る\n置きたい場所の幅・奥行・高さを測り、商品ページの外寸と比べる。\n\n✔ CHECK2　対応の表記を見る\n食洗機・電子レンジ・IHなど使いたい機器に対応しているか、商品ページの表記で確認する。\n\n✔ CHECK3　素材とお手入れを見る\n素材の名前と、お手入れ方法・使用上の注意の欄を読む。\n\n■ 例として、2027/1/2に楽天市場でレビューの多かった商品\n・お米保存袋 米袋 密閉 米びつ チャック付き お米 保存容器（Trade-ABC 楽天市場店）1,000円、★4.67／3,159件\n・公式ショップ 正規品 水切りラック シンク上 スリム 燕三条（燕三条水切り直販店）7,999円、★4.69／3,129件\n・オイルポット 値上げ 対策 油容器 油こし器 油保存容器 油こし（油サイクル油こし器）4,800円、★4.43／3,098件\n\n※2027/1/2に楽天ウェブサービスで取得した情報です。価格・在庫・仕様は変わることがあるので、購入前にリンク先で確認してください。\n※使用した感想ではなく、公開されている商品情報を整理して紹介しています。\n※商品画像は楽天市場の各ショップのものです。\n\n紹介した商品は、プロフィールのリンク（楽天市場）から見られます。\n📌 保存しておくと、買う前に見返せます。\n💬 キッチン用品を選ぶ時、ほかに何を確認していますか？コメントで教えてください。\n\n#キッチングッズ #キッチン用品 #キッチン収納 #楽天市場 #楽天で見つけた #買う前チェック #暮らしを整える #かうまえメモ",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "キッチン用品｜買う前メモ",
+     "title": "キッチン用品、\n買う前に\nここ見て",
+     "sub": "楽天市場でレビューの多い商品つき",
+     "genre": "kitchen",
+     "topic": "キッチン用品",
+     "pre": "買う前にここ見て",
+     "num": "3",
+     "post": "チェック",
+     "month": "2027.1月",
+     "seed": "2027-01-02156"
+    },
+    {
+     "kind": "item",
+     "no": 1,
+     "head": "お米保存袋 米袋 密閉 米びつ チャック付き お米 保存容器",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/trade-abc/cabinet/245/th_245_3.jpg?_ex=700x700",
+     "price": "1,000円",
+     "review": "★4.67",
+     "count": "3,159件",
+     "postage": "送料込み",
+     "shop": "Trade-ABC 楽天市場店",
+     "check": "置き場所を測る",
+     "body": [
+      "置きたい場所の幅・奥行・高さを測り、",
+      "商品ページの外寸と比べる。"
+     ],
+     "date": "2027/1/2"
+    },
+    {
+     "kind": "item",
+     "no": 2,
+     "head": "公式ショップ 正規品 水切りラック シンク上 スリム 燕三条",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/sweet-sanjo/cabinet/50007/50007_top6.jpg?_ex=700x700",
+     "price": "7,999円",
+     "review": "★4.69",
+     "count": "3,129件",
+     "postage": "送料込み",
+     "shop": "燕三条水切り直販店",
+     "check": "対応の表記を見る",
+     "body": [
+      "食洗機・電子レンジ・IHなど",
+      "使いたい機器に対応しているか、",
+      "商品ページの表記で確認する。"
+     ],
+     "date": "2027/1/2"
+    },
+    {
+     "kind": "item",
+     "no": 3,
+     "head": "オイルポット 値上げ 対策 油容器 油こし器 油保存容器 油こし",
+     "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/marugo/cabinet/10928946/imgrc0100045261.jpg?_ex=700x700",
+     "price": "4,800円",
+     "review": "★4.43",
+     "count": "3,098件",
+     "postage": "送料込み",
+     "shop": "油サイクル油こし器",
+     "check": "素材とお手入れを見る",
+     "body": [
+      "素材の名前と、",
+      "お手入れ方法・使用上の注意の欄を読む。"
+     ],
+     "date": "2027/1/2"
+    }
+   ],
+   "products": [
+    {
+     "itemCode": "trade-abc:10012454",
+     "rawName": "＼3,159件レビュー突破！／お米保存袋 米袋 密閉 米びつ チャック付き お米 保存容器 アルミ袋 ライスストッカー ライスボックス 米櫃 ジッパー付き 遮光 おしゃれ スリム 冷蔵庫 野菜室 鮮度 炊飯 食品 コンパクト キッチン 便利グッズ 雑穀米 洗える AA 245-K166-N01",
+     "name": "お米保存袋 米袋 密閉 米びつ チャック付き お米 保存容器",
+     "price": 1000,
+     "shop": "Trade-ABC 楽天市場店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tynho.p3pr207b.g00tynho.p3pr3970/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftrade-abc%2F245-k166-n01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftrade-abc%2Fi%2F10012454%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tynho.p3pr207b.g00tynho.p3pr3970/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftrade-abc%2F245-k166-n01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftrade-abc%2Fi%2F10012454%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 3159,
+     "reviewAverage": 4.67,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/trade-abc/cabinet/245/th_245_3.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "sweet-sanjo:10000008",
+     "rawName": "公式ショップ 正規品 水切りラック シンク上 スリム 燕三条 水切りかご 1個タイプ 白 おしゃれ 一人暮らし シンク横 狭い 高さ調節 水切りカゴ ミニキッチン 狭いキッチン 単身 コンパクト かわいい グラス まな板 食洗機 サブ 新生活 おすすめ 日本製 省スペース",
+     "name": "公式ショップ 正規品 水切りラック シンク上 スリム 燕三条",
+     "price": 7999,
+     "shop": "燕三条水切り直販店",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00t9ico.p3pr2acd.g00t9ico.p3pr300d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsweet-sanjo%2F50007%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsweet-sanjo%2Fi%2F10000008%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00t9ico.p3pr2acd.g00t9ico.p3pr300d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsweet-sanjo%2F50007%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsweet-sanjo%2Fi%2F10000008%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 3129,
+     "reviewAverage": 4.69,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/sweet-sanjo/cabinet/50007/50007_top6.jpg?_ex=700x700"
+    },
+    {
+     "itemCode": "marugo:10000070",
+     "rawName": "オイルポット 値上げ 対策【コスロンフィルターたっぷり18個セット】 油容器 油こし器 油保存容器 油こし フィルター付き 日本製 ステンレス 油こしフィルター カートリッジ 小さい フィルター 鍋 油こし紙 油こしき 調味料入れ 油さし オイル差し オイル入れ 液だれしない",
+     "name": "オイルポット 値上げ 対策 油容器 油こし器 油保存容器 油こし",
+     "price": 4800,
+     "shop": "油サイクル油こし器",
+     "itemUrl": "https://hb.afl.rakuten.co.jp/hgc/g00px9io.p3pr23c1.g00px9io.p3pr3a6f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmarugo%2Fnatukikaku-01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmarugo%2Fi%2F10000070%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00px9io.p3pr23c1.g00px9io.p3pr3a6f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmarugo%2Fnatukikaku-01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmarugo%2Fi%2F10000070%2F&rafcid=wsc_i_is_58a0c30e-3ab0-4727-9eaa-36bc4de02c36",
+     "reviewCount": 3098,
+     "reviewAverage": 4.43,
+     "availability": 1,
+     "postageFlag": 0,
+     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/marugo/cabinet/10928946/imgrc0100045261.jpg?_ex=700x700"
+    }
+   ],
+   "status": "ready",
+   "format": "reel",
+   "slot": "2",
+   "images": [
+    "docs/media/2027-01-02_s2_reel2_01.jpg",
+    "docs/media/2027-01-02_s2_reel2_02.jpg",
+    "docs/media/2027-01-02_s2_reel2_03.jpg",
+    "docs/media/2027-01-02_s2_reel2_04.jpg"
+   ],
+   "video": "docs/media/2027-01-02_s2_reel2.mp4"
   }
  ],
  "stories": [
@@ -21173,6 +21427,16 @@
    "slot": "2",
    "images": [
     "docs/media/2027-01-01_story_s2.jpg"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "title": "キッチン用品、買う前にここ見て",
+   "head": "置き場所を測る",
+   "status": "ready",
+   "slot": "2",
+   "images": [
+    "docs/media/2027-01-02_story_s2.jpg"
    ]
   }
  ]
